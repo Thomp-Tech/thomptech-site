@@ -533,3 +533,5 @@ a,button,summary{touch-action:manipulation}
 @media (max-width:1500px){.mt3 .mt-label span,.mt4 .mt-label span,.mt5 .mt-label span{display:none}}
 @media (max-width:760px){.mosaic-grid{height:auto}}
 .step-gallery.two{align-items:start}.step-gallery.two .lb img{aspect-ratio:auto;height:auto}
+/* v10: trim Micro-Flyer's in-app control-hint bar off the bottom so the label sits on the floor */
+.mt1 img{top:0;bottom:auto;height:111%;object-position:47% 0}
