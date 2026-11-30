@@ -4,102 +4,123 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Thomp Tech | Indie games and Unity tools</title>
-<meta name="description" content="Thomp Tech is Jeff Thompson, an indie developer making games and tools in Unity. URP Import Helper is free on GitHub.">
+<meta name="description" content="Thomp Tech makes indie games and Unity tools. URP Import Helper is out now, free on GitHub.">
+<meta name="theme-color" content="#0B1F3A">
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" type="image/png" href="favicon-32.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" href="fonts/archivo-var-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="images/v2/hero-primitives-1280.webp" as="image" imagesrcset="images/v2/hero-primitives-768.webp 768w, images/v2/hero-primitives-1280.webp 1280w" imagesizes="(max-width: 760px) 100vw, 75vw">
 <link rel="stylesheet" href="home.css">
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 <header class="top">
   <div class="wrap top-row">
     <a href="/" class="mark"><img src="images/logo-float.png?v=2" alt="Thomp Tech Game Dev" width="58" height="48"></a>
-    <nav aria-label="Main">
+    <nav class="nav" aria-label="Main">
       <a href="#urp-import-helper">URP Import Helper</a>
       <a href="#devlog">DevLog</a>
       <a href="#contact">Contact</a>
+      <a class="btn btn-sm" href="https://github.com/Thomp-Tech/Unity-URP-Import-Helper/releases/latest">Download</a>
     </nav>
+    <details class="menu">
+      <summary aria-label="Menu"><span></span><span></span></summary>
+      <div class="menu-panel">
+        <a href="#urp-import-helper">URP Import Helper</a>
+        <a href="#devlog">DevLog</a>
+        <a href="#contact">Contact</a>
+        <a class="btn" href="https://github.com/Thomp-Tech/Unity-URP-Import-Helper/releases/latest">Download free on GitHub</a>
+      </div>
+    </details>
   </div>
 </header>
 
-<main>
+<main id="main">
 <section class="hero">
-  <div class="wrap hero-grid">
-    <div class="hero-copy">
-      <h1>Indie games and Unity tools, built by one developer.</h1>
-      <p class="lead">Thomp Tech is me, Jeff Thompson. I build games, gameplay systems, prototypes, and tools in Unity from Winter Haven, Florida.</p>
-      <div class="actions">
-        <a class="btn" href="/urp-import-helper/">Get URP Import Helper</a>
-        <a class="link" href="#contact">Get in touch</a>
-      </div>
+  <img class="hero-art" src="images/v2/hero-primitives-1280.webp" srcset="images/v2/hero-primitives-768.webp 768w, images/v2/hero-primitives-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 75vw" width="1280" height="720" alt="" fetchpriority="high">
+  <div class="wrap hero-copy">
+    <h1>I make games <span class="grad">and Unity tools.</span></h1>
+    <p class="lead">Thomp Tech is Jeff Thompson, solo dev. First release: URP Import Helper. Free on GitHub.</p>
+    <div class="actions">
+      <a class="btn btn-lg" href="https://github.com/Thomp-Tech/Unity-URP-Import-Helper/releases/latest">Get URP Import Helper</a>
+      <a class="btn-ghost" href="#urp-import-helper">See what it does</a>
     </div>
-    <aside class="now" aria-label="What I'm working on">
-      <p class="now-head">Now</p>
-      <ul>
-        <li>
-          <div><a href="#urp-import-helper">URP Import Helper</a><span>v1.0.0 on GitHub. Free, MIT license.</span></div>
-          <em class="tag live">Released</em>
-        </li>
-        <li>
-          <div><a href="#devlog">DevLog</a><span>One-minute videos on YouTube.</span></div>
-          <em class="tag">Coming soon</em>
-        </li>
-        <li>
-          <div><strong>Games</strong><span>A few in progress. I'll show them here once they have Steam pages.</span></div>
-          <em class="tag">In development</em>
-        </li>
-      </ul>
-    </aside>
+    <ul class="status" aria-label="Status">
+      <li><b class="dot live"></b>URP Import Helper v1.0.0 <span>Out now</span></li>
+      <li><b class="dot"></b>DevLog <span>Soon</span></li>
+      <li><b class="dot"></b>Games <span>In the works</span></li>
+    </ul>
   </div>
 </section>
 
 <section id="urp-import-helper" class="tool">
-  <div class="wrap tool-grid">
-    <div class="tool-copy">
-      <p class="kicker">Unity tool</p>
+  <div class="wrap">
+    <div class="tool-head">
+      <p class="kicker">Unity tool &middot; v1.0.0 &middot; Free &middot; MIT</p>
       <h2>URP Import Helper</h2>
-      <p class="tool-lead">A Unity tool that makes importing into URP easier. It catches standard (Built-in) materials on import, so you never forget to convert them.</p>
-      <dl class="specs">
-        <div><dt>Three modes</dt><dd>Ask (prompts with a pop-up), Convert automatically, or Report Only, which simulates the conversion without changing anything.</dd></div>
-        <div><dt>Clear reports</dt><dd>Shows which materials won't convert and where they're located.</dd></div>
-        <div><dt>Undo</dt><dd>Each converted batch is one named Edit &gt; Undo step.</dd></div>
-        <div><dt>Agent support</dt><dd>Optional CLI and MCP on Unity 6+, so AI agents in Unity can analyze and convert.</dd></div>
-      </dl>
-      <div class="actions">
-        <a class="btn" href="https://github.com/Thomp-Tech/Unity-URP-Import-Helper/releases/latest">Download free on GitHub</a>
-        <a class="link light" href="/urp-import-helper/">How it works</a>
-        <a class="link light" href="/urp-import-helper/docs/">Docs</a>
-      </div>
-      <p class="meta">v1.0.0 &middot; Free &middot; MIT license</p>
+      <p class="tool-lead">Imported a pack and it's all pink? It catches Built-in materials on import and converts them to URP/Lit.</p>
     </div>
-    <figure class="shot">
-      <img src="urp-import-helper/img/review-window.webp" width="784" height="678" alt="URP Import Helper review window: 78 materials ready to convert, 4 with warnings, with Not now and Convert 78 materials buttons" loading="lazy">
-      <figcaption>The review window in Ask mode: 78 ready, 4 with warnings.</figcaption>
+    <figure class="spheres">
+      <img src="images/v2/urp-spheres-1280.webp" srcset="images/v2/urp-spheres-768.webp 768w, images/v2/urp-spheres-1280.webp 1280w" sizes="(max-width: 1200px) 100vw, 1120px" width="1280" height="720" alt="A row of material spheres: one flat magenta like a missing shader, the rest properly lit metal, paint, rubber, gold and glass" loading="lazy">
     </figure>
+    <div class="bento">
+      <figure class="tile tile-shot">
+        <img src="urp-import-helper/img/review-window.webp" width="784" height="678" alt="URP Import Helper review window: 78 materials ready to convert, 4 with warnings" loading="lazy">
+        <figcaption>Ask mode: review, then convert.</figcaption>
+      </figure>
+      <div class="tile">
+        <h3>Three modes</h3>
+        <p>Ask, Convert automatically, or Report Only. Report Only changes nothing.</p>
+      </div>
+      <div class="tile">
+        <h3>Clear reports</h3>
+        <p>Which materials won't convert, and where they are.</p>
+      </div>
+      <div class="tile">
+        <h3>One-step undo</h3>
+        <p>Each batch is one named Edit &gt; Undo step.</p>
+      </div>
+      <div class="tile">
+        <h3>CLI and MCP</h3>
+        <p>Optional on Unity 6+. Let an AI agent analyze and convert.</p>
+      </div>
+    </div>
+    <div class="actions">
+      <a class="btn btn-lg" href="https://github.com/Thomp-Tech/Unity-URP-Import-Helper/releases/latest">Download free on GitHub</a>
+      <a class="btn-ghost" href="/urp-import-helper/">How it works</a>
+      <a class="btn-ghost" href="/urp-import-helper/docs/">Docs</a>
+    </div>
   </div>
 </section>
 
 <section id="devlog" class="devlog">
-  <div class="wrap devlog-row">
-    <h2>DevLog</h2>
-    <p>Short, one-minute devlogs on YouTube as I build my next games. Coming soon.</p>
-    <a class="link" href="https://www.youtube.com/@thomptechdotnet" target="_blank" rel="noopener">YouTube @thomptechdotnet</a>
+  <div class="wrap devlog-grid">
+    <img class="devlog-art" src="images/v2/devlog-camera-960.webp" srcset="images/v2/devlog-camera-600.webp 600w, images/v2/devlog-camera-960.webp 960w" sizes="(max-width: 760px) 100vw, 50vw" width="960" height="720" alt="A small camera on a tabletop tripod, recording light on" loading="lazy">
+    <div class="devlog-copy">
+      <p class="kicker">DevLog</p>
+      <h2>One-minute devlogs.</h2>
+      <p>Short videos on YouTube while I build my next games. Coming soon.</p>
+      <div class="actions">
+        <a class="btn-ghost" href="https://www.youtube.com/@thomptechdotnet" target="_blank" rel="noopener">YouTube @thomptechdotnet</a>
+      </div>
+    </div>
   </div>
 </section>
 
 <section id="contact" class="contact">
-  <div class="wrap contact-grid">
-    <img class="face" src="images/jeff.jpg" width="700" height="865" alt="Jeff Thompson" loading="lazy">
-    <div class="contact-copy">
-      <h2>Hi, I'm Jeff</h2>
-      <p>I'm an indie developer and game creator using Unity. Questions, feedback, or want to work together? Send a message anytime.</p>
-      <a class="email" href="mailto:contact@thomptech.net">contact@thomptech.net</a>
-      <ul class="elsewhere">
-        <li><a href="https://www.youtube.com/@thomptechdotnet" target="_blank" rel="noopener">YouTube</a></li>
-        <li><span>Discord, coming soon</span></li>
-      </ul>
+  <div class="wrap">
+    <div class="contact-card">
+      <img class="face" src="images/v2/jeff-560.webp" width="560" height="692" alt="Jeff Thompson" loading="lazy">
+      <div class="contact-copy">
+        <h2>Hi, I'm Jeff.</h2>
+        <p>Questions, feedback, or a project? Email me.</p>
+        <a class="email" href="mailto:contact@thomptech.net">contact@thomptech.net</a>
+        <ul class="elsewhere">
+          <li><a href="https://www.youtube.com/@thomptechdotnet" target="_blank" rel="noopener">YouTube</a></li>
+          <li><span>Discord, coming soon</span></li>
+        </ul>
+      </div>
     </div>
   </div>
 </section>
@@ -112,5 +133,6 @@
     <a href="mailto:contact@thomptech.net">contact@thomptech.net</a>
   </div>
 </footer>
+<script>document.querySelectorAll(".menu-panel a").forEach(a=>a.addEventListener("click",()=>a.closest("details").open=false))</script>
 </body>
 </html>
