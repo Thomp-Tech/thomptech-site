@@ -4,53 +4,133 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Thomp Tech | Indie games and Unity tools</title>
-<meta name="description" content="Thomp Tech makes indie games and Unity tools. URP Import Helper is out now, free on GitHub.">
-<meta name="theme-color" content="#0B1F3A">
-<link rel="icon" href="favicon.ico" sizes="any">
-<link rel="icon" type="image/png" href="favicon-32.png">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="preload" href="fonts/archivo-var-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="images/v2/hero-primitives-1280.webp" as="image" imagesrcset="images/v2/hero-primitives-768.webp 768w, images/v2/hero-primitives-1280.webp 1280w" imagesizes="(max-width: 760px) 100vw, 75vw">
-<link rel="stylesheet" href="home.css">
+<meta name="description" content="Thomp Tech makes indie games and Unity tools. Seven prototypes in progress. URP Import Helper is out now, free on GitHub.">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/fonts/archivo-var-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/images/v3/hero-ring-lg.webp" as="image" imagesrcset="/images/v3/hero-ring-640.webp 640w, /images/v3/hero-ring-lg.webp 1280w" imagesizes="100vw">
+<link rel="stylesheet" href="/home.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="top">
   <div class="wrap top-row">
-    <a href="/" class="mark"><img src="images/v2/logo-116.webp" alt="Thomp Tech Game Dev" width="58" height="48"></a>
+    <a href="/" class="mark"><img src="/images/v2/logo-116.webp" alt="Thomp Tech Game Dev" width="58" height="48"></a>
     <nav class="nav" aria-label="Main">
-      <a href="#urp-import-helper">URP Import Helper</a>
-      <a href="#devlog">DevLog</a>
-      <a href="#contact">Contact</a>
+      <a href="/prototypes/">Prototypes</a>
+      <a href="/#urp-import-helper">URP Import Helper</a>
+      <a href="/#contact">Contact</a>
       <a class="btn btn-sm" href="https://github.com/Thomp-Tech/Unity-URP-Import-Helper/releases/latest">Download</a>
     </nav>
     <details class="menu">
       <summary aria-label="Menu"><span></span><span></span></summary>
       <div class="menu-panel">
-        <a href="#urp-import-helper">URP Import Helper</a>
-        <a href="#devlog">DevLog</a>
-        <a href="#contact">Contact</a>
-        <a class="btn" href="https://github.com/Thomp-Tech/Unity-URP-Import-Helper/releases/latest">Download free on GitHub</a>
+        <a href="/prototypes/">Prototypes</a>
+        <a href="/#urp-import-helper">URP Import Helper</a>
+        <a href="/#contact">Contact</a>
+        <a class="btn" href="https://github.com/Thomp-Tech/Unity-URP-Import-Helper/releases/latest">Download URP Import Helper</a>
       </div>
     </details>
   </div>
 </header>
 
 <main id="main">
-<section class="hero">
-  <img class="hero-art" src="images/v2/hero-primitives-1280.webp" srcset="images/v2/hero-primitives-768.webp 768w, images/v2/hero-primitives-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 75vw" width="1280" height="720" alt="" fetchpriority="high">
+<section class="hero hero-v3">
+  <img class="hero-bg" src="/images/v3/hero-ring-lg.webp" srcset="/images/v3/hero-ring-640.webp 640w, /images/v3/hero-ring-lg.webp 1280w" sizes="100vw" width="1280" height="720" alt="" fetchpriority="high">
+  <div class="hud-frame" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
   <div class="wrap hero-copy">
+    <p class="hud-label hud-live">Thomp Tech · Online</p>
     <h1>I make games <span class="grad">and Unity tools.</span></h1>
-    <p class="lead">Thomp Tech is Jeff Thompson, solo dev. First release: URP Import Helper. Free on GitHub.</p>
+    <p class="lead">Seven prototypes in the hangar. One tool shipped.</p>
     <div class="actions">
-      <a class="btn btn-lg" href="https://github.com/Thomp-Tech/Unity-URP-Import-Helper/releases/latest">Get URP Import Helper</a>
-      <a class="btn-ghost" href="#urp-import-helper">See what it does</a>
+      <a class="btn btn-lg" href="/prototypes/">See the prototypes</a>
+      <a class="btn-ghost" href="#urp-import-helper">Get URP Import Helper</a>
     </div>
-    <ul class="status" aria-label="Status">
-      <li><b class="dot live"></b>URP Import Helper v1.0.0 <span>Out now</span></li>
-      <li><b class="dot"></b>DevLog <span>Soon</span></li>
-      <li><b class="dot"></b>Games <span>In the works</span></li>
-    </ul>
+    <dl class="readouts">
+      <div><dt>Prototypes</dt><dd>7</dd></div>
+      <div><dt>URP Import Helper</dt><dd>v1.0.0</dd></div>
+      <div><dt>Steam pages</dt><dd>Soon</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section id="prototypes" class="protos">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <p class="hud-label">Hangar · 7 prototypes</p>
+        <h2>Prototypes</h2>
+        <p class="sec-lead">Concept art, then a Gemini prototype, then Unity. Here's where each one stands.</p>
+      </div>
+      <a class="btn-ghost" href="/prototypes/">All prototypes</a>
+    </div>
+    <div class="pgrid">
+<a class="pcard hud" href="/prototypes/draft-protocol/">
+  <span class="pcard-img"><img src="/images/prototypes/draft-protocol/unity-hex-640.webp" srcset="/images/prototypes/draft-protocol/unity-hex-640.webp 640w, /images/prototypes/draft-protocol/unity-hex-lg.webp 1280w" sizes="(max-width: 760px) 100vw, (max-width: 1100px) 50vw, 33vw" width="1280" height="720" alt="Unity build: hex map around the reactor" loading="lazy"></span>
+  <span class="pcard-body">
+    <span class="hud-label">Unity prototype</span>
+    <span class="pcard-name">Draft Protocol</span>
+    <span class="pcard-line">Tower defense where every level-up is a draft.</span>
+    <span class="chip chip-steam">Steam page soon</span>
+  </span>
+</a>
+<a class="pcard hud" href="/prototypes/slot-survivor/">
+  <span class="pcard-img"><img src="/images/prototypes/slot-survivor/unity-640.webp" srcset="/images/prototypes/slot-survivor/unity-640.webp 640w, /images/prototypes/slot-survivor/unity-lg.webp 1280w" sizes="(max-width: 760px) 100vw, (max-width: 1100px) 50vw, 33vw" width="1280" height="720" alt="Unity prototype: greybox arena with the cube boss" loading="lazy"></span>
+  <span class="pcard-body">
+    <span class="hud-label">Unity prototype</span>
+    <span class="pcard-name">Slot Survivor</span>
+    <span class="pcard-line">Survivor-like. Every level-up spins the slots.</span>
+    <span class="chip chip-steam">Steam page soon</span>
+  </span>
+</a>
+<a class="pcard hud" href="/prototypes/carrier-deck/">
+  <span class="pcard-img"><img src="/images/prototypes/carrier-deck/gemini-640.webp" srcset="/images/prototypes/carrier-deck/gemini-640.webp 640w, /images/prototypes/carrier-deck/gemini-lg.webp 1280w" sizes="(max-width: 760px) 100vw, (max-width: 1100px) 50vw, 33vw" width="1280" height="638" alt="Gemini prototype: lined up on the deck" loading="lazy"></span>
+  <span class="pcard-body">
+    <span class="hud-label">Gemini prototype</span>
+    <span class="pcard-name">Carrier Deck</span>
+    <span class="pcard-line">Land · Learn · Master.</span>
+    <span class="chip chip-steam">Steam page soon</span>
+  </span>
+</a>
+<a class="pcard hud" href="/prototypes/time-shift-arena/">
+  <span class="pcard-img"><img src="/images/prototypes/time-shift-arena/gemini-640.webp" srcset="/images/prototypes/time-shift-arena/gemini-640.webp 640w, /images/prototypes/time-shift-arena/gemini-lg.webp 1280w" sizes="(max-width: 760px) 100vw, (max-width: 1100px) 50vw, 33vw" width="1280" height="720" alt="Tactical PoC: radar route to the artifact" loading="lazy"></span>
+  <span class="pcard-body">
+    <span class="hud-label">Gemini prototype</span>
+    <span class="pcard-name">Time Shift Arena</span>
+    <span class="pcard-line">The maze rearranges every 20 seconds.</span>
+    <span class="chip chip-steam">Steam page soon</span>
+  </span>
+</a>
+<a class="pcard hud" href="/prototypes/micro-flyer/">
+  <span class="pcard-img"><img src="/images/prototypes/micro-flyer/gemini-640.webp" srcset="/images/prototypes/micro-flyer/gemini-640.webp 640w, /images/prototypes/micro-flyer/gemini-lg.webp 1280w" sizes="(max-width: 760px) 100vw, (max-width: 1100px) 50vw, 33vw" width="1280" height="720" alt="Gemini prototype: rings over low-poly hills" loading="lazy"></span>
+  <span class="pcard-body">
+    <span class="hud-label">Gemini prototype</span>
+    <span class="pcard-name">Micro-Flyer</span>
+    <span class="pcard-line">A tiny flyer and a checkpoint course.</span>
+    <span class="chip chip-steam">Steam page soon</span>
+  </span>
+</a>
+<a class="pcard hud" href="/prototypes/insect-flying/">
+  <span class="pcard-img"><img src="/images/prototypes/insect-flying/gemini-640.webp" srcset="/images/prototypes/insect-flying/gemini-640.webp 640w, /images/prototypes/insect-flying/gemini-lg.webp 1280w" sizes="(max-width: 760px) 100vw, (max-width: 1100px) 50vw, 33vw" width="1280" height="720" alt="Gemini prototype: a bee over oversized flowers" loading="lazy"></span>
+  <span class="pcard-body">
+    <span class="hud-label">Gemini prototype</span>
+    <span class="pcard-name">Insect Flying</span>
+    <span class="pcard-line">3D insect flight.</span>
+    <span class="chip chip-steam">Steam page soon</span>
+  </span>
+</a>
+<a class="pcard hud" href="/prototypes/alien-robot-factory/">
+  <span class="pcard-img"><img src="/images/prototypes/alien-robot-factory/concept-hall-640.webp" srcset="/images/prototypes/alien-robot-factory/concept-hall-640.webp 640w, /images/prototypes/alien-robot-factory/concept-hall-lg.webp 1280w" sizes="(max-width: 760px) 100vw, (max-width: 1100px) 50vw, 33vw" width="1280" height="720" alt="Concept: the factory floor" loading="lazy"></span>
+  <span class="pcard-body">
+    <span class="hud-label">Concept art</span>
+    <span class="pcard-name">Alien Robot Factory</span>
+    <span class="pcard-line">Concept stage.</span>
+    <span class="chip chip-steam">Steam page soon</span>
+  </span>
+</a>
+</div>
   </div>
 </section>
 
@@ -62,29 +142,17 @@
       <p class="tool-lead">Imported a pack and it's all pink? It catches Built-in materials on import and converts them to URP/Lit.</p>
     </div>
     <figure class="spheres">
-      <img src="images/v2/urp-spheres-1280.webp" srcset="images/v2/urp-spheres-768.webp 768w, images/v2/urp-spheres-1280.webp 1280w" sizes="(max-width: 1200px) 100vw, 1120px" width="1280" height="720" alt="A row of material spheres: one flat magenta like a missing shader, the rest properly lit metal, paint, rubber, gold and glass" loading="lazy">
+      <img src="/images/v2/urp-spheres-1280.webp" srcset="/images/v2/urp-spheres-768.webp 768w, /images/v2/urp-spheres-1280.webp 1280w" sizes="(max-width: 1200px) 100vw, 1120px" width="1280" height="720" alt="A row of material spheres: one flat magenta like a missing shader, the rest properly lit metal, paint, rubber, gold and glass" loading="lazy">
     </figure>
     <div class="bento">
       <figure class="tile tile-shot">
-        <img src="urp-import-helper/img/review-window.webp" width="784" height="678" alt="URP Import Helper review window: 78 materials ready to convert, 4 with warnings" loading="lazy">
+        <img src="/urp-import-helper/img/review-window.webp" width="784" height="678" alt="URP Import Helper review window: 78 materials ready to convert, 4 with warnings" loading="lazy">
         <figcaption>Ask mode: review, then convert.</figcaption>
       </figure>
-      <div class="tile">
-        <h3>Three modes</h3>
-        <p>Ask, Convert automatically, or Report Only. Report Only changes nothing.</p>
-      </div>
-      <div class="tile">
-        <h3>Clear reports</h3>
-        <p>Which materials won't convert, and where they are.</p>
-      </div>
-      <div class="tile">
-        <h3>One-step undo</h3>
-        <p>Each batch is one named Edit &gt; Undo step.</p>
-      </div>
-      <div class="tile">
-        <h3>CLI and MCP</h3>
-        <p>Optional on Unity 6+. Let an AI agent analyze and convert.</p>
-      </div>
+      <div class="tile"><h3>Three modes</h3><p>Ask, Convert automatically, or Report Only. Report Only changes nothing.</p></div>
+      <div class="tile"><h3>Clear reports</h3><p>Which materials won't convert, and where they are.</p></div>
+      <div class="tile"><h3>One-step undo</h3><p>Each batch is one named Edit &gt; Undo step.</p></div>
+      <div class="tile"><h3>CLI and MCP</h3><p>Optional on Unity 6+. Let an AI agent analyze and convert.</p></div>
     </div>
     <div class="actions">
       <a class="btn btn-lg" href="https://github.com/Thomp-Tech/Unity-URP-Import-Helper/releases/latest">Download free on GitHub</a>
@@ -94,24 +162,10 @@
   </div>
 </section>
 
-<section id="devlog" class="devlog">
-  <div class="wrap devlog-grid">
-    <img class="devlog-art" src="images/v2/devlog-camera-960.webp" srcset="images/v2/devlog-camera-600.webp 600w, images/v2/devlog-camera-960.webp 960w" sizes="(max-width: 760px) 100vw, 50vw" width="960" height="720" alt="A small camera on a tabletop tripod, recording light on" loading="lazy">
-    <div class="devlog-copy">
-      <p class="kicker">DevLog</p>
-      <h2>One-minute devlogs.</h2>
-      <p>Short videos on YouTube while I build my next games. Coming soon.</p>
-      <div class="actions">
-        <a class="btn-ghost" href="https://www.youtube.com/@thomptechdotnet" target="_blank" rel="noopener">YouTube @thomptechdotnet</a>
-      </div>
-    </div>
-  </div>
-</section>
-
 <section id="contact" class="contact">
   <div class="wrap">
     <div class="contact-card">
-      <img class="face" src="images/v2/jeff-560.webp" width="560" height="692" alt="Jeff Thompson" loading="lazy">
+      <img class="face" src="/images/v2/jeff-560.webp" width="560" height="692" alt="Jeff Thompson" loading="lazy">
       <div class="contact-copy">
         <h2>Hi, I'm Jeff.</h2>
         <p>Questions, feedback, or a project? Email me.</p>
@@ -125,10 +179,9 @@
   </div>
 </section>
 </main>
-
 <footer class="foot">
   <div class="wrap foot-row">
-    <img src="images/v2/logo-116.webp" alt="Thomp Tech" width="39" height="32" loading="lazy">
+    <img src="/images/v2/logo-116.webp" alt="Thomp Tech" width="39" height="32" loading="lazy">
     <p>&copy; 2026 Thomp Tech</p>
     <a href="mailto:contact@thomptech.net">contact@thomptech.net</a>
   </div>
