@@ -484,3 +484,6 @@ a,button,summary{touch-action:manipulation}
 .wcard-big .wcard-img{aspect-ratio:16/9;min-height:0}
 .wcard-cta-top .wcard-cta{top:14px;bottom:auto}
 .wcard-img .wcard-noimg img{position:static;inset:auto}
+/* v8: hero is image + tag only */
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+@media (max-width:760px){.hero5{display:block;height:auto;min-height:0;background:none}.hero5-bg{display:block}}
