@@ -407,3 +407,7 @@ a,button,summary{touch-action:manipulation}
   .hero5 .hero4-tag{top:16px;bottom:auto}
   .about5{grid-template-columns:1fr;gap:var(--s3)}
 }
+
+/* old #work links still land on the section */
+.work{position:relative}
+.anchor-alias{position:absolute;top:0;left:0}
