@@ -474,3 +474,13 @@ a,button,summary{touch-action:manipulation}
 }
 @media (max-width:900px){.wcard-big .wcard-img{aspect-ratio:16/9;min-height:0;height:auto}}
 .step-gallery:not(.two) .lb img{aspect-ratio:auto;height:auto}
+/* card with no real image yet: branded navy tile */
+.wcard-noimg{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;background:radial-gradient(70% 90% at 50% 110%,rgba(0,138,254,.35),transparent 70%),linear-gradient(180deg,#05284f,var(--navy));border-bottom:1px solid var(--line)}
+.wcard-noimg::before{content:"";position:absolute;inset:14px;border:1px solid rgba(153,157,163,.22);border-radius:4px}
+.wcard-noimg img{height:48px;width:auto;opacity:.9}
+.wcard-noimg b{font:800 clamp(28px,3vw,40px)/1 var(--display);font-stretch:108%;letter-spacing:-.02em;color:#fff}
+.wcard-img{min-height:0}
+.wcard-img img{position:absolute;inset:0}
+.wcard-big .wcard-img{aspect-ratio:16/9;min-height:0}
+.wcard-cta-top .wcard-cta{top:14px;bottom:auto}
+.wcard-img .wcard-noimg img{position:static;inset:auto}
