@@ -400,7 +400,7 @@ a,button,summary{touch-action:manipulation}
 .about5 .links4{margin-top:var(--s4)}
 @media (max-width:760px){
   .hero5{height:auto;aspect-ratio:auto;min-height:0;flex-direction:column;align-items:stretch;background:#0b1f3a}
-  .hero5-bg{position:relative;height:auto;aspect-ratio:1/1;object-position:50% 50%}
+  .hero5-bg{position:relative;height:auto;aspect-ratio:770/720;object-position:50% 50%}
   .hero5::after{display:none}
   .hero5-copy{justify-content:space-between;gap:var(--s3);padding-block:var(--s4)}
   .hero5 h1{font-size:30px;text-shadow:none}
@@ -411,3 +411,5 @@ a,button,summary{touch-action:manipulation}
 /* old #work links still land on the section */
 .work{position:relative}
 .anchor-alias{position:absolute;top:0;left:0}
+.hero5 picture{display:contents}
+@media (max-width:760px){.hero5 h1{font-size:26px;white-space:nowrap}.hero5 .btn{white-space:nowrap;min-height:46px;padding:0 18px;font-size:16px}}
