@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <rect width="1600" height="900" fill="#0B1F3A"/>
+  <!-- fine grid -->
+  <defs>
+    <pattern id="g" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#fff" stroke-opacity=".05" stroke-width="2"/>
+    </pattern>
+  </defs>
+  <rect width="1600" height="900" fill="url(#g)"/>
+  <!-- video frame -->
+  <rect x="320" y="150" width="960" height="540" rx="18" fill="#10284a" stroke="#fff" stroke-opacity=".18" stroke-width="3"/>
+  <!-- play button -->
+  <circle cx="800" cy="420" r="92" fill="#1E8BFF"/>
+  <path d="M772 371 L772 469 L854 420 Z" fill="#fff"/>
+  <!-- scrubber: one-minute timeline -->
+  <rect x="384" y="618" width="832" height="8" rx="4" fill="#fff" fill-opacity=".18"/>
+  <rect x="384" y="618" width="514" height="8" rx="4" fill="#1E8BFF"/>
+  <circle cx="898" cy="622" r="14" fill="#fff"/>
+</svg>

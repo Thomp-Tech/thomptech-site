@@ -13,7 +13,7 @@ h3{font-size:1.15rem;font-weight:700}
 nav{display:flex;gap:28px}
 nav a{color:var(--navy);text-decoration:none;font-weight:700;font-size:.95rem}
 nav a:hover{color:var(--blue)}
-.hero{min-height:600px;display:flex;align-items:flex-start;padding-top:15px;background:linear-gradient(90deg,rgba(255,255,255,.88) 0%,rgba(255,255,255,.6) 40%,rgba(255,255,255,0) 68%),url(images/hero.webp) center/cover}
+.hero{min-height:600px;display:flex;align-items:flex-start;padding-top:15px;background:linear-gradient(90deg,#fff 0%,#fff 38%,rgba(255,255,255,.55) 52%,rgba(255,255,255,0) 66%),url(images/hero-lines.svg) right max(24px,calc(50% - 600px)) center/auto 92% no-repeat,linear-gradient(rgba(11,31,58,.07) 1px,transparent 1px) 0 0/120px 120px,linear-gradient(90deg,rgba(11,31,58,.07) 1px,transparent 1px) 0 0/120px 120px,linear-gradient(rgba(11,31,58,.035) 1px,transparent 1px) 0 0/24px 24px,linear-gradient(90deg,rgba(11,31,58,.035) 1px,transparent 1px) 0 0/24px 24px,var(--bg2);border-bottom:1px solid #e3e9f2}
 .hero-inner{width:100%}
 .hero h1{font-size:clamp(2.2rem,5vw,3.8rem);font-weight:900;max-width:640px;margin-bottom:.2em}
 .hero h1 span{color:var(--blue)}
@@ -44,7 +44,7 @@ nav a:hover{color:var(--blue)}
 .past{text-align:center;margin-top:40px}.past p{margin:.3em 0}.muted{color:#8a96aa;font-style:italic}
 .about{display:grid;grid-template-columns:340px 1fr;gap:56px;align-items:center}
 .headshot{border-radius:16px;box-shadow:0 12px 30px rgba(11,31,58,.18);aspect-ratio:4/5;object-fit:cover;width:100%}
-.contact{background:linear-gradient(rgba(243,246,251,.92),rgba(243,246,251,.92)),url(images/desk-window.webp) center/cover}
+.contact{background:radial-gradient(rgba(11,31,58,.13) 1px,transparent 1.5px) 0 0/22px 22px,var(--bg2);border-top:1px solid #e3e9f2}
 .contact-inner{max-width:720px}
 .email a{color:var(--blue);font-weight:600}
 .center-btns{justify-content:center}
@@ -64,7 +64,7 @@ nav a:hover{color:var(--blue)}
  .brand img{height:48px}
  nav{flex-wrap:wrap;justify-content:center;gap:6px 14px}
  html{scroll-padding-top:120px}
- .hero{min-height:520px;background:linear-gradient(rgba(255,255,255,.82),rgba(255,255,255,.55)),url(images/hero.webp) 70% center/cover}
+ .hero{min-height:520px;background:linear-gradient(rgba(11,31,58,.045) 1px,transparent 1px) 0 0/24px 24px,linear-gradient(90deg,rgba(11,31,58,.045) 1px,transparent 1px) 0 0/24px 24px,var(--bg2)}
  .cards{grid-template-columns:1fr}
  .section{padding:60px 0}
  .foot-row{flex-direction:column;text-align:center}
