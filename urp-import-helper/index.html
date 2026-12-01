@@ -1,22 +1,25 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>URP Import Helper | Thomp Tech</title>
 <meta name="description" content="URP Import Helper detects materials from imported Unity asset packages so you never forget to convert them.">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800;900&family=Inter:wght@400;500;600&family=Pacifico&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/urp-import-helper/urpih.css"><link rel="stylesheet" href="/js/lightbox.css">
-<link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" type="image/png" href="/favicon-32.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#f8f8f5">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/site.css?v=16">
+<link rel="stylesheet" href="/urp-import-helper/urpih.css">
+<link rel="stylesheet" href="/js/lightbox.css">
 </head>
 <body>
-<header class="site-header">
-  <div class="wrap nav-row">
-    <a href="/" class="brand"><img src="/images/logo-float.png?v=2" alt="Thomp Tech Game Dev logo"></a>
-    <nav><a href="#how">How it works</a><a href="#features">Features</a><a href="/urp-import-helper/docs/">Docs</a><a href="/#contact">Contact</a></nav>
-  </div>
+<a class="skip" href="#main">Skip to content</a>
+<header class="header wrap" id="top">
+  <a class="brand" href="/"><img src="/images/brand/logo-tt-156.webp" srcset="/images/brand/logo-tt-156.webp 1x, /images/brand/logo-tt-312.webp 2x, /images/brand/logo-tt-468.webp 3x" width="156" height="128" alt="Thomp Tech Game Dev, home"></a>
+  <nav class="header-nav" aria-label="Main"><a href="/prototypes/">Prototypes</a><a href="/#unity-tools" aria-current="page">Unity Tools</a><a href="/about/">About</a></nav>
 </header>
-
+<main id="main">
 <section class="urp-hero">
   <div class="wrap">
     <h1>URP Import Helper detects imported standard materials so you never forget to convert them.</h1>
@@ -89,15 +92,13 @@
     <p class="support">Questions? <a href="mailto:contact@thomptech.net">contact@thomptech.net</a></p>
   </div>
 </section>
-
-<footer class="site-footer">
-  <div class="wrap foot-row">
-    <img src="/images/logo-transparent.png" alt="Thomp Tech logo">
-    <p class="script">We make it so you play it!</p>
-    <p class="copy">&copy; 2026 Thomp Tech &middot; <a href="mailto:contact@thomptech.net">contact@thomptech.net</a></p>
-  </div>
+</main>
+<footer class="footer wrap">
+  <a class="footer-brand" href="/"><img src="/images/brand/logo-tt-60.webp" srcset="/images/brand/logo-tt-60.webp 1x, /images/brand/logo-tt-120.webp 2x" width="60" height="49" alt="Thomp Tech Game Dev, home" loading="lazy"></a>
+  <span>&copy; 2026 Thomp Tech</span>
+  <a href="mailto:contact@thomptech.net">contact@thomptech.net</a>
+  <a class="to-top" href="#top">Back to top <span aria-hidden="true">↑</span></a>
 </footer>
-<script>(()=>{const h=document.querySelector(".site-header"),f=()=>h.classList.toggle("scrolled",scrollY>40);addEventListener("scroll",f,{passive:true});f()})();</script>
 <script src="/js/lightbox.js" defer></script>
 </body>
 </html>
