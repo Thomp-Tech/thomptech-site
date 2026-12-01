@@ -111,6 +111,8 @@ a:focus-visible,summary:focus-visible,button:focus-visible{outline:3px solid var
 .about{display:grid;grid-template-columns:1fr 1fr;gap:55px;margin-top:72px;margin-bottom:62px;padding-top:22px;border-top:1px solid var(--ink)}
 .about h2{font-size:31px;letter-spacing:-1px;line-height:1.1;margin:0}
 .about p{font-size:15px;color:var(--muted);max-width:520px;margin:4px 0 14px}
+.about-body{display:flex;gap:26px;align-items:flex-start}
+.about-photo{width:132px;height:132px;object-fit:cover;flex:none}
 .about-links{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:10px 24px;font-size:14px;font-weight:700}
 .about-links a{border-bottom:1px solid currentColor}
 @media (hover:hover){.about-links a:hover{color:var(--blue-ink)}}
