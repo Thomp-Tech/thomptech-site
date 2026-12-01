@@ -5,85 +5,66 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Draft Protocol | Thomp Tech</title>
 <meta name="description" content="Draft Protocol: Tower defense where every level-up is a draft. A Thomp Tech prototype.">
-<meta name="theme-color" content="#ffffff">
+<meta name="theme-color" content="#f8f8f5">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" href="/favicon-32.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="preload" href="/fonts/archivo-var-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/home.css">
+<link rel="stylesheet" href="/site.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header class="top">
-  <div class="wrap top-row">
-    <a href="/" class="mark"><img src="/images/brand/logo-nav.webp" alt="Thomp Tech Game Dev, home" width="70" height="58"><span class="mark-name">Thomp Tech</span></a>
-    <nav class="nav" aria-label="Main"><a href="/prototypes/">Prototypes</a><a href="/#urp-import-helper">Tools</a><a href="/#about">About</a></nav>
-    <details class="menu">
-      <summary aria-label="Menu"><span></span><span></span></summary>
-      <div class="menu-panel"><a href="/prototypes/">Prototypes</a><a href="/#urp-import-helper">Tools</a><a href="/#about">About</a></div>
-    </details>
-  </div>
+<header class="header wrap" id="top">
+  <a class="brand" href="/"><img src="/images/brand/logo-tt-156.webp" srcset="/images/brand/logo-tt-156.webp 1x, /images/brand/logo-tt-312.webp 2x, /images/brand/logo-tt-468.webp 3x" width="156" height="128" alt="Thomp Tech Game Dev, home"></a>
+  <nav class="header-nav" aria-label="Main"><a href="/prototypes/" aria-current="page">Prototypes</a><a href="/#unity-tools">Unity Tools</a><a href="/#about">About</a></nav>
 </header>
-
 <main id="main">
-<section class="proto-hero">
-  <img src="/images/prototypes/draft-protocol/jeff-unity-poc-640.webp" srcset="/images/prototypes/draft-protocol/jeff-unity-poc-640.webp 640w, /images/prototypes/draft-protocol/jeff-unity-poc-lg.webp 1600w" sizes="100vw" width="1600" height="896" alt="" class="proto-hero-bg">
-  <div class="wrap proto-hero-copy">
-    <p class="crumbs"><a href="/prototypes/">Prototypes</a> <span aria-hidden="true">/</span> Draft Protocol</p>
-    <h1>Draft Protocol</h1>
-    <p class="lead">Tower defense where every level-up is a draft.</p>
-    <span class="tags">Systems · Tools · Gameplay</span>
+<section class="page-head proto-head wrap">
+  <p class="crumbs"><a href="/prototypes/">Prototypes</a> <span aria-hidden="true">/</span> Draft Protocol</p>
+  <h1>Draft Protocol</h1>
+  <p class="intro">Tower defense where every level-up is a draft.</p>
+  <span class="category">Systems / Tools / Gameplay</span>
+</section>
+<div class="wrap"><figure class="proto-hero-img"><img src="/images/prototypes/draft-protocol/jeff-unity-poc-640.webp" srcset="/images/prototypes/draft-protocol/jeff-unity-poc-640.webp 640w, /images/prototypes/draft-protocol/jeff-unity-poc-lg.webp 1600w" sizes="(max-width: 1600px) 100vw, 1600px" width="1600" height="896" alt=""></figure></div>
+<section class="case wrap">
+  <dl class="case-meta"><div><dt>Role</dt><dd><span class="ph">Jeff: solo / your role</span></dd></div><div><dt>Engine</dt><dd>Unity · Gemini</dd></div><div><dt>Duration</dt><dd><span class="ph">Jeff: how long</span></dd></div><div><dt>Status</dt><dd>Unity prototype</dd></div></dl>
+  <div class="case-sys">
+    <h2>Key systems</h2>
+    <ul><li><h3>Level-up draft</h3><p>Pick a new turret or upgrade a matching one. Rerolls.</p></li><li><h3>Level builder</h3><p>Gates, reactor, lanes, terrain, map size, color themes, seed.</p></li><li><h3>Waves and counters</h3><p>6 waves on a hex map. Armor only a railgun cracks.</p></li><li><h3>Enemy roster</h3><p>Runner, Juggernaut, Saboteur.</p></li></ul>
   </div>
 </section>
-<section class="case">
-  <div class="wrap case-grid">
-    <dl class="case-meta"><div><dt>Role</dt><dd><span class="ph">Jeff: solo / your role</span></dd></div><div><dt>Engine</dt><dd>Unity · Gemini</dd></div><div><dt>Duration</dt><dd><span class="ph">Jeff: how long</span></dd></div><div><dt>Status</dt><dd>Unity prototype</dd></div></dl>
-    <div class="case-sys">
-      <h2>Key systems</h2>
-      <ul><li><h3>Level-up draft</h3><p>Pick a new turret or upgrade a matching one. Rerolls.</p></li><li><h3>Level builder</h3><p>Gates, reactor, lanes, terrain, map size, color themes, seed.</p></li><li><h3>Waves and counters</h3><p>6 waves on a hex map. Armor only a railgun cracks.</p></li><li><h3>Enemy roster</h3><p>Runner, Juggernaut, Saboteur.</p></li></ul>
-    </div>
-  </div>
-</section>
-<section class="progress">
-  <div class="wrap">
-    <h2>Build log</h2>
-    <ol class="timeline">
+<section class="progress wrap">
+  <div class="section-head"><h2>Build log</h2><span>5 stages</span></div>
+  <ol class="timeline">
 <li class="step step-concept">
-  <div class="step-mark"><span>01</span></div>
-  <div class="step-body"><p class="hud-label">Concept</p><h3>Concept art</h3></div>
+  <div class="step-body"><p class="category">01 / Concept</p><h3>Concept art</h3></div>
   <div class="step-gallery two"><figure><a class="lb" href="/images/prototypes/draft-protocol/jeff-concept-map-lg.webp" data-caption="Concept: Outpost-7 map, turret draft cards"><img src="/images/prototypes/draft-protocol/jeff-concept-map-640.webp" srcset="/images/prototypes/draft-protocol/jeff-concept-map-640.webp 640w, /images/prototypes/draft-protocol/jeff-concept-map-lg.webp 1600w" sizes="(max-width: 760px) 100vw, 45vw" width="1600" height="900" alt="Concept: Outpost-7 map, turret draft cards" loading="lazy"><span class="lb-zoom" aria-hidden="true"></span></a><figcaption>Outpost-7 map, turret draft cards</figcaption></figure><figure><a class="lb" href="/images/prototypes/draft-protocol/jeff-concept-cards-lg.webp" data-caption="Concept: choose 1 card"><img src="/images/prototypes/draft-protocol/jeff-concept-cards-640.webp" srcset="/images/prototypes/draft-protocol/jeff-concept-cards-640.webp 640w, /images/prototypes/draft-protocol/jeff-concept-cards-lg.webp 1600w" sizes="(max-width: 760px) 100vw, 45vw" width="1600" height="900" alt="Concept: choose 1 card" loading="lazy"><span class="lb-zoom" aria-hidden="true"></span></a><figcaption>Choose 1 card</figcaption></figure></div>
 </li>
 <li class="step step-gemini">
-  <div class="step-mark"><span>02</span></div>
-  <div class="step-body"><p class="hud-label">Gemini</p><h3>Gemini v3 prototype</h3><ul class="facts"><li>Lane tower defense.</li><li>Gates left, right and top. One core.</li><li>Mortar turret with an elevation bonus.</li><li>Rad shards.</li></ul></div>
+  <div class="step-body"><p class="category">02 / Gemini</p><h3>Gemini v3 prototype</h3><ul class="facts"><li>Lane tower defense.</li><li>Gates left, right and top. One core.</li><li>Mortar turret with an elevation bonus.</li><li>Rad shards.</li></ul></div>
   
 </li>
 <li class="step step-gemini">
-  <div class="step-mark"><span>03</span></div>
-  <div class="step-body"><p class="hud-label">Gemini</p><h3>Step 2: Multi-Lane &amp; Hard Counters</h3><ul class="facts"><li>Armor that takes a railgun to crack.</li><li>Waves 3/10.</li><li>Leaked kills mean missed XP.</li></ul></div>
+  <div class="step-body"><p class="category">03 / Gemini</p><h3>Step 2: Multi-Lane &amp; Hard Counters</h3><ul class="facts"><li>Armor that takes a railgun to crack.</li><li>Waves 3/10.</li><li>Leaked kills mean missed XP.</li></ul></div>
   <div class="step-gallery"><figure><a class="lb" href="/images/prototypes/draft-protocol/jeff-gemini-step2-lg.webp" data-caption="Gemini Step 2: railgun cracking armor, wave 3/10"><img src="/images/prototypes/draft-protocol/jeff-gemini-step2-640.webp" srcset="/images/prototypes/draft-protocol/jeff-gemini-step2-640.webp 640w, /images/prototypes/draft-protocol/jeff-gemini-step2-lg.webp 1600w" sizes="(max-width: 760px) 100vw, 45vw" width="1600" height="1014" alt="Gemini Step 2: railgun cracking armor, wave 3/10" loading="lazy"><span class="lb-zoom" aria-hidden="true"></span></a><figcaption>Railgun cracking armor, wave 3/10</figcaption></figure></div>
 </li>
 <li class="step step-gemini">
-  <div class="step-mark"><span>04</span></div>
-  <div class="step-body"><p class="hud-label">Gemini</p><h3>Outpost-7</h3><ul class="facts"><li>Draft screen: build a Cannon or a Gatling, or upgrade a matching turret.</li><li>Rerolls.</li><li>Three gates into one reactor.</li><li>Runner, Juggernaut, Saboteur.</li></ul></div>
+  <div class="step-body"><p class="category">04 / Gemini</p><h3>Outpost-7</h3><ul class="facts"><li>Draft screen: build a Cannon or a Gatling, or upgrade a matching turret.</li><li>Rerolls.</li><li>Three gates into one reactor.</li><li>Runner, Juggernaut, Saboteur.</li></ul></div>
   
 </li>
 <li class="step step-unity">
-  <div class="step-mark"><span>05</span></div>
-  <div class="step-body"><p class="hud-label">Unity</p><h3>Unity prototype</h3><ul class="facts"><li>Hex map, reactor, 6 waves.</li><li>Level-up turret drafts with rerolls.</li><li>Level builder: gates, reactor, lanes, terrain, map size, color themes, seed.</li></ul></div>
+  <div class="step-body"><p class="category">05 / Unity</p><h3>Unity prototype</h3><ul class="facts"><li>Hex map, reactor, 6 waves.</li><li>Level-up turret drafts with rerolls.</li><li>Level builder: gates, reactor, lanes, terrain, map size, color themes, seed.</li></ul></div>
   <div class="step-gallery"><figure><a class="lb" href="/images/prototypes/draft-protocol/jeff-unity-poc-lg.webp" data-caption="Unity POC: hex map, reactor, wave 4/6"><img src="/images/prototypes/draft-protocol/jeff-unity-poc-640.webp" srcset="/images/prototypes/draft-protocol/jeff-unity-poc-640.webp 640w, /images/prototypes/draft-protocol/jeff-unity-poc-lg.webp 1600w" sizes="(max-width: 760px) 100vw, 45vw" width="1600" height="896" alt="Unity POC: hex map, reactor, wave 4/6" loading="lazy"><span class="lb-zoom" aria-hidden="true"></span></a><figcaption>Hex map, reactor, wave 4/6</figcaption></figure></div>
 </li>
-    </ol>
-    <aside class="next-up">
-      <h2>Next</h2>
-      <p><span class="ph">Jeff: what you&#x27;d build next</span></p>
-    </aside>
-  </div>
+  </ol>
+  <aside class="next-up">
+    <h2>Next</h2>
+    <p><span class="ph">Jeff: what you&#x27;d build next</span></p>
+  </aside>
 </section>
-<nav class="proto-nav wrap" aria-label="More projects">
-  <a href="/prototypes/alien-robot-factory/"><span class="hud-label">Previous</span>Alien Robot Factory</a>
+<nav class="proto-nav wrap" aria-label="More prototypes">
+  <a href="/prototypes/slot-survivor/"><span class="category">Previous</span>Slot Survivor</a>
   <a href="/prototypes/">All prototypes</a>
-  <a href="/prototypes/slot-survivor/"><span class="hud-label">Next</span>Slot Survivor</a>
+  <a href="/prototypes/carrier-deck/"><span class="category">Next</span>Carrier Deck</a>
 </nav>
 </main>
 <dialog class="lightbox" aria-label="Image viewer">
@@ -91,17 +72,14 @@
   <button class="lb-close" type="button" aria-label="Close">×</button>
   <button class="lb-prev" type="button" aria-label="Previous image">‹</button>
   <button class="lb-next" type="button" aria-label="Next image">›</button>
-  <p class="lb-count hud-label" aria-live="polite"></p>
+  <p class="lb-count" aria-live="polite"></p>
 </dialog>
 <script src="/js/proto-lightbox.js" defer></script>
-<footer class="foot">
-  <div class="wrap foot-row">
-    <a class="foot-mark" href="/"><img src="/images/brand/logo-foot.webp" alt="Thomp Tech Game Dev" width="58" height="48" loading="lazy"></a>
-    <nav class="foot-nav" aria-label="Footer"><a href="/prototypes/">Prototypes</a><a href="/#urp-import-helper">Tools</a><a href="/#about">About</a></nav>
-    <p>&copy; 2026 Thomp Tech</p>
-    <a href="mailto:contact@thomptech.net">contact@thomptech.net</a>
-  </div>
+<footer class="footer wrap">
+  <a class="footer-brand" href="/"><img src="/images/brand/logo-tt-60.webp" srcset="/images/brand/logo-tt-60.webp 1x, /images/brand/logo-tt-120.webp 2x" width="60" height="49" alt="Thomp Tech Game Dev, home" loading="lazy"></a>
+  <span>&copy; 2026 Thomp Tech</span>
+  <a href="mailto:contact@thomptech.net">contact@thomptech.net</a>
+  <a class="to-top" href="#top">Back to top <span aria-hidden="true">↑</span></a>
 </footer>
-<script>document.querySelectorAll(".menu-panel a").forEach(a=>a.addEventListener("click",()=>a.closest("details").open=false))</script>
 </body>
 </html>
