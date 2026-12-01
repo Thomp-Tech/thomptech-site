@@ -56,9 +56,9 @@ a:focus-visible,summary:focus-visible,button:focus-visible{outline:3px solid var
 .flight-frame img{object-position:50% 25%}
 .flight-caption{position:absolute;right:22px;top:0;margin:0;color:#fff;font-size:14px;font-weight:700;letter-spacing:1px;text-transform:uppercase;display:flex;gap:20px;line-height:17px}
 .flight-caption span:last-child{font-weight:400;color:#bad0df}
-.draft-frame{position:absolute;left:0;bottom:23px;width:62%;height:49%;border:5px solid var(--paper);overflow:hidden;transform:rotate(-4deg)}
+.draft-frame{position:absolute;left:0;bottom:52px;width:62%;height:49%;border:5px solid var(--paper);overflow:hidden;transform:rotate(-4deg)}
 .draft-frame img{object-position:center 38%}
-.draft-caption{position:absolute;z-index:2;left:5px;bottom:0;margin:0;font-size:14px;font-weight:700;letter-spacing:1px;text-transform:uppercase}
+.draft-caption{position:absolute;z-index:2;left:5px;bottom:4px;margin:0;font-size:14px;font-weight:700;letter-spacing:1px;text-transform:uppercase}
 .jet{position:absolute;z-index:3;width:77%;max-width:none;top:22%;left:20%;transform:rotate(-24deg);pointer-events:none;clip-path:polygon(1.49% 37.19%, 4.78% 30.88%, 23.43% 29.47%, 36.57% 25.61%, 38.06% 7.72%, 38.81% 3.16%, 40.45% 8.42%, 42.09% 19.65%, 47.91% 13.68%, 52.69% 8.07%, 55.07% 8.77%, 58.06% 19.65%, 58.21% 29.47%, 62.99% 30.88%, 66.57% 21.05%, 67.16% 26.32%, 65.67% 36.14%, 95.37% 75.79%, 98.36% 86.67%, 97.16% 90.53%, 94.03% 85.26%, 90.00% 81.05%, 78.96% 77.54%, 78.96% 94.04%, 62.84% 80.70%, 55.97% 73.68%, 54.48% 95.09%, 52.54% 94.74%, 51.04% 77.89%, 47.31% 74.74%, 42.09% 80.70%, 40.00% 80.35%, 35.82% 85.61%, 34.18% 83.16%, 35.07% 74.74%, 37.16% 67.02%, 16.12% 64.91%, 19.10% 58.25%, 25.07% 53.33%, 25.22% 47.37%, 4.78% 40.00%, 1.94% 42.11%);filter:drop-shadow(0 4px 2px #0005)}
 .robot{position:absolute;z-index:4;width:30%;height:auto;bottom:2%;right:7%;pointer-events:none;filter:drop-shadow(0 5px 3px #0004)}
 /* one-time entrance for the separate jet and robot layers; skipped entirely with reduced motion */
