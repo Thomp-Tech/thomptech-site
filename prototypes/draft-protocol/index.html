@@ -10,6 +10,7 @@
 <link rel="icon" type="image/png" href="/favicon-32.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="stylesheet" href="/site.css?v=14">
+<link rel="stylesheet" href="/proto.css?v=1">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -17,141 +18,52 @@
   <a class="brand" href="/"><img src="/images/brand/logo-tt-156.webp" srcset="/images/brand/logo-tt-156.webp 1x, /images/brand/logo-tt-312.webp 2x, /images/brand/logo-tt-468.webp 3x" width="156" height="128" alt="Thomp Tech Game Dev, home"></a>
   <nav class="header-nav" aria-label="Main"><a href="/prototypes/" aria-current="page">Prototypes</a><a href="/#unity-tools">Unity Tools</a><a href="/about/">About</a></nav>
 </header>
-<main id="main">
-<section class="page-head wrap proto-head">
-  <p class="crumbs"><a href="/prototypes/">Prototypes</a></p>
+<main id="main" class="pp">
+<section class="pp-head wrap">
+  <nav class="pp-crumbs" aria-label="Breadcrumb"><a href="/prototypes/">Prototypes</a><span aria-hidden="true">/</span><span aria-current="page">Draft Protocol</span></nav>
   <h1>Draft Protocol</h1>
-  <p class="intro">Tower defense where every level-up is a draft.</p>
-  <span class="category">Tower defense · Roguelite</span>
+  <p class="pp-tag">Tower defense where every level-up is a draft.</p>
+  <p class="pp-lede">A tower defense roguelite with drafted upgrades, multiple enemy entrances and radioactive XP.</p>
 </section>
-<section class="case wrap">
-  <dl class="case-meta">
-    <div><dt>Engine</dt><dd>Unity · Gemini</dd></div>
-    <div><dt>Status</dt><dd>Unity prototype</dd></div>
-  </dl>
-  <div class="case-sys">
-    <h2>Key systems</h2>
-    <ul>
-      <li><h3>Level-up draft</h3><p>Pick a new turret or upgrade a matching one. Rerolls.</p></li>
-      <li><h3>Level builder</h3><p>Gates, reactor, lanes, terrain, map size, color themes, seed.</p></li>
-      <li><h3>Waves and counters</h3><p>6 waves on a hex map. Armor only a railgun cracks.</p></li>
-      <li><h3>Enemy roster</h3><p>Runner, Juggernaut, Saboteur.</p></li>
-    </ul>
-  </div>
+<section class="pp-hero wrap" aria-label="Screenshots">
+  <figure style="--ar:1.7778"><a class="lb pp-shot" href="/images/prototypes/draft-protocol/jeff-unity-setup-lg.webp" data-caption="Place your turrets, Outpost-7 Dry Basin"><img src="/images/prototypes/draft-protocol/jeff-unity-setup-640.webp" srcset="/images/prototypes/draft-protocol/jeff-unity-setup-640.webp 640w, /images/prototypes/draft-protocol/jeff-unity-setup-lg.webp 1600w" sizes="(max-width: 650px) 100vw, 50vw" width="1600" height="900" alt="Place your turrets, Outpost-7 Dry Basin" fetchpriority="high"><span class="lb-zoom" aria-hidden="true"></span></a><figcaption>Place your turrets, Outpost-7 Dry Basin</figcaption></figure>
+  <figure style="--ar:1.7778"><a class="lb pp-shot" href="/images/prototypes/draft-protocol/jeff-unity-draft-lg.webp" data-caption="Level up, choose a turret"><img src="/images/prototypes/draft-protocol/jeff-unity-draft-640.webp" srcset="/images/prototypes/draft-protocol/jeff-unity-draft-640.webp 640w, /images/prototypes/draft-protocol/jeff-unity-draft-lg.webp 1600w" sizes="(max-width: 650px) 100vw, 50vw" width="1600" height="900" alt="Level up, choose a turret" fetchpriority="high"><span class="lb-zoom" aria-hidden="true"></span></a><figcaption>Level up, choose a turret</figcaption></figure>
 </section>
-<section class="progress wrap" aria-labelledby="build-log">
-  <div class="section-head"><h2 id="build-log">Build log</h2><span>Three stages</span></div>
-  <ol class="timeline">
-    <li class="step">
-      <div class="step-body">
-        <p class="category">01 / Concept · ChatGPT</p>
-        <h3>Concept art</h3>
+<section class="pp-facts wrap" aria-label="Facts"><dl><div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9h12a3 3 0 0 1 3 3.2l-.6 4.4a2.2 2.2 0 0 1-3.9 1.1L14.8 16H9.2l-1.7 1.7a2.2 2.2 0 0 1-3.9-1.1L3 12.2A3 3 0 0 1 6 9z"/><path d="M8 11.5v3M6.5 13h3"/><circle cx="15.5" cy="12" r=".6"/><circle cx="17.5" cy="13.6" r=".6"/></svg><dt>Genre</dt><dd>Tower defense / Roguelite</dd></div><div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 7 3.5 12l5 5M15.5 7l5 5-5 5M13.5 5l-3 14"/></svg><dt>Engine</dt><dd>Unity 6.3 · Gemini</dd></div><div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 21V4M6 5h11l-2 4 2 4H6"/></svg><dt>Status</dt><dd>Unity prototype</dd></div></dl></section>
+<section class="pp-systems wrap" aria-labelledby="sys"><h2 id="sys">Key systems</h2><ul><li><h3>Level-up draft</h3><p>Pick a new turret or upgrade a matching one. Rerolls.</p></li><li><h3>Level builder</h3><p>Gates, reactor, lanes, terrain, map size, color themes, seed.</p></li><li><h3>Waves and counters</h3><p>6 waves on a hex map. Armor only a railgun cracks.</p></li><li><h3>Enemy roster</h3><p>Runner, Juggernaut, Saboteur.</p></li></ul></section>
+<section class="pp-journey wrap" aria-labelledby="journey">
+  <div class="pp-sec-head"><h2 id="journey">Development Journey</h2><span>Three stages</span></div>
+  <ol>
+    <li class="pp-step">
+      <div class="pp-step-text"><p class="pp-kicker">01 / Concept · ChatGPT</p><h3>Concept art</h3>
       </div>
-      <div class="step-gallery two">
-        <figure>
-          <a class="lb" href="/images/prototypes/draft-protocol/jeff-concept-map-lg.webp" data-caption="Outpost-7 map, turret draft cards">
-            <img src="/images/prototypes/draft-protocol/jeff-concept-map-640.webp" srcset="/images/prototypes/draft-protocol/jeff-concept-map-640.webp 640w, /images/prototypes/draft-protocol/jeff-concept-map-lg.webp 1600w" sizes="(max-width: 650px) 100vw, 22vw" width="1600" height="900" alt="Outpost-7 map, turret draft cards" loading="lazy">
-            <span class="lb-zoom" aria-hidden="true"></span>
-          </a>
-          <figcaption>Outpost-7 map, turret draft cards</figcaption>
-        </figure>
-        <figure>
-          <a class="lb" href="/images/prototypes/draft-protocol/jeff-concept-cards-lg.webp" data-caption="Choose 1 card">
-            <img src="/images/prototypes/draft-protocol/jeff-concept-cards-640.webp" srcset="/images/prototypes/draft-protocol/jeff-concept-cards-640.webp 640w, /images/prototypes/draft-protocol/jeff-concept-cards-lg.webp 1600w" sizes="(max-width: 650px) 100vw, 22vw" width="1600" height="900" alt="Choose 1 card" loading="lazy">
-            <span class="lb-zoom" aria-hidden="true"></span>
-          </a>
-          <figcaption>Choose 1 card</figcaption>
-        </figure>
+      <div class="pp-step-media">
+        <figure class="pp-main"><a class="lb" href="/images/prototypes/draft-protocol/jeff-concept-map-lg.webp" data-caption="Outpost-7 map, turret draft cards"><img src="/images/prototypes/draft-protocol/jeff-concept-map-640.webp" srcset="/images/prototypes/draft-protocol/jeff-concept-map-640.webp 640w, /images/prototypes/draft-protocol/jeff-concept-map-lg.webp 1600w" sizes="(max-width: 900px) 100vw, 58vw" width="1600" height="900" alt="Outpost-7 map, turret draft cards" loading="lazy"><span class="lb-zoom" aria-hidden="true"></span><span class="pp-chip">Concept art</span></a><figcaption>Outpost-7 map, turret draft cards</figcaption></figure>
+        <ul class="pp-thumbs"><li><a class="lb" href="/images/prototypes/draft-protocol/jeff-concept-cards-lg.webp" data-caption="Choose 1 card"><img src="/images/prototypes/draft-protocol/jeff-concept-cards-640.webp" srcset="/images/prototypes/draft-protocol/jeff-concept-cards-640.webp 640w, /images/prototypes/draft-protocol/jeff-concept-cards-lg.webp 1600w" sizes="(max-width: 650px) 50vw, 14vw" width="1600" height="900" alt="Choose 1 card" loading="lazy"><span class="lb-zoom" aria-hidden="true"></span><span class="pp-chip">Concept art</span></a></li></ul>
       </div>
     </li>
-    <li class="step">
-      <div class="step-body">
-        <p class="category">02 / Prototype · Gemini</p>
-        <h3>Gemini prototype</h3>
-        <ul class="facts">
-          <li>Lane tower defense. Three gates into one reactor.</li>
-          <li>Draft a Cannon or a Gatling, or upgrade a matching turret. Rerolls.</li>
-          <li>Armor that takes a railgun to crack.</li>
-          <li>Mortar turret with an elevation bonus. Rad shards.</li>
-          <li>Leaked kills mean missed XP.</li>
-        </ul>
+    <li class="pp-step">
+      <div class="pp-step-text"><p class="pp-kicker">02 / Prototype · Gemini</p><h3>Gemini prototype</h3>
+        <ul><li>Lane tower defense. Three gates into one reactor.</li><li>Draft a Cannon or a Gatling, or upgrade a matching turret. Rerolls.</li><li>Armor that takes a railgun to crack.</li><li>Mortar turret with an elevation bonus. Rad shards.</li><li>Leaked kills mean missed XP.</li></ul>
       </div>
-      <div class="step-gallery">
-        <figure>
-          <a class="lb" href="/images/prototypes/draft-protocol/jeff-gemini-step2-lg.webp" data-caption="Railgun cracking armor, wave 3/10">
-            <img src="/images/prototypes/draft-protocol/jeff-gemini-step2-640.webp" srcset="/images/prototypes/draft-protocol/jeff-gemini-step2-640.webp 640w, /images/prototypes/draft-protocol/jeff-gemini-step2-lg.webp 1600w" sizes="(max-width: 650px) 100vw, 45vw" width="1600" height="1014" alt="Railgun cracking armor, wave 3/10" loading="lazy">
-            <span class="lb-zoom" aria-hidden="true"></span>
-          </a>
-          <figcaption>Railgun cracking armor, wave 3/10</figcaption>
-        </figure>
+      <div class="pp-step-media">
+        <figure class="pp-main"><a class="lb" href="/images/prototypes/draft-protocol/jeff-gemini-step2-lg.webp" data-caption="Railgun cracking armor, wave 3/10"><img src="/images/prototypes/draft-protocol/jeff-gemini-step2-640.webp" srcset="/images/prototypes/draft-protocol/jeff-gemini-step2-640.webp 640w, /images/prototypes/draft-protocol/jeff-gemini-step2-lg.webp 1600w" sizes="(max-width: 900px) 100vw, 58vw" width="1600" height="1014" alt="Railgun cracking armor, wave 3/10" loading="lazy"><span class="lb-zoom" aria-hidden="true"></span><span class="pp-chip">Gemini prototype</span></a><figcaption>Railgun cracking armor, wave 3/10</figcaption></figure>
       </div>
     </li>
-    <li class="step step-unity">
-      <div class="step-body">
-        <p class="category">03 / Unity demo</p>
-        <h3>Unity prototype</h3>
-        <ul class="facts">
-          <li>Hex map, reactor, 6 waves.</li>
-          <li>Level-up turret drafts with rerolls.</li>
-          <li>Level builder: gates, reactor, lanes, terrain, map size, color themes, seed.</li>
-        </ul>
+    <li class="pp-step pp-unity">
+      <div class="pp-step-text"><p class="pp-kicker">03 / Unity demo</p><h3>Unity prototype</h3>
+        <ul><li>Hex map, reactor, 6 waves.</li><li>Level-up turret drafts with rerolls.</li><li>Level builder: gates, reactor, lanes, terrain, map size, color themes, seed.</li></ul>
       </div>
-      <div class="step-gallery two">
-        <figure>
-          <a class="lb" href="/images/prototypes/draft-protocol/jeff-unity-setup-lg.webp" data-caption="Place your turrets, Outpost-7 Dry Basin">
-            <img src="/images/prototypes/draft-protocol/jeff-unity-setup-640.webp" srcset="/images/prototypes/draft-protocol/jeff-unity-setup-640.webp 640w, /images/prototypes/draft-protocol/jeff-unity-setup-lg.webp 1600w" sizes="(max-width: 650px) 100vw, 22vw" width="1600" height="900" alt="Place your turrets, Outpost-7 Dry Basin" loading="lazy">
-            <span class="lb-zoom" aria-hidden="true"></span>
-          </a>
-          <figcaption>Place your turrets, Outpost-7 Dry Basin</figcaption>
-        </figure>
-        <figure>
-          <a class="lb" href="/images/prototypes/draft-protocol/jeff-unity-draft-lg.webp" data-caption="Level up, choose a turret">
-            <img src="/images/prototypes/draft-protocol/jeff-unity-draft-640.webp" srcset="/images/prototypes/draft-protocol/jeff-unity-draft-640.webp 640w, /images/prototypes/draft-protocol/jeff-unity-draft-lg.webp 1600w" sizes="(max-width: 650px) 100vw, 22vw" width="1600" height="900" alt="Level up, choose a turret" loading="lazy">
-            <span class="lb-zoom" aria-hidden="true"></span>
-          </a>
-          <figcaption>Level up, choose a turret</figcaption>
-        </figure>
-        <figure>
-          <a class="lb" href="/images/prototypes/draft-protocol/jeff-unity-wave3-lg.webp" data-caption="Wave 3/6, Outpost-7 Dry Basin">
-            <img src="/images/prototypes/draft-protocol/jeff-unity-wave3-640.webp" srcset="/images/prototypes/draft-protocol/jeff-unity-wave3-640.webp 640w, /images/prototypes/draft-protocol/jeff-unity-wave3-lg.webp 1600w" sizes="(max-width: 650px) 100vw, 22vw" width="1600" height="900" alt="Wave 3/6, Outpost-7 Dry Basin" loading="lazy">
-            <span class="lb-zoom" aria-hidden="true"></span>
-          </a>
-          <figcaption>Wave 3/6, Outpost-7 Dry Basin</figcaption>
-        </figure>
-        <figure>
-          <a class="lb" href="/images/prototypes/draft-protocol/jeff-unity-build-spots-lg.webp" data-caption="Hex build spots, Outpost-7 Dry Basin">
-            <img src="/images/prototypes/draft-protocol/jeff-unity-build-spots-640.webp" srcset="/images/prototypes/draft-protocol/jeff-unity-build-spots-640.webp 640w, /images/prototypes/draft-protocol/jeff-unity-build-spots-lg.webp 1600w" sizes="(max-width: 650px) 100vw, 22vw" width="1600" height="900" alt="Hex build spots, Outpost-7 Dry Basin" loading="lazy">
-            <span class="lb-zoom" aria-hidden="true"></span>
-          </a>
-          <figcaption>Hex build spots, Outpost-7 Dry Basin</figcaption>
-        </figure>
-        <figure>
-          <a class="lb" href="/images/prototypes/draft-protocol/jeff-unity-cold-storage-lg.webp" data-caption="Outpost-7 Cold Storage">
-            <img src="/images/prototypes/draft-protocol/jeff-unity-cold-storage-640.webp" srcset="/images/prototypes/draft-protocol/jeff-unity-cold-storage-640.webp 640w, /images/prototypes/draft-protocol/jeff-unity-cold-storage-lg.webp 1600w" sizes="(max-width: 650px) 100vw, 22vw" width="1600" height="900" alt="Outpost-7 Cold Storage" loading="lazy">
-            <span class="lb-zoom" aria-hidden="true"></span>
-          </a>
-          <figcaption>Outpost-7 Cold Storage</figcaption>
-        </figure>
-        <figure>
-          <a class="lb" href="/images/prototypes/draft-protocol/jeff-unity-slag-fields-lg.webp" data-caption="Outpost-7 Slag Fields">
-            <img src="/images/prototypes/draft-protocol/jeff-unity-slag-fields-640.webp" srcset="/images/prototypes/draft-protocol/jeff-unity-slag-fields-640.webp 640w, /images/prototypes/draft-protocol/jeff-unity-slag-fields-lg.webp 1600w" sizes="(max-width: 650px) 100vw, 22vw" width="1600" height="900" alt="Outpost-7 Slag Fields" loading="lazy">
-            <span class="lb-zoom" aria-hidden="true"></span>
-          </a>
-          <figcaption>Outpost-7 Slag Fields</figcaption>
-        </figure>
-        <figure>
-          <a class="lb" href="/images/prototypes/draft-protocol/jeff-unity-poc-lg.webp" data-caption="Hex map, reactor, wave 4/6">
-            <img src="/images/prototypes/draft-protocol/jeff-unity-poc-640.webp" srcset="/images/prototypes/draft-protocol/jeff-unity-poc-640.webp 640w, /images/prototypes/draft-protocol/jeff-unity-poc-lg.webp 1600w" sizes="(max-width: 650px) 100vw, 22vw" width="1600" height="896" alt="Hex map, reactor, wave 4/6" loading="lazy">
-            <span class="lb-zoom" aria-hidden="true"></span>
-          </a>
-          <figcaption>Hex map, reactor, wave 4/6</figcaption>
-        </figure>
+      <div class="pp-step-media">
+        <figure class="pp-main"><a class="lb" href="/images/prototypes/draft-protocol/jeff-unity-wave3-lg.webp" data-caption="Wave 3/6, Outpost-7 Dry Basin"><img src="/images/prototypes/draft-protocol/jeff-unity-wave3-640.webp" srcset="/images/prototypes/draft-protocol/jeff-unity-wave3-640.webp 640w, /images/prototypes/draft-protocol/jeff-unity-wave3-lg.webp 1600w" sizes="(max-width: 900px) 100vw, 58vw" width="1600" height="900" alt="Wave 3/6, Outpost-7 Dry Basin" loading="lazy"><span class="lb-zoom" aria-hidden="true"></span></a><figcaption>Wave 3/6, Outpost-7 Dry Basin</figcaption></figure>
+        <ul class="pp-thumbs"><li><a class="lb" href="/images/prototypes/draft-protocol/jeff-unity-build-spots-lg.webp" data-caption="Hex build spots, Outpost-7 Dry Basin"><img src="/images/prototypes/draft-protocol/jeff-unity-build-spots-640.webp" srcset="/images/prototypes/draft-protocol/jeff-unity-build-spots-640.webp 640w, /images/prototypes/draft-protocol/jeff-unity-build-spots-lg.webp 1600w" sizes="(max-width: 650px) 50vw, 14vw" width="1600" height="900" alt="Hex build spots, Outpost-7 Dry Basin" loading="lazy"><span class="lb-zoom" aria-hidden="true"></span></a></li><li><a class="lb" href="/images/prototypes/draft-protocol/jeff-unity-cold-storage-lg.webp" data-caption="Outpost-7 Cold Storage"><img src="/images/prototypes/draft-protocol/jeff-unity-cold-storage-640.webp" srcset="/images/prototypes/draft-protocol/jeff-unity-cold-storage-640.webp 640w, /images/prototypes/draft-protocol/jeff-unity-cold-storage-lg.webp 1600w" sizes="(max-width: 650px) 50vw, 14vw" width="1600" height="900" alt="Outpost-7 Cold Storage" loading="lazy"><span class="lb-zoom" aria-hidden="true"></span></a></li><li><a class="lb" href="/images/prototypes/draft-protocol/jeff-unity-slag-fields-lg.webp" data-caption="Outpost-7 Slag Fields"><img src="/images/prototypes/draft-protocol/jeff-unity-slag-fields-640.webp" srcset="/images/prototypes/draft-protocol/jeff-unity-slag-fields-640.webp 640w, /images/prototypes/draft-protocol/jeff-unity-slag-fields-lg.webp 1600w" sizes="(max-width: 650px) 50vw, 14vw" width="1600" height="900" alt="Outpost-7 Slag Fields" loading="lazy"><span class="lb-zoom" aria-hidden="true"></span></a></li><li><a class="lb" href="/images/prototypes/draft-protocol/jeff-unity-poc-lg.webp" data-caption="Hex map, reactor, wave 4/6"><img src="/images/prototypes/draft-protocol/jeff-unity-poc-640.webp" srcset="/images/prototypes/draft-protocol/jeff-unity-poc-640.webp 640w, /images/prototypes/draft-protocol/jeff-unity-poc-lg.webp 1600w" sizes="(max-width: 650px) 50vw, 14vw" width="1600" height="896" alt="Hex map, reactor, wave 4/6" loading="lazy"><span class="lb-zoom" aria-hidden="true"></span></a></li></ul>
       </div>
     </li>
   </ol>
 </section>
 <p class="proto-back wrap"><a href="/prototypes/">All prototypes</a></p>
 </main>
+
 <dialog class="lightbox" aria-label="Image viewer">
   <figure><img alt=""><figcaption></figcaption></figure>
   <button class="lb-close" type="button" aria-label="Close">×</button>

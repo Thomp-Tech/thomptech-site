@@ -10,6 +10,7 @@
 <link rel="icon" type="image/png" href="/favicon-32.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="stylesheet" href="/site.css?v=15">
+<link rel="stylesheet" href="/proto.css?v=1">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -17,67 +18,36 @@
   <a class="brand" href="/"><img src="/images/brand/logo-tt-156.webp" srcset="/images/brand/logo-tt-156.webp 1x, /images/brand/logo-tt-312.webp 2x, /images/brand/logo-tt-468.webp 3x" width="156" height="128" alt="Thomp Tech Game Dev, home"></a>
   <nav class="header-nav" aria-label="Main"><a href="/prototypes/" aria-current="page">Prototypes</a><a href="/#unity-tools">Unity Tools</a><a href="/about/">About</a></nav>
 </header>
-<main id="main">
-<section class="page-head wrap proto-head">
-  <p class="crumbs"><a href="/prototypes/">Prototypes</a></p>
+<main id="main" class="pp">
+<section class="pp-head wrap">
+  <nav class="pp-crumbs" aria-label="Breadcrumb"><a href="/prototypes/">Prototypes</a><span aria-hidden="true">/</span><span aria-current="page">Alien Robot Factory</span></nav>
   <h1>Alien Robot Factory</h1>
-  <p class="intro">Salvage scrap, build defenses and restore a hostile factory.</p>
-  <span class="category">Survival &amp; defense</span>
+  <p class="pp-tag">Salvage scrap, build defenses and restore a hostile factory.</p>
 </section>
-<section class="case case-solo wrap">
-  <dl class="case-meta">
-    <div><dt>Status</dt><dd>Concept art</dd></div>
-  </dl>
-</section>
-<section class="progress wrap" aria-labelledby="build-log">
-  <div class="section-head"><h2 id="build-log">Build log</h2><span>Three stages</span></div>
-  <ol class="timeline">
-    <li class="step">
-      <div class="step-body">
-        <p class="category">01 / Concept · ChatGPT</p>
-        <h3>Concept art</h3>
+<section class="pp-facts wrap" aria-label="Facts"><dl><div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9h12a3 3 0 0 1 3 3.2l-.6 4.4a2.2 2.2 0 0 1-3.9 1.1L14.8 16H9.2l-1.7 1.7a2.2 2.2 0 0 1-3.9-1.1L3 12.2A3 3 0 0 1 6 9z"/><path d="M8 11.5v3M6.5 13h3"/><circle cx="15.5" cy="12" r=".6"/><circle cx="17.5" cy="13.6" r=".6"/></svg><dt>Genre</dt><dd>Survival &amp; defense</dd></div><div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 21V4M6 5h11l-2 4 2 4H6"/></svg><dt>Status</dt><dd>Concept art</dd></div></dl></section>
+<section class="pp-journey wrap" aria-labelledby="journey">
+  <div class="pp-sec-head"><h2 id="journey">Development Journey</h2><span>Two stages</span></div>
+  <ol>
+    <li class="pp-step">
+      <div class="pp-step-text"><p class="pp-kicker">01 / Concept · ChatGPT</p><h3>Concept art</h3>
       </div>
-      <div class="step-gallery">
-        <figure>
-          <a class="lb" href="/images/prototypes/alien-robot-factory/jeff-concept-lg.webp" data-caption="Salvage, build defenses, restore infrastructure, push deeper">
-            <img src="/images/prototypes/alien-robot-factory/jeff-concept-640.webp" srcset="/images/prototypes/alien-robot-factory/jeff-concept-640.webp 640w, /images/prototypes/alien-robot-factory/jeff-concept-lg.webp 1536w" sizes="(max-width: 650px) 100vw, 45vw" width="1536" height="1024" alt="Salvage, build defenses, restore infrastructure, push deeper" loading="lazy">
-            <span class="lb-zoom" aria-hidden="true"></span>
-          </a>
-          <figcaption>Salvage, build defenses, restore infrastructure, push deeper</figcaption>
-        </figure>
+      <div class="pp-step-media">
+        <figure class="pp-main"><a class="lb" href="/images/prototypes/alien-robot-factory/jeff-concept-lg.webp" data-caption="Salvage, build defenses, restore infrastructure, push deeper"><img src="/images/prototypes/alien-robot-factory/jeff-concept-640.webp" srcset="/images/prototypes/alien-robot-factory/jeff-concept-640.webp 640w, /images/prototypes/alien-robot-factory/jeff-concept-lg.webp 1536w" sizes="(max-width: 900px) 100vw, 58vw" width="1536" height="1024" alt="Salvage, build defenses, restore infrastructure, push deeper" loading="lazy"><span class="lb-zoom" aria-hidden="true"></span><span class="pp-chip">Concept art</span></a><figcaption>Salvage, build defenses, restore infrastructure, push deeper</figcaption></figure>
       </div>
     </li>
-    <li class="step">
-      <div class="step-body">
-        <p class="category">02 / Prototype · Gemini</p>
-        <h3>Gemini prototype</h3>
+    <li class="pp-step">
+      <div class="pp-step-text"><p class="pp-kicker">02 / Prototype · Gemini</p><h3>Gemini prototype</h3>
       </div>
-      <div class="step-gallery">
-        <figure>
-          <a class="lb" href="/images/prototypes/alien-robot-factory/jeff-gemini-lg.webp" data-caption="Part 1 sandbox: salvage scrap, place turrets">
-            <img src="/images/prototypes/alien-robot-factory/jeff-gemini-640.webp" srcset="/images/prototypes/alien-robot-factory/jeff-gemini-640.webp 640w, /images/prototypes/alien-robot-factory/jeff-gemini-lg.webp 1600w" sizes="(max-width: 650px) 100vw, 45vw" width="1600" height="1018" alt="Alien Robot Factory Gemini prototype: worker robot salvaging scrap with turret build bar" loading="lazy">
-            <span class="lb-zoom" aria-hidden="true"></span>
-          </a>
-          <figcaption>Part 1 sandbox: salvage scrap, place turrets</figcaption>
-        </figure>
-      </div>
-    </li>
-    <li class="step step-unity">
-      <div class="step-body">
-        <p class="category">03 / Unity demo</p>
-        <h3>Unity prototype</h3>
-      </div>
-      <div class="step-gallery">
-        <div class="soon" role="img" aria-label="Unity demo, coming soon">
-          <span class="category">Unity demo</span>
-          <strong>Coming soon</strong>
-        </div>
+      <div class="pp-step-media">
+        <figure class="pp-main"><a class="lb" href="/images/prototypes/alien-robot-factory/jeff-gemini-lg.webp" data-caption="Part 1 sandbox: salvage scrap, place turrets"><img src="/images/prototypes/alien-robot-factory/jeff-gemini-640.webp" srcset="/images/prototypes/alien-robot-factory/jeff-gemini-640.webp 640w, /images/prototypes/alien-robot-factory/jeff-gemini-lg.webp 1600w" sizes="(max-width: 900px) 100vw, 58vw" width="1600" height="1018" alt="Alien Robot Factory Gemini prototype: worker robot salvaging scrap with turret build bar" loading="lazy"><span class="lb-zoom" aria-hidden="true"></span><span class="pp-chip">Gemini prototype</span></a><figcaption>Part 1 sandbox: salvage scrap, place turrets</figcaption></figure>
       </div>
     </li>
   </ol>
 </section>
 <p class="proto-back wrap"><a href="/prototypes/">All prototypes</a></p>
 </main>
+
+
 
 <dialog class="lightbox" aria-label="Image viewer">
   <figure><img alt=""><figcaption></figcaption></figure>
