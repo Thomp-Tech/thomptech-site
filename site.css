@@ -291,17 +291,14 @@ a:focus-visible,summary:focus-visible,button:focus-visible{outline:3px solid var
   .header{gap:8px}
   .brand img{width:76px}
   .header-nav{gap:10px;font-size:15px}
-  :root[data-theme="dark"] .brand{padding:4px 6px;border-radius:9px}
 }
 @media (max-width:380px){
   .header{gap:6px}
   .brand img{width:60px}
   .header-nav{gap:7px;font-size:13.5px}
   .theme-toggle{width:32px;height:32px}
-  :root[data-theme="dark"] .brand{padding:3px 5px}
-  :root[data-theme="dark"] .brand img{width:54px}
 }
-@media (max-width:340px){.wrap{padding-inline:16px}.header{gap:4px}:root[data-theme="dark"] .brand{padding:3px 3px}:root[data-theme="dark"] .brand img{width:46px}}
+@media (max-width:340px){.wrap{padding-inline:16px}.header{gap:4px}}
 
 :root[data-theme="dark"]{
   color-scheme:dark;
@@ -310,10 +307,14 @@ a:focus-visible,summary:focus-visible,button:focus-visible{outline:3px solid var
   --surface:#121a2b; /* cards that were navy on paper */
 }
 :root[data-theme="dark"] body{color:var(--ink)}
-/* logo has a white background: seat it on an intentional white badge */
-:root[data-theme="dark"] .brand,
-:root[data-theme="dark"] .footer-brand{background:#fff;border-radius:12px;padding:6px 10px}
-:root[data-theme="dark"] .footer-brand{border-radius:8px;padding:4px 6px}
+/* transparent dark-background logo cutout: no white badge */
+.logo-dark{display:none;mix-blend-mode:normal}
+:root[data-theme="dark"] .logo-light,
+body.page-slot-survivor .logo-light{display:none}
+:root[data-theme="dark"] .logo-dark,
+body.page-slot-survivor .logo-dark{display:inline}
+.brand .logo-dark,
+.footer-brand .logo-dark{mix-blend-mode:normal}
 :root[data-theme="dark"] .skip{background:#1b2230;color:var(--ink)}
 /* controls that were ink-filled with white text */
 :root[data-theme="dark"] .primary{background:#e8edf3;color:#07213b}
