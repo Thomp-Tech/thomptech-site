@@ -278,3 +278,57 @@ a:focus-visible,summary:focus-visible,button:focus-visible{outline:3px solid var
   .home-about-in{grid-template-columns:1fr;padding-top:44px;padding-bottom:44px}
   .ha-photo{width:120px;height:120px}
 }
+
+/* Dark mode. Theme is set on <html data-theme> by the inline head script (saved choice, else system preference). */
+.theme-toggle{margin-left:auto;flex:none;display:inline-grid;place-items:center;width:42px;height:42px;padding:0;border:1px solid var(--line);border-radius:999px;background:transparent;color:var(--ink);cursor:pointer}
+.theme-toggle svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.theme-toggle .tt-sun{display:none}
+.theme-toggle[aria-pressed="true"] .tt-sun{display:block}
+.theme-toggle[aria-pressed="true"] .tt-moon{display:none}
+@media (hover:hover){.theme-toggle:hover{border-color:var(--blue-ink);color:var(--blue-ink)}}
+@media (max-width:650px){.header{gap:10px}.theme-toggle{width:34px;height:34px}.theme-toggle svg{width:17px;height:17px}}
+@media (max-width:480px){
+  .header{gap:8px}
+  .brand img{width:76px}
+  .header-nav{gap:10px;font-size:15px}
+  :root[data-theme="dark"] .brand{padding:4px 6px;border-radius:9px}
+}
+@media (max-width:380px){
+  .header{gap:6px}
+  .brand img{width:60px}
+  .header-nav{gap:7px;font-size:13.5px}
+  .theme-toggle{width:32px;height:32px}
+  :root[data-theme="dark"] .brand{padding:3px 5px}
+  :root[data-theme="dark"] .brand img{width:54px}
+}
+@media (max-width:340px){.wrap{padding-inline:16px}.header{gap:4px}:root[data-theme="dark"] .brand{padding:3px 3px}:root[data-theme="dark"] .brand img{width:46px}}
+
+:root[data-theme="dark"]{
+  color-scheme:dark;
+  --ink:#e8edf3; --paper:#0d1017; --line:#2a3140; --muted:#9aa6b5; --text:#cdd5df;
+  --blue-ink:#6cc0ff;
+  --surface:#121a2b; /* cards that were navy on paper */
+}
+:root[data-theme="dark"] body{color:var(--ink)}
+/* logo has a white background: seat it on an intentional white badge */
+:root[data-theme="dark"] .brand,
+:root[data-theme="dark"] .footer-brand{background:#fff;border-radius:12px;padding:6px 10px}
+:root[data-theme="dark"] .footer-brand{border-radius:8px;padding:4px 6px}
+:root[data-theme="dark"] .skip{background:#1b2230;color:var(--ink)}
+/* controls that were ink-filled with white text */
+:root[data-theme="dark"] .primary{background:#e8edf3;color:#07213b}
+:root[data-theme="dark"] .primary span{color:#006cb5}
+:root[data-theme="dark"] .section-head sup,
+:root[data-theme="dark"] .page-head h1 sup{color:#6cc0ff}
+:root[data-theme="dark"] .project figure,
+:root[data-theme="dark"] .tool-image,
+:root[data-theme="dark"] .lb,
+:root[data-theme="dark"] .bio-photo{background:#161c28}
+:root[data-theme="dark"] .feature,
+:root[data-theme="dark"] .home-about,
+:root[data-theme="dark"] .soon{background:var(--surface);box-shadow:inset 0 0 0 1px #23304a}
+:root[data-theme="dark"] .blue-field{background:var(--surface);box-shadow:inset 0 0 0 1px #23304a}
+:root[data-theme="dark"] .lightbox button,
+:root[data-theme="dark"] .lb-count{background:#1b2230}
+:root[data-theme="dark"] .lb-zoom{background:#07213b}
+:root[data-theme="dark"] .pp-chip,:root[data-theme="dark"] .image-credit{background:#07213b}

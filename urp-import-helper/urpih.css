@@ -92,3 +92,9 @@ body{font-size:20px}
   .walk-head{flex-direction:column;gap:4px}
   .walk-num{padding-top:0}
 }
+
+/* dark mode (look only) */
+:root[data-theme="dark"] .btn.primary{background:#e8edf3;color:#07213b;border-color:#e8edf3}
+:root[data-theme="dark"] .docs-side a.active{background:#e8edf3;color:#07213b}
+:root[data-theme="dark"] .feat code,:root[data-theme="dark"] .docs-main code,:root[data-theme="dark"] .walk-head code,:root[data-theme="dark"] .limits code{background:#1b2230}
+:root[data-theme="dark"] .docs-main blockquote{background:#141925}

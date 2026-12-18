@@ -40,3 +40,6 @@
   .ab-facts>div,.ab-facts>div+div{padding:20px 0;border-right:0;border-bottom:1px solid var(--line)}
 }
 @media (max-width:520px){.ab-row{grid-template-columns:1fr}}
+
+/* dark mode */
+:root[data-theme="dark"] .ab-hero{background:var(--surface);box-shadow:inset 0 0 0 1px #23304a}

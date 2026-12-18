@@ -60,3 +60,6 @@
 @media (max-width:900px){.pp-step{grid-template-columns:1fr;gap:20px}}
 .pp .proto-back{padding-inline:var(--gutter)}
 .pp-thumbs .lb{aspect-ratio:16/10}.pp-thumbs .lb img{width:100%;height:100%;object-fit:cover}
+
+/* dark mode */
+:root[data-theme="dark"] .pp-pills li{background:#141925;border-color:#3a4358}

@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
+<script>(function(){var t=null;try{t=localStorage.getItem("tt-theme")}catch(e){}if(t!=="light"&&t!=="dark")t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.setAttribute("data-theme",t)})();</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Prototypes | Thomp Tech</title>
 <meta name="description" content="Thomp Tech game prototypes: concept art, Gemini prototypes, Unity builds.">
@@ -9,13 +10,14 @@
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" href="/favicon-32.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="stylesheet" href="/site.css?v=15">
+<link rel="stylesheet" href="/site.css?v=20">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="header wrap" id="top">
   <a class="brand" href="/"><img src="/images/brand/logo-tt-156.webp" srcset="/images/brand/logo-tt-156.webp 1x, /images/brand/logo-tt-312.webp 2x, /images/brand/logo-tt-468.webp 3x" width="156" height="128" alt="Thomp Tech Game Dev, home"></a>
   <nav class="header-nav" aria-label="Main"><a href="/prototypes/" aria-current="page">Prototypes</a><a href="/#unity-tools">Unity Tools</a><a href="/about/">About</a></nav>
+  <button class="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false" title="Light / Dark"><svg class="tt-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><svg class="tt-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></svg></button>
 </header>
 <main id="main">
 <section class="page-head wrap">
@@ -24,12 +26,12 @@
 </section>
 <section class="work wrap" aria-labelledby="prototypes">
   <article class="feature">
-  <a class="feature-image" href="/prototypes/slot-survivor/" tabindex="-1" aria-hidden="true"><img src="/images/prototypes/slot-survivor/unity-lights-out-640.webp" srcset="/images/prototypes/slot-survivor/unity-lights-out-640.webp 640w, /images/prototypes/slot-survivor/unity-lights-out-lg.webp 1600w" sizes="(max-width: 650px) 100vw, 67vw" width="1600" height="900" alt="" loading="lazy"><span class="image-credit">Unity gameplay</span></a>
+  <a class="feature-image" href="/prototypes/slot-survivor/" tabindex="-1" aria-hidden="true"><img src="/images/prototypes/slot-survivor/slot-survivor-key-art-640.webp" srcset="/images/prototypes/slot-survivor/slot-survivor-key-art-640.webp 640w, /images/prototypes/slot-survivor/slot-survivor-key-art-lg.webp 1600w" sizes="(max-width: 650px) 100vw, 67vw" width="1600" height="900" alt="" loading="lazy"><span class="image-credit">Key art</span></a>
   <div class="feature-copy">
     <p class="eyebrow"><span class="dot"></span>Featured prototype</p>
     <h3><a href="/prototypes/slot-survivor/">Slot <br>Survivor</a></h3>
     <p>You just need one good spin. Not a gambling game, though.</p>
-    <span class="category">07 / Survivor-like</span>
+    <span class="category">07 / Survivors-like roguelite · March 2027</span>
     <a class="feature-link" href="/prototypes/slot-survivor/">View case study <span aria-hidden="true">↗</span></a>
   </div>
 </article>
@@ -67,5 +69,6 @@
   <a href="mailto:contact@thomptech.net">contact@thomptech.net</a>
   <a class="to-top" href="#top">Back to top <span aria-hidden="true">↑</span></a>
 </footer>
+<script src="/js/theme.js" defer></script>
 </body>
 </html>
