@@ -49,20 +49,22 @@ a:focus-visible,summary:focus-visible,button:focus-visible{outline:3px solid var
 .hero h1{font-size:clamp(46px,5.35vw,87px);line-height:.99;letter-spacing:-.075em;margin-bottom:25px;font-weight:800}
 .hero h1 span{color:var(--blue-ink)}
 .intro{max-width:325px;font-size:22px;color:var(--muted);margin-bottom:28px}
-.hero-art{height:440px;position:relative;isolation:isolate;margin-left:12px}
-.blue-field{position:absolute;inset:0 0 30px 16%;background:var(--navy);clip-path:polygon(13% 0,100% 0,100% 86%,0 100%,0 18%)}
-.flight-frame{position:absolute;top:17px;right:20px;width:67%;height:61%;clip-path:polygon(12% 0,100% 0,100% 100%,0 100%);overflow:hidden}
-.flight-frame img,.draft-frame img{width:100%;height:100%;object-fit:cover}
-.flight-frame img{object-position:50% 25%}
-.flight-caption{position:absolute;right:22px;top:0;margin:0;color:#fff;font-size:14px;font-weight:700;letter-spacing:1px;text-transform:uppercase;display:flex;gap:20px;line-height:17px}
-.flight-caption span:last-child{font-weight:400;color:#bad0df}
-.draft-frame{position:absolute;left:0;bottom:24px;width:62%;height:49%;border:5px solid var(--paper);overflow:hidden;transform:rotate(-4deg)}
-.draft-frame img{object-position:center 38%}
-.draft-caption{position:absolute;z-index:2;left:5px;bottom:4px;margin:0;font-size:14px;font-weight:700;letter-spacing:1px;text-transform:uppercase}
-.jet{position:absolute;z-index:3;width:77%;max-width:none;top:22%;left:20%;transform:rotate(-24deg);pointer-events:none;clip-path:polygon(1.49% 37.19%, 4.78% 30.88%, 23.43% 29.47%, 36.57% 25.61%, 38.06% 7.72%, 38.81% 3.16%, 40.45% 8.42%, 42.09% 19.65%, 47.91% 13.68%, 52.69% 8.07%, 55.07% 8.77%, 58.06% 19.65%, 58.21% 29.47%, 62.99% 30.88%, 66.57% 21.05%, 67.16% 26.32%, 65.67% 36.14%, 95.37% 75.79%, 98.36% 86.67%, 97.16% 90.53%, 94.03% 85.26%, 90.00% 81.05%, 78.96% 77.54%, 78.96% 94.04%, 62.84% 80.70%, 55.97% 73.68%, 54.48% 95.09%, 52.54% 94.74%, 51.04% 77.89%, 47.31% 74.74%, 42.09% 80.70%, 40.00% 80.35%, 35.82% 85.61%, 34.18% 83.16%, 35.07% 74.74%, 37.16% 67.02%, 16.12% 64.91%, 19.10% 58.25%, 25.07% 53.33%, 25.22% 47.37%, 4.78% 40.00%, 1.94% 42.11%);filter:drop-shadow(0 4px 2px #0005)}
-.robot{position:absolute;z-index:4;width:30%;height:auto;bottom:2%;right:7%;pointer-events:none;filter:drop-shadow(0 5px 3px #0004)}
-/* one-time entrance for the separate jet and robot layers; skipped entirely with reduced motion */
+.hero-art{aspect-ratio:766/470;position:relative;isolation:isolate;margin-left:12px}
+/* three identical hero cards, fanned: left and right tilt out behind the upright center card */
+.hero-card{position:absolute;width:48%;aspect-ratio:16/9;display:block;overflow:hidden;background:var(--navy);border:1px solid #ffffff2e;box-shadow:0 18px 36px -12px #02101f73,0 3px 8px #02101f40}
+.hero-card img{width:100%;height:100%;object-fit:cover;object-position:center}
+.hero-card-left{left:-3%;bottom:3%;z-index:1;--r:-7deg;transform:rotate(var(--r))}
+.hero-card-center{left:19%;top:0;z-index:2;--r:0deg}
+.hero-card-right{right:-1%;top:6%;bottom:auto;z-index:2;--r:5deg;transform:rotate(var(--r))}
+.jet{position:absolute;z-index:3;width:64%;max-width:none;top:27%;left:8%;transform:rotate(-24deg);pointer-events:none;clip-path:polygon(1.49% 37.19%, 4.78% 30.88%, 23.43% 29.47%, 36.57% 25.61%, 38.06% 7.72%, 38.81% 3.16%, 40.45% 8.42%, 42.09% 19.65%, 47.91% 13.68%, 52.69% 8.07%, 55.07% 8.77%, 58.06% 19.65%, 58.21% 29.47%, 62.99% 30.88%, 66.57% 21.05%, 67.16% 26.32%, 65.67% 36.14%, 95.37% 75.79%, 98.36% 86.67%, 97.16% 90.53%, 94.03% 85.26%, 90.00% 81.05%, 78.96% 77.54%, 78.96% 94.04%, 62.84% 80.70%, 55.97% 73.68%, 54.48% 95.09%, 52.54% 94.74%, 51.04% 77.89%, 47.31% 74.74%, 42.09% 80.70%, 40.00% 80.35%, 35.82% 85.61%, 34.18% 83.16%, 35.07% 74.74%, 37.16% 67.02%, 16.12% 64.91%, 19.10% 58.25%, 25.07% 53.33%, 25.22% 47.37%, 4.78% 40.00%, 1.94% 42.11%);filter:drop-shadow(0 4px 2px #0005)}
+.robot{position:absolute;z-index:4;width:29%;height:auto;bottom:2%;right:3%;pointer-events:none;filter:drop-shadow(0 5px 3px #0004)}
+/* one-time entrance: the three cards slide in together, then the jet and robot layers; skipped entirely with reduced motion */
 @media (prefers-reduced-motion:no-preference){
+  .hero-card{animation:card-in .8s cubic-bezier(.2,.7,.2,1) both}
+  .hero-card-left{animation-delay:.02s;--fx:-9%;--fy:7%}
+  .hero-card-center{animation-delay:0s;--fx:0%;--fy:9%}
+  .hero-card-right{animation-delay:.02s;--fx:9%;--fy:7%}
+  @keyframes card-in{from{opacity:0;transform:translate(var(--fx),var(--fy)) rotate(var(--r))}to{opacity:1;transform:rotate(var(--r))}}
   .jet{animation:jet-in .9s cubic-bezier(.2,.7,.2,1) both .1s}
   .robot{animation:robot-in .7s cubic-bezier(.2,.7,.2,1) both .35s}
   @keyframes jet-in{from{opacity:0;transform:translate(-6%,5%) rotate(-24deg)}to{opacity:1;transform:rotate(-24deg)}}
@@ -189,9 +191,7 @@ a:focus-visible,summary:focus-visible,button:focus-visible{outline:3px solid var
   .brand img{width:124px}
   .header-nav{margin-left:auto;gap:23px}
   .hero{grid-template-columns:42% 58%;min-height:420px;padding-block:28px}
-  .hero-art{height:340px}
   .hero h1{font-size:clamp(40px,5.6vw,60px)}
-  .flight-caption{display:none}
   .feature-copy{padding:24px}
   .feature,.feature-image img{min-height:300px}
   .case{grid-template-columns:1fr;gap:32px}
@@ -207,9 +207,8 @@ a:focus-visible,summary:focus-visible,button:focus-visible{outline:3px solid var
   .hero h1{font-size:clamp(48px,13vw,72px);margin-bottom:17px}
   .hero .eyebrow{margin-bottom:15px}
   .intro{font-size:20px;margin-bottom:18px}
-  .hero-art{height:clamp(230px,65vw,360px);margin:26px 0 0}
-  .jet{top:24%}
-  .draft-frame{border-width:3px}
+  .hero-art{margin:26px 0 0}
+  .jet{width:60%;left:13%;top:27%}
   .section-head h2{font-size:33px}
   .section-head>span{font-size:15px;text-align:right}
   .feature{display:block}
@@ -328,7 +327,8 @@ body.page-slot-survivor .logo-dark{display:inline}
 :root[data-theme="dark"] .feature,
 :root[data-theme="dark"] .home-about,
 :root[data-theme="dark"] .soon{background:var(--surface);box-shadow:inset 0 0 0 1px #23304a}
-:root[data-theme="dark"] .blue-field{background:var(--surface);box-shadow:inset 0 0 0 1px #23304a}
+:root[data-theme="dark"] .hero-card{background:var(--surface);border-color:#3a4a68;box-shadow:0 22px 44px -14px #000c,0 2px 6px #0008}
+@media (hover:hover) and (prefers-reduced-motion:no-preference){.hero-card img{transition:transform .5s cubic-bezier(.2,.7,.2,1)}.hero-card:hover img{transform:scale(1.03)}}
 :root[data-theme="dark"] .lightbox button,
 :root[data-theme="dark"] .lb-count{background:#1b2230}
 :root[data-theme="dark"] .lb-zoom{background:#07213b}
