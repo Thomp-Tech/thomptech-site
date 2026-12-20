@@ -57,6 +57,8 @@ a:focus-visible,summary:focus-visible,button:focus-visible{outline:3px solid var
 .hero-card-center{left:19%;top:0;z-index:2;--r:0deg}
 .hero-card-right{right:-1%;top:6%;bottom:auto;z-index:2;--r:5deg;transform:rotate(var(--r))}
 .jet{position:absolute;z-index:3;width:64%;max-width:none;top:27%;left:8%;transform:rotate(-24deg);pointer-events:none;filter:drop-shadow(0 4px 2px #0005)}
+/* slot 4: Knightmare Omaha, bottom-right quadrant, under the jet (z3) and behind the mech (z4) */
+.hero-card-omaha{left:40%;bottom:1%;width:42%;z-index:1;--r:3deg;transform:rotate(3deg)}
 .robot{position:absolute;z-index:4;width:29%;height:auto;bottom:2%;right:3%;pointer-events:none;filter:drop-shadow(0 5px 3px #0004)}
 /* one-time entrance: the three cards slide in together, then the jet and robot layers; skipped entirely with reduced motion */
 @media (prefers-reduced-motion:no-preference){
@@ -64,6 +66,7 @@ a:focus-visible,summary:focus-visible,button:focus-visible{outline:3px solid var
   .hero-card-left{animation-delay:.02s;--fx:-9%;--fy:7%}
   .hero-card-center{animation-delay:0s;--fx:0%;--fy:9%}
   .hero-card-right{animation-delay:.02s;--fx:9%;--fy:7%}
+  .hero-card-omaha{animation-delay:.08s;--fx:6%;--fy:10%}
   @keyframes card-in{from{opacity:0;transform:translate(var(--fx),var(--fy)) rotate(var(--r))}to{opacity:1;transform:rotate(var(--r))}}
   .jet{animation:jet-in .9s cubic-bezier(.2,.7,.2,1) both .1s}
   .robot{animation:robot-in .7s cubic-bezier(.2,.7,.2,1) both .35s}
