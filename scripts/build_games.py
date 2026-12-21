@@ -261,6 +261,24 @@ def shot(s, first):
             f'<span class="lb-zoom" aria-hidden="true"></span></a><figcaption>{e(s["caption"])}</figcaption></figure>')
 
 
+def progression(g):
+    """Optional 3-frame 'How it evolved' strip. Renders nothing unless the game defines progression."""
+    frames = g.get("progression") or []
+    if not frames:
+        return ""
+    items = []
+    for i, f in enumerate(frames):
+        items.append(
+            f'    <li class="pp-prog-item"><a class="lb" href="{f["lg"]}" data-caption="{e(f["stage"])}: {e(f["title"])}">'
+            f'<img src="{f["src"]}" srcset="{f["srcset"]}" sizes="(max-width: 760px) 100vw, 31vw" width="{f["width"]}" height="{f["height"]}" alt="{e(f["alt"])}" loading="lazy">'
+            f'<span class="lb-zoom" aria-hidden="true"></span></a>'
+            f'<p class="pp-kicker">{i + 1:02d} / {e(f["stage"])}</p><h3>{e(f["title"])}</h3><p class="pp-prog-cap">{e(f["caption"])}</p></li>')
+    n = {1: "One frame", 2: "Two frames", 3: "Three frames"}.get(len(frames), f"{len(frames)} frames")
+    return (f'<section class="pp-prog wrap" aria-labelledby="evolved">\n'
+            f'  <div class="pp-sec-head"><h2 id="evolved">How it evolved</h2><span>{n}</span></div>\n'
+            f'  <ol class="pp-prog-strip">\n' + "\n".join(items) + "\n  </ol>\n</section>\n")
+
+
 def build_game(g):
     slug = g["slug"]
     d = g.get("details", {})
@@ -280,7 +298,7 @@ def build_game(g):
     how = f'<section class="pp-systems wrap" aria-labelledby="sys"><h2 id="sys">How it plays</h2><ul>{plays}</ul></section>\n' if plays else ""
     desc = f'{g["title"]}: {g["description"][0].lower() + g["description"][1:]}'
     return (head(f'{g["title"]} | Thomp Tech', desc, f"{SITE}/games/{slug}/",
-                 '<link rel="stylesheet" href="/proto.css?v=2">\n')
+                 '<link rel="stylesheet" href="/proto.css?v=3">\n')
             + HEADER + f"""
 <main id="main" class="pp">
 <section class="pp-head wrap">
@@ -294,7 +312,7 @@ def build_game(g):
 {shots}</section>
 <ul class="pp-pills wrap" aria-label="Tags">{tags}</ul>
 <section class="pp-facts wrap" aria-label="Facts"><dl><div>{ICON_GENRE}<dt>Genre</dt><dd>{e(g.get("genre", ""))}</dd></div><div>{ICON_PLAT}<dt>Platform</dt><dd>HTML5 · {e(g.get("platform", ""))}</dd></div><div>{ICON_FLAG}<dt>Status</dt><dd>Released · {e(g.get("price", ""))}</dd></div></dl></section>
-{how}<section class="pp-journey wrap" aria-labelledby="journey">
+{how}{progression(g)}<section class="pp-journey wrap" aria-labelledby="journey">
   <div class="pp-sec-head"><h2 id="journey">{e(d.get("about_heading", "About the game"))}</h2>{built}</div>
   <ol>
     <li class="pp-step">

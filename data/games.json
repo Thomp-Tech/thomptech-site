@@ -14,18 +14,24 @@
       "date": "2026-12-20",
       "built_with": "Astra",
       "genre": "Card game",
-      "tags": ["Card game", "Poker trainer", "Browser"],
+      "tags": [
+        "Card game",
+        "Poker trainer",
+        "Browser"
+      ],
       "card_image": {
         "src": "/images/prototypes/knightmare-omaha/card-640.webp",
         "srcset": "/images/prototypes/knightmare-omaha/card-640.webp 640w, /images/prototypes/knightmare-omaha/card-lg.webp 1425w",
-        "width": 1425, "height": 750,
+        "width": 1425,
+        "height": 750,
         "alt": "Knightmare Omaha cover: the knight-and-spade logo over four hole cards on a green felt table"
       },
       "cover_image": {
         "src": "/images/prototypes/knightmare-omaha/cover-640.webp",
         "lg": "/images/prototypes/knightmare-omaha/cover-lg.webp",
         "srcset": "/images/prototypes/knightmare-omaha/cover-640.webp 640w, /images/prototypes/knightmare-omaha/cover-lg.webp 945w",
-        "width": 945, "height": 750,
+        "width": 945,
+        "height": 750,
         "alt": "Knightmare Omaha cover: the knight-and-spade logo over four hole cards on a green felt table with poker chips",
         "caption": "Knightmare Omaha: Hi-Lo 8+ Trainer"
       },
@@ -34,7 +40,9 @@
           "src": "/images/prototypes/knightmare-omaha/desktop-preflop-640.webp",
           "lg": "/images/prototypes/knightmare-omaha/desktop-preflop-lg.webp",
           "srcset": "/images/prototypes/knightmare-omaha/desktop-preflop-640.webp 640w, /images/prototypes/knightmare-omaha/desktop-preflop-lg.webp 1280w",
-          "width": 1280, "height": 800, "ar": "1.6",
+          "width": 1280,
+          "height": 800,
+          "ar": "1.6",
           "alt": "Knightmare Omaha on desktop: a green poker table with five face-down board cards, four hole cards (ace of spades, 2 of hearts, king of spades, 3 of hearts) and Fold, Call and Raise buttons",
           "caption": "Pre-flop on desktop: your four cards, Fold, Call or Raise"
         },
@@ -42,7 +50,9 @@
           "src": "/images/prototypes/knightmare-omaha/mobile-river-640.webp",
           "lg": "/images/prototypes/knightmare-omaha/mobile-river-lg.webp",
           "srcset": "/images/prototypes/knightmare-omaha/mobile-river-640.webp 414w, /images/prototypes/knightmare-omaha/mobile-river-lg.webp 414w",
-          "width": 414, "height": 896, "ar": "0.4621",
+          "width": 414,
+          "height": 896,
+          "ar": "0.4621",
           "alt": "Knightmare Omaha on mobile at the river: five board cards, four hole cards, pot 28 SB, and Fold, Call and Raise buttons",
           "caption": "River on mobile"
         },
@@ -50,16 +60,27 @@
           "src": "/images/prototypes/knightmare-omaha/mobile-review-640.webp",
           "lg": "/images/prototypes/knightmare-omaha/mobile-review-lg.webp",
           "srcset": "/images/prototypes/knightmare-omaha/mobile-review-640.webp 414w, /images/prototypes/knightmare-omaha/mobile-review-lg.webp 414w",
-          "width": 414, "height": 896, "ar": "0.4621",
+          "width": 414,
+          "height": 896,
+          "ar": "0.4621",
           "alt": "Knightmare Omaha Hand review screen: the board and hand, starting hand rank Top 2%, your choice Call vs. suggested Raise, and pot share estimates",
           "caption": "Hand review: your choice vs. suggested"
         }
       ],
       "details": {
         "how_it_plays": [
-          {"title": "Every street", "text": "Play at your own pace. Fold for a new hand, or keep going through the flop, turn and river."},
-          {"title": "Hand review", "text": "Revisit your last 20 hands, compare your decision with the suggestion, and check your starting-hand percentile."},
-          {"title": "Chart", "text": "Examples and pot-share targets."}
+          {
+            "title": "Every street",
+            "text": "Play at your own pace. Fold for a new hand, or keep going through the flop, turn and river."
+          },
+          {
+            "title": "Hand review",
+            "text": "Revisit your last 20 hands, compare your decision with the suggestion, and check your starting-hand percentile."
+          },
+          {
+            "title": "Chart",
+            "text": "Examples and pot-share targets."
+          }
         ],
         "about_heading": "About the trainer",
         "about_title": "Play it in the browser",
@@ -67,7 +88,188 @@
           "Pot share is estimated against two random opponents. The recommendations are practice guidelines.",
           "No real-money play."
         ]
-      }
+      },
+      "progression": [
+        {
+          "stage": "Start",
+          "title": "First playable table",
+          "caption": "A working Omaha Hi-Lo table: four cards, three choices, every street.",
+          "src": "/images/games/knightmare-omaha/progression/01-beginning-640.webp",
+          "lg": "/images/games/knightmare-omaha/progression/01-beginning-lg.webp",
+          "srcset": "/images/games/knightmare-omaha/progression/01-beginning-640.webp 640w, /images/games/knightmare-omaha/progression/01-beginning-lg.webp 1280w",
+          "width": 1280,
+          "height": 800,
+          "alt": "The first Knightmare Omaha build: a green poker table under a plain OMAHA 8 header, with four hole cards and Fold, Call and Raise buttons"
+        },
+        {
+          "stage": "Midpoint",
+          "title": "Named, released, drilling positions",
+          "caption": "The knight-and-spade name, an itch.io launch, and practice scenarios drawn on the felt.",
+          "src": "/images/games/knightmare-omaha/progression/02-middle-640.webp",
+          "lg": "/images/games/knightmare-omaha/progression/02-middle-lg.webp",
+          "srcset": "/images/games/knightmare-omaha/progression/02-middle-640.webp 640w, /images/games/knightmare-omaha/progression/02-middle-lg.webp 1280w",
+          "width": 1280,
+          "height": 800,
+          "alt": "Knightmare Omaha after its itch.io launch: the knight-and-spade logo, a scenario card on the felt, and four hole cards"
+        },
+        {
+          "stage": "Now",
+          "title": "Fair grading, quieter table",
+          "caption": "Close calls are graded fairly by position, and the game runs silent with visual feedback only.",
+          "src": "/images/games/knightmare-omaha/progression/03-now-640.webp",
+          "lg": "/images/games/knightmare-omaha/progression/03-now-lg.webp",
+          "srcset": "/images/games/knightmare-omaha/progression/03-now-640.webp 640w, /images/games/knightmare-omaha/progression/03-now-lg.webp 1280w",
+          "width": 1280,
+          "height": 800,
+          "alt": "The current Knightmare Omaha: a position label on the felt reading Late position, Two limpers, with four hole cards"
+        }
+      ]
+    },
+    {
+      "slug": "medterm-rewind",
+      "title": "MedTerm Rewind",
+      "subtitle": "Medical Terminology",
+      "tagline": "Why is a stomach chasing a gas truck?",
+      "description": "A medical terminology game built on memory stories. 350 word parts on 70 tapes, 100 animated stories and eight ways to practice.",
+      "hook": "Why is a stomach chasing a gas truck? Learn medical word parts through short animated stories.",
+      "play_url": "https://thomptech.itch.io/medterm-rewind",
+      "play_label": "Play on itch.io",
+      "platform": "Browser",
+      "price": "Free",
+      "date": "2026-12-20",
+      "built_with": "Three.js",
+      "genre": "Educational",
+      "tags": [
+        "Educational",
+        "Medical terminology",
+        "Memory",
+        "Browser"
+      ],
+      "card_image": {
+        "src": "/images/games/medterm-rewind/card-640.webp",
+        "srcset": "/images/games/medterm-rewind/card-640.webp 640w, /images/games/medterm-rewind/card-lg.webp 1407w",
+        "width": 1407,
+        "height": 741,
+        "alt": "MedTerm Rewind cover: the title over a red gas truck racing through the desert, chased by a cartoon stomach"
+      },
+      "cover_image": {
+        "src": "/images/games/medterm-rewind/cover-wide-640.webp",
+        "lg": "/images/games/medterm-rewind/cover-wide-lg.webp",
+        "srcset": "/images/games/medterm-rewind/cover-wide-640.webp 640w, /images/games/medterm-rewind/cover-wide-lg.webp 1988w",
+        "width": 1988,
+        "height": 1118,
+        "alt": "MedTerm Rewind cover art: the title above a red gas truck and a cartoon stomach on a desert highway at sunset",
+        "caption": "MedTerm Rewind: Medical Terminology"
+      },
+      "screenshots": [
+        {
+          "src": "/images/games/medterm-rewind/01-gas-truck-640.webp",
+          "lg": "/images/games/medterm-rewind/01-gas-truck-lg.webp",
+          "srcset": "/images/games/medterm-rewind/01-gas-truck-640.webp 640w, /images/games/medterm-rewind/01-gas-truck-lg.webp 2000w",
+          "width": 2000,
+          "height": 1125,
+          "ar": "1.7778",
+          "alt": "MedTerm Rewind lesson: a red gas truck on a desert road at sunset beside the text Say gastr/o, then gas truck",
+          "caption": "Gas truck: gastr/o sounds like gas truck"
+        },
+        {
+          "src": "/images/games/medterm-rewind/02-cardio-640.webp",
+          "lg": "/images/games/medterm-rewind/02-cardio-lg.webp",
+          "srcset": "/images/games/medterm-rewind/02-cardio-640.webp 640w, /images/games/medterm-rewind/02-cardio-lg.webp 2000w",
+          "width": 2000,
+          "height": 1125,
+          "ar": "1.7778",
+          "alt": "MedTerm Rewind cardio lesson with an animated scene and the word part cardi/o",
+          "caption": "Cardio lesson: cardi/o, heart"
+        },
+        {
+          "src": "/images/games/medterm-rewind/03-xray-640.webp",
+          "lg": "/images/games/medterm-rewind/03-xray-lg.webp",
+          "srcset": "/images/games/medterm-rewind/03-xray-640.webp 640w, /images/games/medterm-rewind/03-xray-lg.webp 2000w",
+          "width": 2000,
+          "height": 1125,
+          "ar": "1.7778",
+          "alt": "MedTerm Rewind X-Ray Detective mini-game: find the structure for pneum/o on a scan",
+          "caption": "X-Ray Detective: pneum/o"
+        },
+        {
+          "src": "/images/games/medterm-rewind/04-vault-640.webp",
+          "lg": "/images/games/medterm-rewind/04-vault-lg.webp",
+          "srcset": "/images/games/medterm-rewind/04-vault-640.webp 640w, /images/games/medterm-rewind/04-vault-lg.webp 2000w",
+          "width": 2000,
+          "height": 1125,
+          "ar": "1.7778",
+          "alt": "MedTerm Rewind Recall Vault: rebuild a word part from letter tiles",
+          "caption": "Recall Vault: rebuild the word part"
+        },
+        {
+          "src": "/images/games/medterm-rewind/05-game-show-640.webp",
+          "lg": "/images/games/medterm-rewind/05-game-show-lg.webp",
+          "srcset": "/images/games/medterm-rewind/05-game-show-640.webp 640w, /images/games/medterm-rewind/05-game-show-lg.webp 2000w",
+          "width": 2000,
+          "height": 1125,
+          "ar": "1.7778",
+          "alt": "MedTerm Rewind Medical Game Show: What does gastr/o mean, with four answers",
+          "caption": "Medical Game Show: what does gastr/o mean?"
+        }
+      ],
+      "details": {
+        "how_it_plays": [
+          {
+            "title": "Watch the story",
+            "text": "Pick a tape and watch five narrated stories. Each one ties a word part's sound to a picture you can picture later."
+          },
+          {
+            "title": "Try to recall",
+            "text": "Eight mini-games, from Word Recall and Recall Vault to X-Ray Detective and Medical Game Show."
+          },
+          {
+            "title": "Come back tomorrow",
+            "text": "Progress and missed words stay in your browser, so you can see which ones stuck."
+          }
+        ],
+        "about_heading": "About the game",
+        "about_title": "Play it in the browser",
+        "about_points": [
+          "350 word parts on 70 tapes. The first 20 tapes hold 100 animated stories.",
+          "Play in portrait on your phone or click with a mouse."
+        ]
+      },
+      "progression": [
+        {
+          "stage": "Start",
+          "title": "Playable from day one",
+          "caption": "The first save already had 100 animated lessons, including the gas truck.",
+          "src": "/images/games/medterm-rewind/progression/01-beginning-640.webp",
+          "lg": "/images/games/medterm-rewind/progression/01-beginning-lg.webp",
+          "srcset": "/images/games/medterm-rewind/progression/01-beginning-640.webp 640w, /images/games/medterm-rewind/progression/01-beginning-lg.webp 1280w",
+          "width": 1280,
+          "height": 800,
+          "alt": "The first MedTerm Rewind build: the gastr/o gas truck lesson, Learn 1 of 5"
+        },
+        {
+          "stage": "Midpoint",
+          "title": "Scenes that act out the story",
+          "caption": "88 memory scenes gained cue-driven animation, and the cast got expressive eyes and reactions.",
+          "src": "/images/games/medterm-rewind/progression/02-middle-640.webp",
+          "lg": "/images/games/medterm-rewind/progression/02-middle-lg.webp",
+          "srcset": "/images/games/medterm-rewind/progression/02-middle-640.webp 640w, /images/games/medterm-rewind/progression/02-middle-lg.webp 1280w",
+          "width": 1280,
+          "height": 800,
+          "alt": "MedTerm Rewind after the animation pass: the gastr/o gas truck lesson with the animated scene"
+        },
+        {
+          "stage": "Now",
+          "title": "Grounded, timed to the narration",
+          "caption": "Animation follows the narration, and trucks and characters move with the road under them.",
+          "src": "/images/games/medterm-rewind/progression/03-now-640.webp",
+          "lg": "/images/games/medterm-rewind/progression/03-now-lg.webp",
+          "srcset": "/images/games/medterm-rewind/progression/03-now-640.webp 640w, /images/games/medterm-rewind/progression/03-now-lg.webp 1280w",
+          "width": 1280,
+          "height": 800,
+          "alt": "The current MedTerm Rewind: the gas truck centered in its lane on the desert road, with the lesson text beside it"
+        }
+      ]
     }
   ]
 }
