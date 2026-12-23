@@ -416,3 +416,43 @@ body.page-slot-survivor .logo-dark{display:inline}
   .header-nav a{padding-block:7px}
   .hero h1{font-size:clamp(37px,12.6vw,72px)}
 }
+
+/* Shared artwork framing. Preserve existing image crop, grid and typography. */
+:root{--art-edge:rgba(22,48,78,.16);--art-shadow:0 4px 12px rgba(7,33,59,.09),0 14px 30px -20px rgba(7,33,59,.35);--art-radius:10px;--art-hover:#1687cd}
+:root[data-theme="dark"]{--art-edge:rgba(163,202,238,.24);--art-shadow:0 3px 10px #0005,0 18px 36px -21px #000c;--art-hover:#6bc5ff}
+.project figure,.game-card-art,.game-feature-art,.tool-image,
+:root .pp-main .lb,:root .pp-thumbs .lb,:root .pp-shot,:root .pp-prog-item .lb,
+:root .ss-stage .lb,.ab-row img,.ab-idea{
+ border-radius:var(--art-radius);
+ box-shadow:var(--art-shadow);
+ outline:1px solid var(--art-edge);
+ outline-offset:-1px;
+ overflow:hidden;
+}
+.project figure img,.game-card-art img,.game-feature-art img,.tool-image img,
+:root .pp-main .lb img,:root .pp-thumbs .lb img,:root .pp-shot img,:root .pp-prog-item .lb img,:root .ss-stage .lb img{border-radius:inherit}
+.feature{border-radius:12px;overflow:hidden;box-shadow:var(--art-shadow);outline:1px solid var(--art-edge);outline-offset:-1px}
+.hero-card{border-radius:6px}
+.project figure figcaption,.feature-image .image-credit{
+ border-top-right-radius:6px;
+}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){
+ .project figure,.game-card-art,.game-feature-art,.tool-image,:root .pp-main .lb,:root .pp-thumbs .lb,:root .pp-shot,:root .pp-prog-item .lb,:root .ss-stage .lb{
+  transition:transform .22s ease,box-shadow .22s ease,outline-color .22s ease;
+ }
+ .project:hover figure,.project:focus-visible figure,.game-card-art:hover,.game-feature-art:hover,.tool-image:hover,:root .pp-main .lb:hover,:root .pp-thumbs .lb:hover,:root .pp-shot:hover,:root .pp-prog-item .lb:hover,:root .ss-stage .lb:hover{
+  transform:translateY(-2px);
+  outline-color:var(--art-hover);
+  box-shadow:0 5px 12px #0003,0 16px 32px -22px #1687cd9e;
+ }
+}
+:root .pp-main .lb:focus-visible,:root .pp-thumbs .lb:focus-visible,:root .pp-shot:focus-visible,:root .pp-prog-item .lb:focus-visible,:root .ss-stage .lb:focus-visible{outline:3px solid var(--art-hover);outline-offset:3px}
+
+/* Featured release panels and tool screenshots use the same frame, not nested frames. */
+.game-feature{border-radius:12px;overflow:hidden;outline:1px solid var(--art-edge);outline-offset:-1px;box-shadow:var(--art-shadow)}
+:root .game-feature-art{border-radius:0;outline:none;box-shadow:none;transform:none}
+.game-feature-art img{border-radius:0}
+:root .urp-hero-shot img,:root .walk-shot img{border-radius:var(--art-radius);outline:1px solid var(--art-edge);outline-offset:-1px;box-shadow:var(--art-shadow)}
+@media(hover:hover){
+ .project:hover figure,.project:focus-visible figure,.game-card:hover .game-card-art,.game-card:focus-within .game-card-art,.tool-image:hover,:root .pp-main .lb:hover,:root .pp-thumbs .lb:hover,:root .pp-shot:hover,:root .pp-prog-item .lb:hover,:root .ss-stage .lb:hover{outline-color:var(--art-hover)}
+}

@@ -20,7 +20,7 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data", "games.json")
 SITE = "https://www.thomptech.net"
-CSS_V = "24"
+CSS_V = "28"
 SHELF_MAX = 4
 SHELF_START = "<!-- GAMES_SHELF_START -->"
 SHELF_END = "<!-- GAMES_SHELF_END -->"
