@@ -259,7 +259,7 @@ a:focus-visible,summary:focus-visible,button:focus-visible{outline:3px solid var
 .wipe-l{left:14px;background:#a3138f}
 .wipe-r{right:14px;background:var(--navy)}
 .home-about{background:var(--navy);color:#fff;margin-top:80px}
-.home-about-in{display:grid;grid-template-columns:200px minmax(0,1fr) minmax(0,300px);gap:40px 48px;align-items:center;padding-top:64px;padding-bottom:64px}
+.home-about-in{display:grid;grid-template-columns:200px minmax(0,1fr);gap:40px 48px;align-items:center;padding-top:64px;padding-bottom:64px}
 .ha-photo{width:200px;height:200px;object-fit:cover;border:4px solid var(--blue)}
 .ha-copy .category{color:#a4c8e4;margin-bottom:12px}
 .ha-copy h2{font-size:clamp(32px,3.8vw,54px);line-height:1;letter-spacing:-.055em;font-weight:800;margin:0 0 14px}
@@ -398,3 +398,21 @@ body.page-slot-survivor .logo-dark{display:inline}
 .robot{filter:brightness(1.05) contrast(1.05) drop-shadow(0 2px 2px #000000d9) drop-shadow(0 8px 14px #000000b3) drop-shadow(0 22px 36px #000000b3)}
 :root:not([data-theme="dark"]) .jet{filter:brightness(1.05) contrast(1.05) drop-shadow(0 2px 2px #02101fb3) drop-shadow(0 8px 14px #02101f80) drop-shadow(0 22px 36px #02101f73)}
 :root:not([data-theme="dark"]) .robot{filter:brightness(1.04) contrast(1.04) drop-shadow(0 2px 2px #02101fb3) drop-shadow(0 8px 14px #02101f80) drop-shadow(0 20px 32px #02101f73)}
+
+/* Four-stage studio workflow */
+.home-process{display:flex;align-items:center;gap:24px;padding-bottom:22px}
+.home-process ol{margin:0;padding:14px 0;list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;flex:1;border-block:1px solid var(--line)}
+.home-process li{font-size:clamp(14px,1.4vw,19px);font-weight:700;line-height:1.25}
+.home-process li span{font-size:12px;color:var(--blue-ink);margin-right:7px}
+.home-process>a{font-size:15px;color:var(--blue-ink);font-weight:700;border-bottom:1px solid currentColor;white-space:nowrap}
+@media(max-width:760px){.home-process{flex-wrap:wrap;gap:8px}.home-process ol{grid-template-columns:1fr 1fr;flex-basis:100%}.home-process li{font-size:16px}.home-process>a{margin-left:auto}}
+
+/* Preserve the desktop header; fit every navigation link on narrow screens. */
+@media(max-width:650px){
+  .header{height:auto;min-height:0;display:flex;flex-wrap:wrap;gap:6px 12px;padding-block:10px 6px}
+  .header .brand{order:0}
+  .header .theme-toggle{order:1;margin-left:auto;width:40px;height:40px}
+  .header .header-nav{order:2;flex-basis:100%;margin-left:0;justify-content:space-between;gap:6px;font-size:14px;white-space:normal}
+  .header-nav a{padding-block:7px}
+  .hero h1{font-size:clamp(37px,12.6vw,72px)}
+}

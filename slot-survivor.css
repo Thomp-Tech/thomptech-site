@@ -79,3 +79,5 @@
   .ss-hood ul{grid-template-columns:1fr}
   .ss-hood li{padding:16px 0 18px}
 }
+
+.ss-stage{padding-bottom:clamp(24px,4vw,56px)}

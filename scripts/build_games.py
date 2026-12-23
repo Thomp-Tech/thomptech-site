@@ -152,7 +152,7 @@ def shelf_card(g):
       <div class="game-card-body">
         <span class="game-pill">{pill(g)}</span>
         <h3><a href="{url}">{e(g["title"])}</a></h3>
-        <p>{e(g.get("hook") or g["tagline"])}</p>
+        <p>{e(g.get("homepage_hook") or g.get("hook") or g["tagline"])}</p>
         <div class="game-actions">
           <a class="primary" href="{g["play_url"]}" target="_blank" rel="noopener">{e(g.get("play_label", "Play"))} <span aria-hidden="true">↗</span></a>
           <a class="game-more" href="{url}">Game page <span aria-hidden="true">→</span></a>

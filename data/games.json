@@ -123,7 +123,8 @@
           "height": 800,
           "alt": "The current Knightmare Omaha: a position label on the felt reading Late position, Two limpers, with four hole cards"
         }
-      ]
+      ],
+      "homepage_hook": "Omaha Hi-Lo trainer."
     },
     {
       "slug": "medterm-rewind",
@@ -269,7 +270,8 @@
           "height": 800,
           "alt": "The current MedTerm Rewind: the gas truck centered in its lane on the desert road, with the lesson text beside it"
         }
-      ]
+      ],
+      "homepage_hook": "Learn medical terminology through animated stories."
     }
   ]
 }

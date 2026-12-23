@@ -10,7 +10,7 @@
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" href="/favicon-32.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="stylesheet" href="/site.css?v=26">
+<link rel="stylesheet" href="/site.css?v=27">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -23,35 +23,46 @@
 <section class="hero wrap" aria-labelledby="hero-title">
   <div class="hero-copy">
     <p class="eyebrow"><span class="dot"></span>Thomp Tech</p>
-    <h1 id="hero-title">Game<br>development<br><span>portfolio.</span></h1>
-    <p class="intro">Games and systems I’m building in Unity.</p>
+    <h1 id="hero-title">Game<br><span>development.</span></h1>
+    <p class="intro">Indie games. Unity tools.</p>
     <a class="primary" href="#prototypes">View prototypes <span aria-hidden="true">↘</span></a>
   </div>
   <div class="hero-art">
-    <!-- Hero cards: three identical slots (same .hero-card markup, same 16:9 shape, object-fit: cover).
-         To swap a prototype in or out, change the slot's href and its image src / srcset / alt. -->
+    <!-- Carrier and jet are fixed. Other art is generated from data/home-hero.json by scripts/build_home_hero.py. -->
     <!-- Slot 1: left, fanned out -->
+    <!-- HERO_LEFT_START -->
     <a class="hero-card hero-card-left" href="/prototypes/draft-protocol/"><img src="/images/prototypes/draft-protocol/jeff-concept-map-640.webp" srcset="/images/prototypes/draft-protocol/jeff-concept-map-640.webp 640w, /images/prototypes/draft-protocol/jeff-concept-map-lg.webp 1600w" sizes="(max-width: 650px) 52vw, 30vw" width="1600" height="900" alt="Draft Protocol concept: tower defense map with turret draft cards"></a>
+    <!-- HERO_LEFT_END -->
     <!-- Slot 2: center -->
     <a class="hero-card hero-card-center" href="/prototypes/carrier-deck/"><img src="/images/prototypes/carrier-deck/carrier-deck-hero-nojet-640.webp" srcset="/images/prototypes/carrier-deck/carrier-deck-hero-nojet-640.webp 640w, /images/prototypes/carrier-deck/carrier-deck-hero-nojet-lg.webp 1585w" sizes="(max-width: 650px) 52vw, 30vw" width="1585" height="992" alt="Carrier Deck concept: approach to the carrier"></a>
     <!-- Slot 3: right, fanned out -->
+    <!-- HERO_RIGHT_START -->
     <a class="hero-card hero-card-right" href="/prototypes/time-shift-arena/"><img src="/images/prototypes/time-shift-arena/card-jeff-640.webp" srcset="/images/prototypes/time-shift-arena/card-jeff-640.webp 640w, /images/prototypes/time-shift-arena/card-jeff-lg.webp 720w" sizes="(max-width: 650px) 52vw, 30vw" width="720" height="405" alt="Time Shift Arena concept: an operative above the shifting dungeon"></a>
+    <!-- HERO_RIGHT_END -->
     <!-- Slot 4: bottom-right, under the jet and behind the mech -->
+    <!-- HERO_BOTTOM_START -->
     <a class="hero-card hero-card-omaha" href="/games/knightmare-omaha/"><img src="/images/prototypes/knightmare-omaha/cover-640.webp" srcset="/images/prototypes/knightmare-omaha/cover-640.webp 640w, /images/prototypes/knightmare-omaha/cover-lg.webp 945w" sizes="(max-width: 650px) 46vw, 26vw" width="945" height="750" alt="Knightmare Omaha: Hi-Lo 8+ Trainer, four hole cards on green felt"></a>
+    <!-- HERO_BOTTOM_END -->
     <img class="jet" src="/images/home/jet-cutout.webp" width="1752" height="897" alt="" aria-hidden="true">
+    <!-- HERO_FOREGROUND_START -->
     <img class="robot" src="/images/home/mech.webp" width="658" height="700" alt="" aria-hidden="true">
+    <!-- HERO_FOREGROUND_END -->
   </div>
 </section>
-<section class="work wrap feature-wrap" aria-label="Featured prototype: Slot Survivor">
+<section class="wrap home-process" aria-label="Development process">
+  <ol><li><span>01</span> Idea</li><li><span>02</span> Concept art</li><li><span>03</span> Proof of concept</li><li><span>04</span> Development</li></ol>
+  <a href="/about/">Our process</a>
+</section>
+<section class="work wrap feature-wrap" aria-label="In development: Slot Survivor">
   <span id="work" class="anchor-alias" aria-hidden="true"></span>
   <article class="feature">
   <a class="feature-image" href="/prototypes/slot-survivor/" tabindex="-1" aria-hidden="true"><img src="/images/prototypes/slot-survivor/slot-survivor-key-art-640.webp?v=3" srcset="/images/prototypes/slot-survivor/slot-survivor-key-art-640.webp?v=3 640w, /images/prototypes/slot-survivor/slot-survivor-key-art-lg.webp?v=3 1280w" sizes="(max-width: 650px) 100vw, 67vw" width="1280" height="720" alt="" loading="lazy"><span class="image-credit">Key art</span></a>
   <div class="feature-copy">
-    <p class="eyebrow"><span class="dot"></span>Featured prototype</p>
+    <p class="eyebrow"><span class="dot"></span>In development</p>
     <h3><a href="/prototypes/slot-survivor/">Slot <br>Survivor</a></h3>
-    <p>You just need one good spin. Not a gambling game, though.</p>
-    <span class="category">07 / Survivors-like roguelite · March 2027</span>
-    <a class="feature-link" href="/prototypes/slot-survivor/">View case study <span aria-hidden="true">↗</span></a>
+    <p>Casino-themed action roguelite.</p>
+    <span class="category">Target: March 2027</span>
+    <a class="feature-link" href="/prototypes/slot-survivor/">View project <span aria-hidden="true">↗</span></a>
   </div>
 </article>
 </section>
@@ -64,7 +75,7 @@
       <div class="game-card-body">
         <span class="game-pill">Browser · Free</span>
         <h3><a href="/games/knightmare-omaha/">Knightmare Omaha</a></h3>
-        <p>Would you fold, call or raise? A fixed-limit Omaha Hi-Lo 8 or Better trainer.</p>
+        <p>Omaha Hi-Lo trainer.</p>
         <div class="game-actions">
           <a class="primary" href="https://thomptech.itch.io/knightmare-omaha" target="_blank" rel="noopener">Play on itch.io <span aria-hidden="true">↗</span></a>
           <a class="game-more" href="/games/knightmare-omaha/">Game page <span aria-hidden="true">→</span></a>
@@ -76,7 +87,7 @@
       <div class="game-card-body">
         <span class="game-pill">Browser · Free</span>
         <h3><a href="/games/medterm-rewind/">MedTerm Rewind</a></h3>
-        <p>Why is a stomach chasing a gas truck? Learn medical word parts through short animated stories.</p>
+        <p>Learn medical terminology through animated stories.</p>
         <div class="game-actions">
           <a class="primary" href="https://thomptech.itch.io/medterm-rewind" target="_blank" rel="noopener">Play on itch.io <span aria-hidden="true">↗</span></a>
           <a class="game-more" href="/games/medterm-rewind/">Game page <span aria-hidden="true">→</span></a>
@@ -91,27 +102,27 @@
   <div class="project-list">
   <a class="project" href="/prototypes/draft-protocol/">
     <figure><img src="/images/home/draft-hex-640.webp" srcset="/images/home/draft-hex-640.webp 640w, /images/home/draft-hex.webp 1440w" sizes="(max-width: 650px) 100vw, 50vw" width="1440" height="810" alt="Draft Protocol concept: hex tower defense map with turrets and a reactor" loading="lazy"><figcaption>Concept art</figcaption></figure>
-    <div class="project-info"><span class="category">01 / Tower defense / Roguelite</span><h3>Draft Protocol</h3><p>A tower defense roguelite with drafted upgrades, multiple enemy entrances and radioactive XP.</p></div>
+    <div class="project-info"><span class="category">01 / Tower defense / Roguelite</span><h3>Draft Protocol</h3></div>
   </a>
   <a class="project" href="/prototypes/carrier-deck/">
     <figure><img src="/images/prototypes/carrier-deck/jeff-concept-day-640.webp" srcset="/images/prototypes/carrier-deck/jeff-concept-day-640.webp 640w, /images/prototypes/carrier-deck/jeff-concept-day-lg.webp 1586w" sizes="(max-width: 650px) 100vw, 50vw" width="1586" height="992" alt="Carrier Deck concept: a jet lined up behind the carrier, flight HUD around it" loading="lazy"><figcaption>Concept art</figcaption></figure>
-    <div class="project-info"><span class="category">02 / Arcade flight</span><h3>Carrier Deck</h3><p>Precision aircraft carrier landings.</p></div>
+    <div class="project-info"><span class="category">02 / Arcade flight</span><h3>Carrier Deck</h3></div>
   </a>
   <a class="project" href="/prototypes/alien-robot-factory/">
     <figure><img src="/images/home/factory-640.webp" srcset="/images/home/factory-640.webp 640w, /images/home/factory.webp 761w" sizes="(max-width: 650px) 100vw, 50vw" width="761" height="415" alt="Alien Robot Factory concept: worker robots at the Sector 2 gate, enemy robots beyond" loading="lazy"><figcaption>Concept art</figcaption></figure>
-    <div class="project-info"><span class="category">03 / Survival &amp; defense</span><h3>Alien Robot Factory</h3><p>Salvage scrap, build defenses and restore a hostile factory.</p></div>
+    <div class="project-info"><span class="category">03 / Survival &amp; defense</span><h3>Alien Robot Factory</h3></div>
   </a>
   <a class="project" href="/prototypes/shrunken-pilot/">
     <figure><img src="/images/prototypes/micro-flyer/jeff-concept-640.webp" srcset="/images/prototypes/micro-flyer/jeff-concept-640.webp 640w, /images/prototypes/micro-flyer/jeff-concept-lg.webp 1586w" sizes="(max-width: 650px) 100vw, 50vw" width="1586" height="992" alt="Shrunken Pilot concept: a toy plane flying through a toy room" loading="lazy"><figcaption>Concept art</figcaption></figure>
-    <div class="project-info"><span class="category">04 / Arcade flight</span><h3>Shrunken Pilot</h3><p>Fly a miniature plane through everyday spaces.</p></div>
+    <div class="project-info"><span class="category">04 / Arcade flight</span><h3>Shrunken Pilot</h3></div>
   </a>
   <a class="project" href="/prototypes/insect-flying/">
     <figure><img src="/images/prototypes/insect-flying/jeff-concept-kitchen-640.webp" srcset="/images/prototypes/insect-flying/jeff-concept-kitchen-640.webp 640w, /images/prototypes/insect-flying/jeff-concept-kitchen-lg.webp 1586w" sizes="(max-width: 650px) 100vw, 50vw" width="1586" height="992" alt="Insect Flying concept: a house fly landing under a kitchen cabinet" loading="lazy"><figcaption>Concept art</figcaption></figure>
-    <div class="project-info"><span class="category">05 / Flight &amp; exploration</span><h3>Insect Flying</h3><p>Land a fly, bee, moth or dragonfly on a marked target.</p></div>
+    <div class="project-info"><span class="category">05 / Flight &amp; exploration</span><h3>Insect Flying</h3></div>
   </a>
   <a class="project" href="/prototypes/time-shift-arena/">
     <figure><img src="/images/home/time-shift-640.webp" srcset="/images/home/time-shift-640.webp 640w, /images/home/time-shift.webp 910w" sizes="(max-width: 650px) 100vw, 50vw" width="910" height="440" alt="Time Shift Arena concept: an operative above the shifting dungeon" loading="lazy"><figcaption>Concept art</figcaption></figure>
-    <div class="project-info"><span class="category">06 / Action</span><h3>Time Shift Arena</h3><p>The maze rearranges every 20 seconds. Grab the artifact and get out.</p></div>
+    <div class="project-info"><span class="category">06 / Action</span><h3>Time Shift Arena</h3></div>
   </a>
 </div>
 </section>
@@ -122,7 +133,7 @@
     <div class="tool-copy">
       <span class="category">Unity editor tool / v1.0.0 / MIT</span>
       <h3><a href="/urp-import-helper/">URP Import Helper</a></h3>
-      <p>Catches Built-in materials on import and converts them to URP/Lit. No more pink packs.</p>
+      <p>Converts supported Built-in materials to URP/Lit on import.</p>
       <ul class="tool-links">
         <li><a class="primary" href="/urp-import-helper/">How it works <span aria-hidden="true">↗</span></a></li>
         <li><a href="https://github.com/Thomp-Tech/Unity-URP-Import-Helper/releases/latest">Download on GitHub</a></li>
@@ -135,9 +146,8 @@
   <div class="wrap home-about-in">
     <img class="ha-photo" src="/images/jeff-bust-240.webp" srcset="/images/jeff-bust-240.webp 1x, /images/jeff-bust-480.webp 2x" width="240" height="240" alt="Jeff Thompson" loading="lazy">
     <div class="ha-copy">
-      <span class="category">About</span>
-      <h2 id="about">One developer. Prototypes first.</h2>
-      <p>Thomp Tech makes indie games and Unity tools. Run by Jeff Thompson.</p>
+      <h2 id="about">About Thomp Tech</h2>
+      <p>Independent game studio by Jeff Thompson.</p>
       <ul class="ha-actions">
         <li><a class="ha-primary" href="/about/">More about me <span aria-hidden="true">↗</span></a></li>
         <li><a href="mailto:contact@thomptech.net">Email</a></li>
@@ -145,12 +155,6 @@
         <li><a href="https://www.youtube.com/@thomptechdotnet" target="_blank" rel="noopener">YouTube</a></li>
       </ul>
     </div>
-    <ol class="ha-stages" aria-label="How a prototype gets made">
-      <li><span>01</span>Concept doc</li>
-      <li><span>02</span>Concept art</li>
-      <li><span>03</span>Gemini prototype</li>
-      <li><span>04</span>Unity demo</li>
-    </ol>
   </div>
 </section>
 </main>

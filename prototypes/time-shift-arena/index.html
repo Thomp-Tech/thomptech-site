@@ -5,13 +5,13 @@
 <script>(function(){var t=null;try{t=localStorage.getItem("tt-theme")}catch(e){}if(t!=="light"&&t!=="dark")t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.setAttribute("data-theme",t)})();</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Time Shift Arena | Thomp Tech</title>
-<meta name="description" content="Time Shift Arena: The maze rearranges every 20 seconds. A Thomp Tech prototype.">
+<meta name="description" content="Action and exploration. A Thomp Tech project.">
 <meta name="theme-color" content="#f8f8f5">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" href="/favicon-32.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="stylesheet" href="/site.css?v=21">
-<link rel="stylesheet" href="/proto.css?v=2">
+<link rel="stylesheet" href="/site.css?v=27">
+<link rel="stylesheet" href="/proto.css?v=4">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -24,18 +24,15 @@
 <section class="pp-head wrap">
   <nav class="pp-crumbs" aria-label="Breadcrumb"><a href="/prototypes/">Prototypes</a><span aria-hidden="true">/</span><span aria-current="page">Time Shift Arena</span></nav>
   <h1>Time Shift Arena</h1>
-  <p class="pp-tag">The maze rearranges every 20 seconds.</p>
-  <p class="pp-lede">Grab the artifact and get out.</p>
 </section>
 <ul class="pp-pills wrap" aria-label="Tags"><li>Pathfinding</li><li>Level design</li></ul>
-<section class="pp-facts wrap" aria-label="Facts"><dl><div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9h12a3 3 0 0 1 3 3.2l-.6 4.4a2.2 2.2 0 0 1-3.9 1.1L14.8 16H9.2l-1.7 1.7a2.2 2.2 0 0 1-3.9-1.1L3 12.2A3 3 0 0 1 6 9z"/><path d="M8 11.5v3M6.5 13h3"/><circle cx="15.5" cy="12" r=".6"/><circle cx="17.5" cy="13.6" r=".6"/></svg><dt>Genre</dt><dd>Action</dd></div><div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 7 3.5 12l5 5M15.5 7l5 5-5 5M13.5 5l-3 14"/></svg><dt>Engine</dt><dd>Gemini</dd></div><div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 21V4M6 5h11l-2 4 2 4H6"/></svg><dt>Status</dt><dd>Gemini prototype</dd></div></dl></section>
-<section class="pp-systems wrap" aria-labelledby="sys"><h2 id="sys">Key systems</h2><ul><li><h3>Shifting maze</h3><p>Walls rearrange every 20 s, with a 3 s warning.</p></li><li><h3>Radar route</h3><p>Plots the shortest path to the artifact.</p></li><li><h3>Grids</h3><p>4x4, 5x5 and 6x6.</p></li><li><h3>Camera</h3><p>Toggle third and first person.</p></li></ul></section>
+<section class="pp-facts wrap" aria-label="Facts"><dl><div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9h12a3 3 0 0 1 3 3.2l-.6 4.4a2.2 2.2 0 0 1-3.9 1.1L14.8 16H9.2l-1.7 1.7a2.2 2.2 0 0 1-3.9-1.1L3 12.2A3 3 0 0 1 6 9z"/><path d="M8 11.5v3M6.5 13h3"/><circle cx="15.5" cy="12" r=".6"/><circle cx="17.5" cy="13.6" r=".6"/></svg><dt>Genre</dt><dd>Action</dd></div><div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 7 3.5 12l5 5M15.5 7l5 5-5 5M13.5 5l-3 14"/></svg><dt>Build</dt><dd>Browser proof of concept</dd></div><div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 21V4M6 5h11l-2 4 2 4H6"/></svg><dt>Status</dt><dd>Proof of concept</dd></div></dl></section>
 <section class="pp-journey wrap" aria-labelledby="journey">
-  <div class="pp-sec-head"><h2 id="journey">Development Journey</h2><span>Two stages</span></div>
+  <div class="pp-sec-head"><h2 id="journey">Development process</h2></div>
   <ol>
+    <li class="pp-step pp-idea"><div class="pp-step-text"><p class="pp-kicker">01 / Idea</p><h3>Action and exploration</h3></div></li>
     <li class="pp-step">
-      <div class="pp-step-text"><p class="pp-kicker">01 / Concept · ChatGPT</p><h3>Concept boards</h3>
-        <ul><li>Third-person and first-person shooter in a shifting labyrinth.</li><li>Grab the artifact. Extract, self-destruct, or die.</li><li>Upgrades.</li></ul>
+      <div class="pp-step-text"><p class="pp-kicker">02</p><h3>Concept art</h3>
       </div>
       <div class="pp-step-media">
         <figure class="pp-main"><a class="lb" href="/images/prototypes/time-shift-arena/jeff-concept-lg.webp" data-caption="Explore, adapt, survive"><img src="/images/prototypes/time-shift-arena/jeff-concept-640.webp" srcset="/images/prototypes/time-shift-arena/jeff-concept-640.webp 640w, /images/prototypes/time-shift-arena/jeff-concept-lg.webp 1536w" sizes="(max-width: 900px) 100vw, 58vw" width="1536" height="1024" alt="Explore, adapt, survive" loading="lazy"><span class="lb-zoom" aria-hidden="true"></span><span class="pp-chip">Concept art</span></a><figcaption>Explore, adapt, survive</figcaption></figure>
@@ -43,13 +40,13 @@
       </div>
     </li>
     <li class="pp-step">
-      <div class="pp-step-text"><p class="pp-kicker">02 / Prototype · Gemini</p><h3>Gemini 3D Tactical PoC</h3>
-        <ul><li>4x4, 5x5 and 6x6 grids.</li><li>Sentinels.</li><li>Radar plots the shortest route.</li><li>Toggle third and first person.</li></ul>
+      <div class="pp-step-text"><p class="pp-kicker">03</p><h3>Proof of concept</h3>
       </div>
       <div class="pp-step-media">
-        <figure class="pp-main"><a class="lb" href="/images/prototypes/time-shift-arena/jeff-gemini-poc-lg.webp" data-caption="Third-person, radar route to the artifact"><img src="/images/prototypes/time-shift-arena/jeff-gemini-poc-640.webp" srcset="/images/prototypes/time-shift-arena/jeff-gemini-poc-640.webp 640w, /images/prototypes/time-shift-arena/jeff-gemini-poc-lg.webp 1600w" sizes="(max-width: 900px) 100vw, 58vw" width="1600" height="902" alt="Third-person, radar route to the artifact" loading="lazy"><span class="lb-zoom" aria-hidden="true"></span><span class="pp-chip">Gemini prototype</span></a><figcaption>Third-person, radar route to the artifact</figcaption></figure>
+        <figure class="pp-main"><a class="lb" href="/images/prototypes/time-shift-arena/jeff-gemini-poc-lg.webp" data-caption="Third-person, radar route to the artifact"><img src="/images/prototypes/time-shift-arena/jeff-gemini-poc-640.webp" srcset="/images/prototypes/time-shift-arena/jeff-gemini-poc-640.webp 640w, /images/prototypes/time-shift-arena/jeff-gemini-poc-lg.webp 1600w" sizes="(max-width: 900px) 100vw, 58vw" width="1600" height="902" alt="Third-person, radar route to the artifact" loading="lazy"><span class="lb-zoom" aria-hidden="true"></span><span class="pp-chip">Proof of concept</span></a><figcaption>Third-person, radar route to the artifact</figcaption></figure>
       </div>
     </li>
+    <li class="pp-step pp-idea pp-pending"><div class="pp-step-text"><p class="pp-kicker">04 / Development</p><h3>Not yet shown</h3></div></li>
   </ol>
 </section>
 <p class="proto-back wrap"><a href="/prototypes/">All prototypes</a></p>
