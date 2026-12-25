@@ -147,19 +147,19 @@
         "Browser"
       ],
       "card_image": {
-        "src": "/images/games/medterm-rewind/card-640.webp",
-        "srcset": "/images/games/medterm-rewind/card-640.webp 640w, /images/games/medterm-rewind/card-lg.webp 1407w",
+        "src": "/images/games/medterm-rewind/card-itch-640.webp",
+        "srcset": "/images/games/medterm-rewind/card-itch-640.webp 640w, /images/games/medterm-rewind/card-itch-lg.webp 1407w",
         "width": 1407,
         "height": 741,
-        "alt": "MedTerm Rewind cover: the title over a red gas truck racing through the desert, chased by a cartoon stomach"
+        "alt": "MedTerm Rewind cover: title above a red gas truck carrying a pink stomach on its trailer"
       },
       "cover_image": {
-        "src": "/images/games/medterm-rewind/cover-wide-640.webp",
-        "lg": "/images/games/medterm-rewind/cover-wide-lg.webp",
-        "srcset": "/images/games/medterm-rewind/cover-wide-640.webp 640w, /images/games/medterm-rewind/cover-wide-lg.webp 1988w",
-        "width": 1988,
-        "height": 1118,
-        "alt": "MedTerm Rewind cover art: the title above a red gas truck and a cartoon stomach on a desert highway at sunset",
+        "src": "/images/games/medterm-rewind/cover-itch-640.webp",
+        "lg": "/images/games/medterm-rewind/cover-itch-lg.webp",
+        "srcset": "/images/games/medterm-rewind/cover-itch-640.webp 640w, /images/games/medterm-rewind/cover-itch-lg.webp 2172w",
+        "width": 2172,
+        "height": 724,
+        "alt": "MedTerm Rewind branding: red truck carrying a stomach, with the words Gas truck, gastr/o, stomach",
         "caption": "MedTerm Rewind: Medical Terminology"
       },
       "screenshots": [
