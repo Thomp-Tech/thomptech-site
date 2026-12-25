@@ -131,7 +131,7 @@
       "title": "MedTerm Rewind",
       "subtitle": "Medical Terminology",
       "tagline": "Why is a stomach chasing a gas truck?",
-      "description": "A medical terminology game built on memory stories. 350 word parts on 70 tapes, 100 animated stories and eight ways to practice.",
+      "description": "A medical terminology game built on memory stories. 350 word parts on 70 tapes, each with an animated story, and eight ways to practice.",
       "hook": "Why is a stomach chasing a gas truck? Learn medical word parts through short animated stories.",
       "play_url": "https://thomptech.itch.io/medterm-rewind",
       "play_label": "Play on itch.io",
@@ -232,7 +232,7 @@
         "about_heading": "About the game",
         "about_title": "Play it in the browser",
         "about_points": [
-          "350 word parts on 70 tapes. The first 20 tapes hold 100 animated stories.",
+          "350 word parts on 70 tapes, each with its own animated story.",
           "Play in portrait on your phone or click with a mouse."
         ]
       },
@@ -250,25 +250,25 @@
         },
         {
           "stage": "Midpoint",
-          "title": "Scenes that act out the story",
-          "caption": "88 memory scenes gained cue-driven animation, and the cast got expressive eyes and reactions.",
-          "src": "/images/games/medterm-rewind/progression/02-middle-640.webp",
-          "lg": "/images/games/medterm-rewind/progression/02-middle-lg.webp",
-          "srcset": "/images/games/medterm-rewind/progression/02-middle-640.webp 640w, /images/games/medterm-rewind/progression/02-middle-lg.webp 1280w",
-          "width": 1280,
-          "height": 800,
-          "alt": "MedTerm Rewind after the animation pass: the gastr/o gas truck lesson with the animated scene"
-        },
-        {
-          "stage": "Now",
-          "title": "Grounded, timed to the narration",
-          "caption": "Animation follows the narration, and trucks and characters move with the road under them.",
+          "title": "Better motion and narration",
+          "caption": "The truck follows the road, and the narration explains the word part more clearly.",
           "src": "/images/games/medterm-rewind/progression/03-now-640.webp",
           "lg": "/images/games/medterm-rewind/progression/03-now-lg.webp",
           "srcset": "/images/games/medterm-rewind/progression/03-now-640.webp 640w, /images/games/medterm-rewind/progression/03-now-lg.webp 1280w",
           "width": 1280,
           "height": 800,
-          "alt": "The current MedTerm Rewind: the gas truck centered in its lane on the desert road, with the lesson text beside it"
+          "alt": "Later early MedTerm Rewind build: the gas truck is positioned on the highway with revised gastr/o lesson text"
+        },
+        {
+          "stage": "Now",
+          "title": "350 animated memory stories",
+          "caption": "Updated recall screen with the new gas truck and stomach artwork. Open the image for the full mobile screen.",
+          "src": "/images/games/medterm-rewind/progression/04-current-recall-640.webp",
+          "lg": "/images/games/medterm-rewind/progression/04-current-recall-full.webp",
+          "srcset": "/images/games/medterm-rewind/progression/04-current-recall-640.webp 640w, /images/games/medterm-rewind/progression/04-current-recall-preview-lg.webp 860w",
+          "width": 860,
+          "height": 538,
+          "alt": "Cropped current MedTerm Rewind recall screenshot: a red gas truck carrying a stomach on its trailer. Full mobile screen is available."
         }
       ],
       "homepage_hook": "Learn medical terminology through animated stories."
