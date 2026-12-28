@@ -105,7 +105,18 @@
 .pp-showcase .pp-prog-cap{text-wrap:pretty}
 .pp-showcase .proto-back{margin-top:40px;padding-block:24px 40px}
 .pp-showcase .lb-zoom{inset:auto 8px 8px auto;border-radius:50%;background:rgba(5,18,33,.76);box-shadow:0 0 0 1px #fff5}
+.pp-showcase .lb{cursor:zoom-in}
+.pp-browse:not([hidden]){
+  display:inline-flex;align-items:center;gap:8px;grid-column:1/-1;justify-self:start;
+  padding:0;min-height:44px;margin-block:-12px;border:0;background:none;
+  font:650 16px/1.25 var(--sans);color:var(--blue-ink);cursor:pointer;
+}
+.pp-browse svg{width:20px;height:20px;stroke:currentColor;stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+@media(hover:none){
+  .pp-showcase:has(.pp-browse:not([hidden])) .lb-zoom{display:none}
+}
 @media(hover:hover){
+  .pp-browse:hover{text-decoration:underline;text-underline-offset:4px}
   .pp-showcase .lb-zoom{opacity:0}
   .pp-showcase .lb:is(:hover,:focus-visible) .lb-zoom{opacity:1}
 }
@@ -116,6 +127,12 @@
 .pp-gallery li:first-child:nth-last-child(2),.pp-gallery li:first-child:nth-last-child(2) + li{grid-column:span 2}
 .pp-gallery figcaption{margin-top:8px;color:var(--muted)}
 .pp-gallery figure{margin:0}
+@media(min-width:721px) and (max-width:1023px){
+  .pp-showcase .pp-facts dl>div{grid-template-columns:22px 1fr;column-gap:8px;padding:16px 12px}
+  .pp-showcase .pp-facts dl>div:first-child{padding-left:0}
+  .pp-showcase .pp-facts svg{width:22px;height:22px}
+  .pp-showcase .pp-facts dd{font-size:16px}
+}
 @media(max-width:720px){
   .pp-showcase .pp-head{padding-block:24px}
   .pp-mosaic,.pp-gallery ul{grid-template-columns:repeat(2,minmax(0,1fr))}

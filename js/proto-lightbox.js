@@ -33,14 +33,25 @@
   image.addEventListener('load', updateDetails);
   image.addEventListener('error', updateDetails);
 
-  links.forEach((link, n) => link.addEventListener('click', event => {
-    if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
-    event.preventDefault();
-    opener = link;
+  function openAt(n, trigger) {
+    opener = trigger;
     show(n);
     dialog.showModal();
     close.focus();
+  }
+
+  links.forEach((link, n) => link.addEventListener('click', event => {
+    if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    openAt(n, link);
   }));
+
+  const browse = document.querySelector('.pp-browse');
+  if (browse) {
+    browse.append('View ' + links.length + ' screenshots');
+    browse.hidden = false;
+    browse.addEventListener('click', () => openAt(0, browse));
+  }
 
   previous.hidden = next.hidden = links.length < 2;
   previous.addEventListener('click', () => show(index - 1));
