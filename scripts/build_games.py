@@ -20,7 +20,7 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data", "games.json")
 SITE = "https://www.thomptech.net"
-CSS_V = "28"
+CSS_V = "29"
 SHELF_MAX = 4
 SHELF_START = "<!-- GAMES_SHELF_START -->"
 SHELF_END = "<!-- GAMES_SHELF_END -->"
@@ -148,9 +148,8 @@ def shelf_feature(g):
 def shelf_card(g):
     url = f'/games/{g["slug"]}/'
     return f"""    <article class="game-card">
-      <a class="game-card-art" href="{url}" tabindex="-1" aria-hidden="true">{img_tag(g["card_image"], "(max-width: 650px) 100vw, (max-width: 1000px) 50vw, 25vw")}</a>
+      <a class="game-card-art" href="{url}" tabindex="-1" aria-hidden="true">{img_tag(g["card_image"], "(max-width: 650px) 100vw, 46vw")}</a>
       <div class="game-card-body">
-        <span class="game-pill">{pill(g)}</span>
         <h3><a href="{url}">{e(g["title"])}</a></h3>
         <p>{e(g.get("homepage_hook") or g.get("hook") or g["tagline"])}</p>
         <div class="game-actions">
@@ -161,13 +160,17 @@ def shelf_card(g):
     </article>"""
 
 
+def free_in_browser(games):
+    return bool(games) and all(g.get("price") == "Free" and g.get("platform") == "Browser" for g in games)
+
+
 def build_shelf(games):
     top = games[:SHELF_MAX]
     n = len(top)
-    count = f" <sup>{len(games):02d}</sup>" if games else ""
+    heading = "Free browser games" if free_in_browser(top) else "Games"
     out = [SHELF_START,
            '<section class="games-shelf wrap" aria-labelledby="games-shelf">',
-           f'  <div class="section-head"><h2 id="games-shelf">Games{count}</h2><span><a href="/games/">All games <span aria-hidden="true">→</span></a></span></div>']
+           f'  <div class="section-head"><h2 id="games-shelf">{heading}</h2><span><a href="/games/">All games <span aria-hidden="true">→</span></a></span></div>']
     if n == 0:
         out.append('  <p class="intro">New releases will show up here.</p>')
     elif n == 1:
@@ -200,13 +203,13 @@ def update_home(games):
 def catalog_card(g, i):
     url = f'/games/{g["slug"]}/'
     return f"""    <article class="game-card">
-      <a class="game-card-art" href="{url}" tabindex="-1" aria-hidden="true">{img_tag(g["card_image"], "(max-width: 650px) 100vw, (max-width: 1000px) 50vw, 33vw", lazy=i > 2)}</a>
+      <a class="game-card-art" href="{url}" tabindex="-1" aria-hidden="true">{img_tag(g["card_image"], "(max-width: 650px) 100vw, 46vw", lazy=i > 2)}</a>
       <div class="game-card-body">
         <span class="game-pill">{pill(g)} <span class="game-date">· {e(month_year(g.get("date", "")))}</span></span>
-        <h3><a href="{url}">{e(g["title"])}</a></h3>
+        <h2><a href="{url}">{e(g["title"])}</a></h2>
         <p>{e(g.get("hook") or g["tagline"])}</p>
         <div class="game-actions">
-          <a class="primary" href="{g["play_url"]}" target="_blank" rel="noopener">Play <span aria-hidden="true">↗</span></a>
+          <a class="primary" href="{g["play_url"]}" target="_blank" rel="noopener">{e(g.get("play_label", "Play"))} <span aria-hidden="true">↗</span></a>
           <a class="game-more" href="{url}">Game page <span aria-hidden="true">→</span></a>
         </div>
       </div>
@@ -216,6 +219,7 @@ def catalog_card(g, i):
 def build_catalog(games):
     n = len(games)
     label = "1 game" if n == 1 else f"{n} games"
+    intro = "Play for free in your browser." if free_in_browser(games) else "Explore our released games."
     cards = "\n".join(catalog_card(g, i) for i, g in enumerate(games))
     if n == 1:
         body = f"""  <article class="game-feature">
@@ -237,8 +241,8 @@ def build_catalog(games):
             + HEADER + f"""
 <main id="main">
 <section class="page-head wrap">
-  <h1>Games <sup>{n:02d}</sup></h1>
-  <p class="intro">Released and playable. Newest first.</p>
+  <h1>Games</h1>
+  <p class="intro">{intro}</p>
 </section>
 <section class="games-catalog wrap" aria-label="{label}">
 {body}
@@ -298,7 +302,7 @@ def build_game(g):
     how = f'<section class="pp-systems wrap" aria-labelledby="sys"><h2 id="sys">How it plays</h2><ul>{plays}</ul></section>\n' if plays else ""
     desc = f'{g["title"]}: {g["description"][0].lower() + g["description"][1:]}'
     return (head(f'{g["title"]} | Thomp Tech', desc, f"{SITE}/games/{slug}/",
-                 '<link rel="stylesheet" href="/proto.css?v=3">\n')
+                 '<link rel="stylesheet" href="/proto.css?v=7">\n')
             + HEADER + f"""
 <main id="main" class="pp">
 <section class="pp-head wrap">

@@ -124,7 +124,7 @@
           "alt": "The current Knightmare Omaha: a position label on the felt reading Late position, Two limpers, with four hole cards"
         }
       ],
-      "homepage_hook": "Omaha Hi-Lo trainer."
+      "homepage_hook": "Practice tough Omaha Hi-Lo hands and review each decision."
     },
     {
       "slug": "medterm-rewind",
@@ -271,7 +271,7 @@
           "alt": "Cropped current MedTerm Rewind recall screenshot: a red gas truck carrying a stomach on its trailer. Full mobile screen is available."
         }
       ],
-      "homepage_hook": "Learn medical terminology through animated stories."
+      "homepage_hook": "Learn 350 medical word parts with animated memory games."
     }
   ]
 }

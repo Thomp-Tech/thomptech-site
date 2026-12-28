@@ -1,21 +1,21 @@
 {
   "left": {
-    "href": "/prototypes/draft-protocol/",
-    "src": "/images/prototypes/draft-protocol/jeff-concept-map-640.webp",
-    "srcset": "/images/prototypes/draft-protocol/jeff-concept-map-640.webp 640w, /images/prototypes/draft-protocol/jeff-concept-map-lg.webp 1600w",
+    "href": "/prototypes/shrunken-pilot/",
+    "src": "/images/prototypes/shrunken-pilot/cockpit-640.webp",
+    "srcset": "/images/prototypes/shrunken-pilot/cockpit-640.webp 640w, /images/prototypes/shrunken-pilot/cockpit-lg.webp 1280w",
     "sizes": "(max-width: 650px) 52vw, 30vw",
-    "width": "1600",
-    "height": "900",
-    "alt": "Draft Protocol concept: tower defense map with turret draft cards"
+    "width": "1280",
+    "height": "720",
+    "alt": "Shrunken Pilot, a tiny pilot at the controls"
   },
   "right": {
-    "href": "/prototypes/time-shift-arena/",
-    "src": "/images/prototypes/time-shift-arena/card-jeff-640.webp",
-    "srcset": "/images/prototypes/time-shift-arena/card-jeff-640.webp 640w, /images/prototypes/time-shift-arena/card-jeff-lg.webp 720w",
+    "href": "/prototypes/draft-protocol/",
+    "src": "/images/prototypes/draft-protocol/siege-mission-select-640.webp",
+    "srcset": "/images/prototypes/draft-protocol/siege-mission-select-640.webp 640w, /images/prototypes/draft-protocol/siege-mission-select-lg.webp 1440w",
     "sizes": "(max-width: 650px) 52vw, 30vw",
-    "width": "720",
-    "height": "405",
-    "alt": "Time Shift Arena concept: an operative above the shifting dungeon"
+    "width": "1440",
+    "height": "810",
+    "alt": "Draft Protocol, the Siege mission screen"
   },
   "bottom": {
     "href": "/games/knightmare-omaha/",

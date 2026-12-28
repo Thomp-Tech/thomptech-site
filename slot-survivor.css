@@ -5,7 +5,7 @@
 .ss-crumbs{grid-column:1/-1;display:flex;gap:12px;align-items:center;font-size:16px;font-weight:700}
 .ss-crumbs a{color:var(--ss-cyan)}
 @media (hover:hover){.ss-crumbs a:hover{text-decoration:underline;text-underline-offset:4px}}
-.ss-intro h1{font-size:clamp(44px,5.8vw,92px);line-height:1;letter-spacing:-.065em;font-weight:800;margin:0}
+.ss-intro h1{font-size:clamp(44px,5.8vw,92px);line-height:1;letter-spacing:-.04em;word-spacing:.04em;font-weight:800;margin:0}
 .ss-tag{font-size:clamp(20px,1.6vw,24px);line-height:1.25;letter-spacing:-.015em;font-weight:700;margin:0 0 12px;text-wrap:pretty}
 .ss-lede{font-size:clamp(16px,1.3vw,18px);color:var(--ss-muted);margin:0;max-width:38em;text-wrap:pretty}
 .ss-stage .pp-gallery{padding-top:32px}

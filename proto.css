@@ -5,7 +5,7 @@
 .pp-crumbs a{color:var(--blue-ink);font-weight:700}
 .pp-crumbs [aria-current]{color:var(--ink);font-weight:700}
 @media (hover:hover){.pp-crumbs a:hover{text-decoration:underline;text-underline-offset:4px}}
-.pp-head h1{font-size:clamp(46px,7vw,96px);line-height:.98;letter-spacing:-.065em;font-weight:800;margin:0 0 30px;padding-bottom:18px;position:relative}
+.pp-head h1{font-size:clamp(38px,6vw,88px);line-height:.98;letter-spacing:-.04em;word-spacing:.045em;font-weight:800;margin:0 0 30px;padding-bottom:18px;position:relative}
 .pp-head h1::after{content:"";position:absolute;left:0;bottom:0;width:clamp(84px,9vw,132px);height:6px;background:var(--blue)}
 .pp-tag{font-size:clamp(20px,2vw,26px);line-height:1.3;color:var(--ink);margin:0 0 12px;max-width:34em}
 .pp-lede{font-size:clamp(17px,1.5vw,20px);line-height:1.5;color:var(--muted);margin:0;max-width:44em}
@@ -45,6 +45,7 @@
 .pp-step{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:clamp(24px,4vw,64px);padding:34px 0 40px;border-top:1px solid var(--line)}
 .pp-kicker{font-size:15px;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:var(--blue-ink);margin:0 0 10px}
 .pp-step-text h3{font-size:clamp(26px,2.6vw,36px);line-height:1.08;letter-spacing:-.045em;margin:0 0 14px}
+.pp-step-text{min-width:0;overflow-wrap:anywhere}
 .pp-step-text ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
 .pp-step-text li{position:relative;padding-left:18px;font-size:18px;line-height:1.4;color:var(--text)}
 .pp-step-text li::before{content:"";position:absolute;left:0;top:.7em;width:8px;height:2px;background:var(--blue)}
@@ -79,7 +80,7 @@
 .pp-step.pp-idea h3{font-size:clamp(20px,2vw,28px);margin:0}
 .pp-pending h3{color:var(--muted)}
 
-@media(min-width:901px){.pp-step:not(.pp-idea){grid-template-columns:minmax(0,.44fr) minmax(0,1.56fr)}}
+@media(min-width:901px){.pp-step:not(.pp-idea){grid-template-columns:minmax(240px,.55fr) minmax(0,1.45fr)}}
 
 /* Lead with the current build. Keep the earlier stages together for comparison. */
 .pp-showcase{--pp-gap:clamp(12px,1.6vw,24px)}
@@ -92,14 +93,14 @@
 .pp-mosaic .lb{min-width:0;min-height:0}
 .pp-mosaic .lb:first-child{grid-row:span 2}
 .pp-mosaic .lb:not(:first-child){aspect-ratio:16/9}
-.pp-mosaic .lb img{position:absolute;width:100%;height:100%;object-fit:cover}
+.pp-mosaic .lb img{position:absolute;width:100%;height:100%;object-fit:contain;background:#090e17}
 .pp-showcase .pp-facts{margin-top:24px}
 .pp-showcase .pp-facts dt,.pp-showcase .pp-kicker{text-transform:none;letter-spacing:normal;font-size:16px}
 .pp-showcase .pp-prog{scroll-margin-top:16px;padding-block:48px 8px}
 .pp-showcase .pp-sec-head{padding-bottom:24px}
 .pp-showcase .pp-sec-head h2{font-size:clamp(28px,3.2vw,44px);padding:0}
 .pp-showcase .pp-prog-strip{gap:32px var(--pp-gap)}
-.pp-showcase .pp-prog-item .lb img{aspect-ratio:16/9}
+.pp-showcase .pp-prog-item .lb img{aspect-ratio:16/9;object-fit:contain;background:#090e17}
 .pp-showcase .pp-prog-cap{text-wrap:pretty}
 .pp-showcase .proto-back{margin-top:40px;padding-block:24px 40px}
 .pp-showcase .lb-zoom{inset:auto 8px 8px auto;border-radius:50%;background:rgba(5,18,33,.76);box-shadow:0 0 0 1px #fff5}
@@ -110,7 +111,7 @@
 .pp-gallery{padding-top:40px}
 .pp-gallery h2{font-size:clamp(24px,2.4vw,32px);letter-spacing:-.04em;line-height:1.15;margin:0 0 16px}
 .pp-gallery ul{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--pp-gap)}
-.pp-gallery .lb img{aspect-ratio:16/9;object-fit:cover}
+.pp-gallery .lb img{aspect-ratio:16/9;object-fit:contain;background:#090e17}
 .pp-gallery li:first-child:nth-last-child(2),.pp-gallery li:first-child:nth-last-child(2) + li{grid-column:span 2}
 .pp-gallery figcaption{margin-top:8px;color:var(--muted)}
 .pp-gallery figure{margin:0}
