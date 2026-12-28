@@ -1,28 +1,78 @@
-// Prototype page lightbox: native <dialog>, Esc closes (built in), arrows step, focus returns to the thumbnail.
+// Keep the original image links usable without scripting or a native dialog.
 (() => {
-  const dlg = document.querySelector('dialog.lightbox');
-  if (!dlg || !dlg.showModal) return;
-  const im = dlg.querySelector('img'), cap = dlg.querySelector('figcaption'), cnt = dlg.querySelector('.lb-count');
+  const dialog = document.querySelector('dialog.lightbox');
   const links = [...document.querySelectorAll('a.lb')];
-  let i = 0, opener = null;
-  const show = n => {
-    i = (n + links.length) % links.length;
-    const a = links[i];
-    im.src = a.href; im.alt = a.dataset.caption || '';
-    cap.textContent = a.dataset.caption || '';
-    cnt.textContent = `${i + 1} / ${links.length}`;
-  };
-  links.forEach((a, n) => a.addEventListener('click', ev => {
-    ev.preventDefault(); opener = a; show(n); dlg.showModal(); dlg.querySelector('.lb-close').focus();
+  if (!dialog?.showModal || !links.length) return;
+
+  const image = dialog.querySelector('img');
+  const caption = dialog.querySelector('figcaption');
+  const count = dialog.querySelector('.lb-count');
+  const previous = dialog.querySelector('.lb-prev');
+  const next = dialog.querySelector('.lb-next');
+  const close = dialog.querySelector('.lb-close');
+  let index = 0;
+  let opener;
+  let start;
+
+  function show(n) {
+    index = (n + links.length) % links.length;
+    image.src = links[index].href;
+    if (!dialog.open || image.complete) updateDetails();
+  }
+
+  // The last photo stays visible while its replacement loads. Keep its framing too.
+  function updateDetails() {
+    const link = links[index];
+    const thumbnail = link.querySelector('img');
+    image.alt = thumbnail.alt;
+    dialog.classList.toggle('phone-frame', link.classList.contains('phone-frame'));
+    caption.textContent = link.dataset.caption || thumbnail.alt;
+    count.textContent = (index + 1) + ' / ' + links.length;
+  }
+
+  image.addEventListener('load', updateDetails);
+  image.addEventListener('error', updateDetails);
+
+  links.forEach((link, n) => link.addEventListener('click', event => {
+    if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    opener = link;
+    show(n);
+    dialog.showModal();
+    close.focus();
   }));
-  dlg.querySelector('.lb-close').addEventListener('click', () => dlg.close());
-  dlg.querySelector('.lb-prev').addEventListener('click', () => show(i - 1));
-  dlg.querySelector('.lb-next').addEventListener('click', () => show(i + 1));
-  dlg.addEventListener('keydown', ev => {
-    if (ev.key === 'ArrowRight') show(i + 1);
-    if (ev.key === 'ArrowLeft') show(i - 1);
+
+  previous.hidden = next.hidden = links.length < 2;
+  previous.addEventListener('click', () => show(index - 1));
+  next.addEventListener('click', () => show(index + 1));
+  close.addEventListener('click', () => dialog.close());
+  dialog.addEventListener('keydown', event => {
+    if (event.key === 'ArrowRight') show(index + 1);
+    if (event.key === 'ArrowLeft') show(index - 1);
   });
-  dlg.addEventListener('click', ev => { if (ev.target === dlg) dlg.close(); });
-  dlg.addEventListener('close', () => { im.removeAttribute('src'); opener && opener.focus(); });
-  if (links.length < 2) dlg.querySelectorAll('.lb-prev,.lb-next').forEach(b => b.hidden = true);
+
+  // Ignore vertical scrolls and pinch gestures.
+  image.addEventListener('touchstart', event => {
+    start = event.touches.length === 1 ? event.touches[0] : null;
+  }, {passive: true});
+  image.addEventListener('touchcancel', () => { start = null; });
+  image.addEventListener('touchend', event => {
+    if (!start) return;
+    const end = event.changedTouches[0];
+    const dx = end.clientX - start.clientX;
+    const dy = end.clientY - start.clientY;
+    start = null;
+    if (Math.abs(dx) > 48 && Math.abs(dx) > 2 * Math.abs(dy)) {
+      show(index + (dx < 0 ? 1 : -1));
+    }
+  });
+
+  dialog.addEventListener('click', event => {
+    if (event.target === dialog) dialog.close();
+  });
+  dialog.addEventListener('close', () => {
+    if (dialog.open) return;
+    image.removeAttribute('src');
+    opener?.focus({preventScroll: true});
+  });
 })();
