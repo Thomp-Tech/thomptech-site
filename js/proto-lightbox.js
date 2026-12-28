@@ -48,7 +48,7 @@
 
   const browse = document.querySelector('.pp-browse');
   if (browse) {
-    browse.append('View ' + links.length + ' screenshots');
+    browse.append('View ' + links.length + ' ' + (browse.dataset.itemLabel || 'screenshots'));
     browse.hidden = false;
     browse.addEventListener('click', () => openAt(0, browse));
   }
