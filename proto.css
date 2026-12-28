@@ -125,3 +125,22 @@
   .pp-showcase .pp-facts dd{font-size:16px;margin:0 0 0 auto}
   .pp-showcase .pp-prog{padding-top:32px}
 }
+
+/* Dry Basin. The two screenshots share a camera position. */
+.battle{display:grid;grid-template-columns:1fr 2fr;align-items:center;gap:32px;margin-block:56px 8px}
+.battle h2{font-size:clamp(28px,3vw,40px);letter-spacing:-.04em;line-height:1.1;margin-bottom:16px}
+.battle p{font-size:18px;color:var(--text);max-width:38em;margin-bottom:16px}
+.battle .battle-hint,.battle figcaption{font-size:16px;color:var(--muted)}
+.battle figure{min-width:0;margin:0}
+.battle figcaption{display:flex;justify-content:space-between;margin-top:12px;font-weight:700}
+.battle-views{display:grid;grid-template-columns:1fr 1fr;gap:12px;position:relative;overflow:hidden;border-radius:var(--art-radius);box-shadow:var(--art-shadow)}
+.interactive .battle-views{display:block;aspect-ratio:16/9}
+.interactive .battle-views img{position:absolute;inset:0;width:100%}
+.interactive .battle-views img+img{clip-path:inset(0 0 0 var(--split))}
+.interactive .battle-divider{position:absolute;inset:0 auto 0 var(--split);width:2px;transform:translateX(-50%);background:white;box-shadow:0 0 8px #0008}
+.interactive .battle-divider::before{content:"‹  ›";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);border-radius:50%;display:grid;place-items:center;width:44px;height:44px;background:#fff;color:#07213b;font:bold 24px/1 var(--sans);box-shadow:0 2px 12px #0006}
+.battle-views input{position:absolute;inset:0;height:100%;width:100%;margin:0;opacity:0;cursor:ew-resize;touch-action:pan-y}
+.battle-views:focus-within{outline:3px solid var(--blue);outline-offset:4px}
+@media(max-width:900px){
+  .battle{grid-template-columns:1fr;gap:4px;margin-block:40px 0}
+}
