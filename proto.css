@@ -84,7 +84,7 @@
 
 /* Lead with the current build. Keep the earlier stages together for comparison. */
 .pp-showcase{--pp-gap:clamp(12px,1.6vw,24px);--pp-frame:calc(16 / 9)}
-.pp-showcase.pp-desktop{--pp-frame:1.6}
+.pp-showcase.pp-desktop,.pp-mosaic.pp-desktop{--pp-frame:1.6}
 .pp-showcase .pp-head{padding-block:32px}
 .pp-showcase .pp-head h1{font-size:clamp(40px,6vw,84px);margin:0 0 16px;padding:0}
 .pp-showcase .pp-head h1::after,.pp-showcase .pp-sec-head h2::after{content:none}
@@ -128,7 +128,7 @@
   .pp-showcase .pp-prog{padding-top:32px}
 }
 
-/* Dry Basin. The two screenshots share a camera position. */
+/* Matched views. The first screenshot sets the frame for both images. */
 .battle{display:grid;grid-template-columns:1fr 2fr;align-items:center;gap:32px;margin-block:56px 8px}
 .battle h2{font-size:clamp(28px,3vw,40px);letter-spacing:-.04em;line-height:1.1;margin-bottom:16px}
 .battle p{font-size:18px;color:var(--text);max-width:38em;margin-bottom:16px}
@@ -136,9 +136,9 @@
 .battle figure{min-width:0;margin:0}
 .battle figcaption{display:flex;justify-content:space-between;margin-top:12px;font-weight:700}
 .battle-views{display:grid;grid-template-columns:1fr 1fr;gap:12px;position:relative;overflow:hidden;border-radius:var(--art-radius);box-shadow:var(--art-shadow)}
-.interactive .battle-views{display:block;aspect-ratio:16/9}
-.interactive .battle-views img{position:absolute;inset:0;width:100%}
-.interactive .battle-views img+img{clip-path:inset(0 0 0 var(--split))}
+.interactive .battle-views{display:block}
+.interactive .battle-views img{display:block;width:100%;height:auto}
+.interactive .battle-views img+img{position:absolute;inset:0;clip-path:inset(0 0 0 var(--split))}
 .interactive .battle-divider{position:absolute;inset:0 auto 0 var(--split);width:2px;transform:translateX(-50%);background:white;box-shadow:0 0 8px #0008}
 .interactive .battle-divider::before{content:"‹  ›";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);border-radius:50%;display:grid;place-items:center;width:44px;height:44px;background:#fff;color:#07213b;font:bold 24px/1 var(--sans);box-shadow:0 2px 12px #0006}
 .battle-views input{position:absolute;inset:0;height:100%;width:100%;margin:0;opacity:0;cursor:ew-resize;touch-action:pan-y}
