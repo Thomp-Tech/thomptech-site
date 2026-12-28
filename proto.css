@@ -102,6 +102,9 @@
 .pp-showcase .pp-sec-head h2{font-size:clamp(28px,3.2vw,44px);padding:0}
 .pp-showcase .pp-prog-strip{gap:32px var(--pp-gap)}
 .pp-showcase .pp-prog-item .lb img{aspect-ratio:var(--pp-frame,16/9);object-fit:contain;background:#090e17}
+/* Preview one complete co-op frame from the lower right of the four-frame sheet. */
+.pp-prog-item .pp-split{aspect-ratio:16/9}
+.pp-prog-item .pp-split img{position:absolute;right:0;bottom:0;width:200%;height:200%;max-width:none;transform-origin:75% 75%}
 .pp-showcase .pp-prog-cap{text-wrap:pretty}
 .pp-showcase .proto-back{margin-top:40px;padding-block:24px 40px}
 .pp-showcase .lb-zoom{inset:auto 8px 8px auto;border-radius:50%;background:rgba(5,18,33,.76);box-shadow:0 0 0 1px #fff5}
