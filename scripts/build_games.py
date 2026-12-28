@@ -258,10 +258,16 @@ ICON_PLAT = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 7 3.5 12l
 ICON_FLAG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 21V4M6 5h11l-2 4 2 4H6"/></svg>'
 
 
-def shot(s, first):
+def shot(s, first, phones):
     pr = ' fetchpriority="high"' if first else ' loading="lazy"'
-    return (f'  <figure style="--ar:{s["ar"]}"><a class="lb pp-shot" href="{s["lg"]}" data-caption="{e(s["caption"])}">'
-            f'<img src="{s["src"]}" srcset="{s["srcset"]}" sizes="(max-width: 650px) 100vw, 60vw" width="{s["width"]}" height="{s["height"]}" alt="{e(s["alt"])}"{pr}>'
+    padded = phones and s["width"] > s["height"]
+    classes = "lb pp-shot phone-frame" if padded else "lb pp-shot"
+    sizes = "(max-width: 650px) 100vw, 60vw"
+    if phones:
+        sizes = ("(max-width: 650px) 150vw, (max-width: 1000px) 90vw, 56vw" if padded
+                 else "(max-width: 650px) 45vw, (max-width: 1000px) 30vw, 16vw")
+    return (f'  <figure style="--ar:{s["ar"]}"><a class="{classes}" href="{s["lg"]}" data-caption="{e(s["caption"])}">'
+            f'<img src="{s["src"]}" srcset="{s["srcset"]}" sizes="{sizes}" width="{s["width"]}" height="{s["height"]}" alt="{e(s["alt"])}"{pr}>'
             f'<span class="lb-zoom" aria-hidden="true"></span></a><figcaption>{e(s["caption"])}</figcaption></figure>')
 
 
@@ -271,28 +277,27 @@ def progression(g):
     if not frames:
         return ""
     items = []
-    for i, f in enumerate(frames):
+    for f in frames:
         items.append(
             f'    <li class="pp-prog-item"><a class="lb" href="{f["lg"]}" data-caption="{e(f["stage"])}: {e(f["title"])}">'
             f'<img src="{f["src"]}" srcset="{f["srcset"]}" sizes="(max-width: 760px) 100vw, 31vw" width="{f["width"]}" height="{f["height"]}" alt="{e(f["alt"])}" loading="lazy">'
             f'<span class="lb-zoom" aria-hidden="true"></span></a>'
-            f'<p class="pp-kicker">{i + 1:02d} / {e(f["stage"])}</p><h3>{e(f["title"])}</h3><p class="pp-prog-cap">{e(f["caption"])}</p></li>')
-    n = {1: "One frame", 2: "Two frames", 3: "Three frames"}.get(len(frames), f"{len(frames)} frames")
+            f'<p class="pp-kicker">{e(f["stage"])}</p><h3>{e(f["title"])}</h3><p class="pp-prog-cap">{e(f["caption"])}</p></li>')
     return (f'<section class="pp-prog wrap" aria-labelledby="evolved">\n'
-            f'  <div class="pp-sec-head"><h2 id="evolved">How it evolved</h2><span>{n}</span></div>\n'
+            f'  <div class="pp-sec-head"><h2 id="evolved">Development progress</h2></div>\n'
             f'  <ol class="pp-prog-strip">\n' + "\n".join(items) + "\n  </ol>\n</section>\n")
 
 
 def build_game(g):
     slug = g["slug"]
     d = g.get("details", {})
-    shots = "".join(shot(s, i == 0) for i, s in enumerate(g.get("screenshots", [])))
-    tags = "".join(f"<li>{e(t)}</li>" for t in g.get("tags", []))
+    phones = g.get("screenshot_layout") == "phones"
+    layout = "phone-shots" if phones else "mixed-shots"
+    shots = "\n".join(shot(s, i == 0, phones) for i, s in enumerate(g.get("screenshots", [])))
     plays = "".join(f'<li><h3>{e(x["title"])}</h3><p>{e(x["text"])}</p></li>' for x in d.get("how_it_plays", []))
     pts = "".join(f'<li>{e(p)}</li>' for p in d.get("about_points", []))
     c = g.get("cover_image")
     built = f'<span>Built with {e(g["built_with"])}</span>' if g.get("built_with") else ""
-    short = g["play_url"].replace("https://", "")
     cover = ""
     if c:
         cover = f"""
@@ -300,28 +305,29 @@ def build_game(g):
         <figure class="pp-main"><a class="lb" href="{c["lg"]}" data-caption="{e(c["caption"])}"><img src="{c["src"]}" srcset="{c["srcset"]}" sizes="(max-width: 900px) 100vw, 58vw" width="{c["width"]}" height="{c["height"]}" alt="{e(c["alt"])}" loading="lazy"><span class="lb-zoom" aria-hidden="true"></span></a><figcaption>{e(c["caption"])}</figcaption></figure>
       </div>"""
     how = f'<section class="pp-systems wrap" aria-labelledby="sys"><h2 id="sys">How it plays</h2><ul>{plays}</ul></section>\n' if plays else ""
-    desc = f'{g["title"]}: {g["description"][0].lower() + g["description"][1:]}'
+    desc = g["description"]
     return (head(f'{g["title"]} | Thomp Tech', desc, f"{SITE}/games/{slug}/",
-                 '<link rel="stylesheet" href="/proto.css?v=7">\n')
+                 '<link rel="stylesheet" href="/proto.css?v=8">\n')
             + HEADER + f"""
-<main id="main" class="pp">
+<main id="main" class="pp pp-showcase pp-release">
 <section class="pp-head wrap">
   <nav class="pp-crumbs" aria-label="Breadcrumb"><a href="/games/">Games</a><span aria-hidden="true">/</span><span aria-current="page">{e(g["title"])}</span></nav>
   <h1>{e(g["title"])}</h1>
   <p class="pp-tag">{e(g["tagline"])}</p>
   <p class="pp-lede">{e(g["description"])}</p>
-  <p style="margin:22px 0 0"><a class="primary" href="{g["play_url"]}" target="_blank" rel="noopener">{e(g.get("play_label", "Play"))} <span aria-hidden="true">↗</span></a></p>
+  <p class="play-action"><a class="primary" href="{g["play_url"]}" target="_blank" rel="noopener">{e(g.get("play_label", "Play"))} <span aria-hidden="true">↗</span></a></p>
 </section>
-<section class="pp-hero wrap" aria-label="Screenshots">
-{shots}</section>
-<ul class="pp-pills wrap" aria-label="Tags">{tags}</ul>
-<section class="pp-facts wrap" aria-label="Facts"><dl><div>{ICON_GENRE}<dt>Genre</dt><dd>{e(g.get("genre", ""))}</dd></div><div>{ICON_PLAT}<dt>Platform</dt><dd>HTML5 · {e(g.get("platform", ""))}</dd></div><div>{ICON_FLAG}<dt>Status</dt><dd>Released · {e(g.get("price", ""))}</dd></div></dl></section>
+<section class="pp-hero wrap {layout}" aria-label="Screenshots">
+{shots}
+</section>
+<section class="pp-facts wrap" aria-label="Facts"><dl><div>{ICON_GENRE}<dt>Genre</dt><dd>{e(g.get("genre", ""))}</dd></div><div>{ICON_PLAT}<dt>Platform</dt><dd>{e(g.get("platform", ""))}</dd></div><div>{ICON_FLAG}<dt>Status</dt><dd>Released · {e(g.get("price", ""))}</dd></div></dl></section>
 {how}{progression(g)}<section class="pp-journey wrap" aria-labelledby="journey">
   <div class="pp-sec-head"><h2 id="journey">{e(d.get("about_heading", "About the game"))}</h2>{built}</div>
   <ol>
     <li class="pp-step">
-      <div class="pp-step-text"><p class="pp-kicker">01 / Released · {e(month_year(g.get("date", "")))}</p><h3>{e(d.get("about_title", "Play it in the browser"))}</h3>
-        <ul>{pts}<li><a href="{g["play_url"]}" target="_blank" rel="noopener">{e(short)}</a></li></ul>
+      <div class="pp-step-text"><p class="pp-kicker">Released {e(month_year(g.get("date", "")))}</p><h3>{e(d.get("about_title", "Play it in the browser"))}</h3>
+        <ul>{pts}</ul>
+        <a class="game-more" href="{g["play_url"]}" target="_blank" rel="noopener">{e(g.get("play_label", "Play"))} <span aria-hidden="true">↗</span></a>
       </div>{cover}
     </li>
   </ol>

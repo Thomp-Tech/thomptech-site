@@ -145,3 +145,43 @@
 @media(max-width:900px){
   .battle{grid-template-columns:1fr;gap:4px;margin-block:40px 0}
 }
+
+/* Released games */
+.pp-release .pp-tag{margin-bottom:8px}
+.pp-release .pp-lede{font-size:clamp(17px,1.4vw,20px);max-width:42em}
+.pp-release .play-action{margin:24px 0 0}
+.pp-release .pp-hero{padding-block:0}
+.pp-release .pp-prog-item .lb img{aspect-ratio:16/10}
+.pp-release .pp-systems ul{grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--pp-gap)}
+.pp-release .pp-systems li{padding:0;border:0}
+.pp-release .pp-systems p{font-size:17px;text-wrap:pretty}
+.pp-release .pp-journey{padding-top:40px}
+.pp-release .pp-step{border-top:0;padding-block:0;align-items:center}
+.pp-release .pp-step-text ul{list-style:disc;display:block;padding-left:20px}
+.pp-release .pp-step-text li{padding:0;margin-bottom:8px}
+.pp-release .pp-step-text li::before{display:none}
+.pp-release .game-more{display:inline-block;color:var(--blue-ink);margin-top:16px}
+.pp-release .pp-sec-head>span{font-style:normal;font-size:15px;padding:0}
+.phone-shots{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:clamp(12px,1.25vw,20px)}
+/* The original widescreen captures have a centered portrait screen with empty side margins. */
+.phone-shots .lb{background:#080e20;aspect-ratio:3/5}
+.phone-shots .lb img{height:100%;object-fit:contain}
+.phone-shots .phone-frame img{object-fit:cover}
+.pp-release .pp-hero figcaption{font-size:15px;font-weight:550;text-wrap:pretty}
+@media(min-width:901px){
+  .pp-release .pp-step:not(.pp-idea){grid-template-columns:minmax(280px,1fr) minmax(0,1.25fr)}
+}
+@media(max-width:1000px){
+  .phone-shots{grid-template-columns:repeat(3,minmax(0,1fr));gap:20px 16px}
+}
+@media(max-width:760px){
+  .pp-release .pp-systems ul{grid-template-columns:1fr;gap:20px}
+  .pp-release .pp-sec-head{align-items:start;flex-direction:column}
+  .pp-release .pp-hero figcaption{font-size:14px}
+}
+@media(max-width:650px){
+  .mixed-shots,.phone-shots{display:grid;grid-template-columns:1fr 1fr;gap:16px 12px}
+  .mixed-shots figure:first-child{grid-column:1/-1}
+  .mixed-shots figure:not(:first-child) .lb{aspect-ratio:40/89;background:#090e17}
+  .mixed-shots figure:not(:first-child) img{height:100%;object-fit:contain}
+}
