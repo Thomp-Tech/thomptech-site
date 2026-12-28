@@ -1,8 +1,6 @@
 // Show a new frame only when it is ready, even on a slow connection.
-(() => {
-  const controls = document.querySelector('.feature-views');
-  if (!controls) return;
-  const display = document.querySelector('.feature-image');
+document.querySelectorAll('.feature-views').forEach(controls => {
+  const display = controls.closest('.feature').querySelector('.feature-image');
   const buttons = [...controls.querySelectorAll('button')];
   let requested;
   controls.hidden = false;
@@ -23,4 +21,4 @@
     display.replaceChildren(frame);
     buttons.forEach(b => b.setAttribute('aria-pressed', String(b === button)));
   }));
-})();
+});

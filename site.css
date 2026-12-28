@@ -109,6 +109,12 @@ a:focus-visible,summary:focus-visible,button:focus-visible{outline:3px solid var
 .project{display:block;min-width:0}
 .project figure{margin:0;aspect-ratio:16/9;overflow:hidden;background:#e4e9ed}
 .project figure img{width:100%;height:100%;object-fit:cover}
+.project .desktop-shot,.feature-music .feature-image,.feature-music .feature-views img{aspect-ratio:16/10}
+.feature-music{margin-top:40px}
+@media(min-width:841px){
+ .feature.feature-music{grid-template-columns:44% 56%}
+ .feature-music .feature-image{order:1}
+}
 .project :is(h3,h2){font-size:clamp(22px,2vw,30px);letter-spacing:-.04em;line-height:1.1;margin:16px 0 8px}
 .project p{font-size:clamp(16px,1.25vw,19px);color:var(--muted);margin:0;max-width:38em;text-wrap:pretty}
 .concept-title{font-size:clamp(28px,3vw,40px);letter-spacing:-.04em;margin:48px 0 16px}
