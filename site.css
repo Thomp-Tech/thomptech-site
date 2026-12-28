@@ -140,6 +140,8 @@ a:focus-visible,summary:focus-visible,button:focus-visible{outline:3px solid var
 /* Keep the two featured games aligned even when their descriptions wrap. */
 .feature-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
 .feature-pair .feature{display:flex;flex-direction:column;align-items:stretch}
+.feature-pair .feature-image{position:relative}
+.feature-pair .feature-image img{position:absolute;inset:0}
 .feature-pair .feature-copy{display:flex;flex-direction:column;flex:1;align-items:flex-start;padding:clamp(20px,2.25vw,36px)}
 .feature-pair .feature-copy :is(h2,h3){font-size:clamp(32px,3vw,48px);margin-bottom:12px}
 .feature-pair .feature-views:not([hidden]){width:100%;margin-top:auto;padding-top:20px}
