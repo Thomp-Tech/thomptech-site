@@ -171,7 +171,12 @@
 /* Released games */
 .pp-release .pp-tag{margin-bottom:8px}
 .pp-release .pp-lede{font-size:clamp(17px,1.4vw,20px);max-width:42em}
-.pp-release .play-action{margin:24px 0 0}
+.pp-release .play-action{margin:24px 0 0;display:flex;align-items:center;flex-wrap:wrap;gap:4px 24px}
+.play-action .pp-browse:not([hidden]){margin-block:0}
+@media(max-width:500px){
+  .pp-release .play-action{column-gap:18px}
+  .play-action .primary{font-size:16px;gap:10px;padding-inline:14px}
+}
 .pp-release .pp-hero{padding-block:0}
 .pp-release .pp-prog-item .lb img{aspect-ratio:16/10}
 .pp-release .pp-systems ul{grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--pp-gap)}

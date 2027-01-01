@@ -443,7 +443,15 @@ body.page-slot-survivor .logo-dark{display:inline}
 :root[data-theme="dark"] .game-feature .primary{background:#e8edf3;color:#07213b}
 @media (hover:hover){:root[data-theme="dark"] .game-feature .primary:hover{background:#8ad2ff}}
 
-@media (max-width:1000px){.game-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (min-width:651px) and (max-width:1000px){
+  .game-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .game-grid[data-count="3"] .game-card:first-child{
+    grid-column:1/-1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:30px;align-items:center
+  }
+  .game-grid[data-count="3"] .game-card:first-child .game-card-body{padding-top:0}
+  .game-card .game-actions{gap:10px 16px}
+  .game-card .primary{gap:10px;padding-inline:12px}
+}
 @media (max-width:760px){
   .game-feature{display:block}
   .game-feature-copy{padding:24px 22px 26px}

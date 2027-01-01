@@ -1,5 +1,5 @@
 /* The Slot Survivor feature uses a dark stage in both site themes. */
-.ss-stage{--ss-text:#eef0f6;--ss-muted:#a5afc3;--ss-cyan:#4cc9f0;--ss-line:#2f3548;background:#0b0d14;color:var(--ss-text);padding-bottom:clamp(24px,4vw,56px)}
+.ss-stage{--blue-ink:var(--ss-cyan);--ss-text:#eef0f6;--ss-muted:#a5afc3;--ss-cyan:#4cc9f0;--ss-line:#2f3548;background:#0b0d14;color:var(--ss-text);padding-bottom:clamp(24px,4vw,56px)}
 .ss-stage a:focus-visible{outline-color:var(--ss-cyan)}
 .ss-intro{display:grid;grid-template-columns:1fr 1.2fr;gap:24px clamp(32px,5vw,80px);align-items:center;padding-block:32px}
 .ss-crumbs{grid-column:1/-1;display:flex;gap:12px;align-items:center;font-size:16px;font-weight:700}

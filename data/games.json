@@ -432,7 +432,9 @@
           "This edition uses fictional prices, headlines and virtual cash.",
           "Play the career or try a fresh challenge in Local Daily.",
           "Use the on-screen controls or press B to buy, S to sell and F to close your position. Progress saves in this browser."
-        ]
+        ],
+        "play_label": "Play free on itch.io",
+        "browse_images": true
       }
     }
   ]
