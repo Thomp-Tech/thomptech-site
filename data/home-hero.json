@@ -9,13 +9,13 @@
     "alt": "Shrunken Pilot, a tiny pilot at the controls"
   },
   "right": {
-    "href": "/prototypes/draft-protocol/",
-    "src": "/images/prototypes/draft-protocol/siege-mission-select-640.webp",
-    "srcset": "/images/prototypes/draft-protocol/siege-mission-select-640.webp 640w, /images/prototypes/draft-protocol/siege-mission-select-lg.webp 1440w",
+    "href": "/prototypes/slot-survivor/",
+    "src": "/images/prototypes/slot-survivor/slot-survivor-key-art-640.webp?v=3",
+    "srcset": "/images/prototypes/slot-survivor/slot-survivor-key-art-640.webp?v=3 640w, /images/prototypes/slot-survivor/slot-survivor-key-art-lg.webp?v=3 1280w",
     "sizes": "(max-width: 650px) 52vw, 30vw",
-    "width": "1440",
-    "height": "810",
-    "alt": "Draft Protocol, the Siege mission screen"
+    "width": "1280",
+    "height": "720",
+    "alt": "Slot Survivor, a blue chip on the run across the casino floor"
   },
   "bottom": {
     "href": "/games/knightmare-omaha/",
