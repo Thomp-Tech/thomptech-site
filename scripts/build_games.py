@@ -292,7 +292,7 @@ def build_game(g):
     slug = g["slug"]
     d = g.get("details", {})
     phones = g.get("screenshot_layout") == "phones"
-    layout = "phone-shots" if phones else "mixed-shots"
+    layout = {"phones": "phone-shots", "landscape": "landscape-shots"}.get(g.get("screenshot_layout"), "mixed-shots")
     shots = "\n".join(shot(s, i == 0, phones) for i, s in enumerate(g.get("screenshots", [])))
     plays = "".join(f'<li><h3>{e(x["title"])}</h3><p>{e(x["text"])}</p></li>' for x in d.get("how_it_plays", []))
     pts = "".join(f'<li>{e(p)}</li>' for p in d.get("about_points", []))
@@ -307,7 +307,7 @@ def build_game(g):
     how = f'<section class="pp-systems wrap" aria-labelledby="sys"><h2 id="sys">How it plays</h2><ul>{plays}</ul></section>\n' if plays else ""
     desc = g["description"]
     return (head(f'{g["title"]} | Thomp Tech', desc, f"{SITE}/games/{slug}/",
-                 '<link rel="stylesheet" href="/proto.css?v=8">\n')
+                 '<link rel="stylesheet" href="/proto.css?v=13">\n')
             + HEADER + f"""
 <main id="main" class="pp pp-showcase pp-release">
 <section class="pp-head wrap">

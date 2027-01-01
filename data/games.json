@@ -283,6 +283,157 @@
       ],
       "homepage_hook": "Learn 350 medical word parts with animated memory games.",
       "screenshot_layout": "phones"
+    },
+    {
+      "slug": "day-trader",
+      "title": "Day Trader",
+      "subtitle": "Trading simulation",
+      "tagline": "Four minutes until the closing bell. Do you hold or sell?",
+      "description": "Start with $10,000 in virtual cash and a desk in your apartment. Over 21 trading days, work your way up to running your own firm.",
+      "hook": "You have four minutes before the market closes. Trade with virtual cash and build your own firm.",
+      "homepage_hook": "Trade with virtual cash and build a firm in 21 market days.",
+      "play_url": "https://thomptech.itch.io/day-trader",
+      "play_label": "Play on itch.io",
+      "platform": "Browser",
+      "price": "Free",
+      "date": "2027-01-01",
+      "genre": "Simulation",
+      "card_image": {
+        "src": "/images/prototypes/day-trader/apartment-640.webp",
+        "srcset": "/images/prototypes/day-trader/apartment-640.webp 640w, /images/prototypes/day-trader/apartment-lg.webp 1280w",
+        "width": 1280,
+        "height": 801,
+        "alt": "The Day Trader title screen with a laptop overlooking the city at sunset."
+      },
+      "cover_image": {
+        "src": "/images/prototypes/day-trader/apartment-640.webp",
+        "lg": "/images/prototypes/day-trader/apartment-lg.webp",
+        "srcset": "/images/prototypes/day-trader/apartment-640.webp 640w, /images/prototypes/day-trader/apartment-lg.webp 1280w",
+        "width": 1280,
+        "height": 801,
+        "alt": "The Day Trader title screen with a laptop overlooking the city at sunset.",
+        "caption": "The opening screen at your apartment desk"
+      },
+      "screenshot_layout": "landscape",
+      "screenshots": [
+        {
+          "src": "/images/prototypes/day-trader/trading-desk-640.webp",
+          "lg": "/images/prototypes/day-trader/trading-desk-lg.webp",
+          "srcset": "/images/prototypes/day-trader/trading-desk-640.webp 640w, /images/prototypes/day-trader/trading-desk-lg.webp 1280w",
+          "width": 1280,
+          "height": 800,
+          "alt": "The trading desk on day 20 with a price chart, positions and order controls.",
+          "caption": "Watch the price move",
+          "ar": "1.6"
+        },
+        {
+          "src": "/images/prototypes/day-trader/briefing-640.webp",
+          "lg": "/images/prototypes/day-trader/briefing-lg.webp",
+          "srcset": "/images/prototypes/day-trader/briefing-640.webp 640w, /images/prototypes/day-trader/briefing-lg.webp 1280w",
+          "width": 1280,
+          "height": 801,
+          "alt": "The fourth day’s briefing shows a new goal, a loss limit and a choice of bonuses.",
+          "caption": "Read the morning brief",
+          "ar": "1.6"
+        },
+        {
+          "src": "/images/prototypes/day-trader/first-hire-640.webp",
+          "lg": "/images/prototypes/day-trader/first-hire-lg.webp",
+          "srcset": "/images/prototypes/day-trader/first-hire-640.webp 640w, /images/prototypes/day-trader/first-hire-lg.webp 1280w",
+          "width": 1280,
+          "height": 801,
+          "alt": "Two candidates for the first open seat at the firm.",
+          "caption": "Hire your first trader",
+          "ar": "1.6"
+        },
+        {
+          "src": "/images/prototypes/day-trader/lessons-640.webp",
+          "lg": "/images/prototypes/day-trader/lessons-lg.webp",
+          "srcset": "/images/prototypes/day-trader/lessons-640.webp 640w, /images/prototypes/day-trader/lessons-lg.webp 1280w",
+          "width": 1280,
+          "height": 800,
+          "alt": "The lesson menu offers a first trade or a series of decisions at a frozen chart.",
+          "caption": "Choose a lesson",
+          "ar": "1.6"
+        },
+        {
+          "src": "/images/prototypes/day-trader/exit-640.webp",
+          "lg": "/images/prototypes/day-trader/exit-lg.webp",
+          "srcset": "/images/prototypes/day-trader/exit-640.webp 640w, /images/prototypes/day-trader/exit-lg.webp 1280w",
+          "width": 1280,
+          "height": 801,
+          "alt": "A mentor pauses the action to ask how the player wants to leave a position.",
+          "caption": "Pick an exit",
+          "ar": "1.6"
+        },
+        {
+          "src": "/images/prototypes/day-trader/review-640.webp",
+          "lg": "/images/prototypes/day-trader/review-lg.webp",
+          "srcset": "/images/prototypes/day-trader/review-640.webp 640w, /images/prototypes/day-trader/review-lg.webp 1280w",
+          "width": 1280,
+          "height": 800,
+          "alt": "An end-of-day report with a chart of the session and a button to replay it.",
+          "caption": "Review the close",
+          "ar": "1.6"
+        }
+      ],
+      "progression": [
+        {
+          "src": "/images/prototypes/day-trader/first-chart-640.webp",
+          "lg": "/images/prototypes/day-trader/first-chart-lg.webp",
+          "srcset": "/images/prototypes/day-trader/first-chart-640.webp 640w, /images/prototypes/day-trader/first-chart-lg.webp 1280w",
+          "width": 1280,
+          "height": 800,
+          "alt": "An early candlestick chart with buttons for buying, selling and replaying a session.",
+          "caption": "The first version let you buy, sell and watch the clock run down on a single chart.",
+          "stage": "First build",
+          "title": "A single chart"
+        },
+        {
+          "src": "/images/prototypes/day-trader/replay-640.webp",
+          "lg": "/images/prototypes/day-trader/replay-lg.webp",
+          "srcset": "/images/prototypes/day-trader/replay-640.webp 640w, /images/prototypes/day-trader/replay-lg.webp 1280w",
+          "width": 1280,
+          "height": 800,
+          "alt": "A replay of a trading session with a timeline underneath the chart.",
+          "caption": "Replay added a timeline. Move back to the moment you sold and see how long the price kept climbing.",
+          "stage": "Trading desk",
+          "title": "Rewind a decision"
+        },
+        {
+          "src": "/images/prototypes/day-trader/founding-640.webp",
+          "lg": "/images/prototypes/day-trader/founding-lg.webp",
+          "srcset": "/images/prototypes/day-trader/founding-640.webp 640w, /images/prototypes/day-trader/founding-lg.webp 1280w",
+          "width": 1280,
+          "height": 801,
+          "alt": "The day 10 briefing invites the player to name a new firm.",
+          "caption": "One session grew into a 21-day career. Earn a promotion, name your firm and hire your first trader.",
+          "stage": "Career mode",
+          "title": "A firm of your own"
+        }
+      ],
+      "details": {
+        "how_it_plays": [
+          {
+            "title": "Learn with Mara",
+            "text": "Read a candlestick chart with your mentor, then try your first trade in Practice."
+          },
+          {
+            "title": "Make the call",
+            "text": "Watch the headlines, choose how much to risk and decide when to get out. You can also sit out a day."
+          },
+          {
+            "title": "Replay the day",
+            "text": "Check your score after the close. Replay a trade to see what would have happened if you had sold earlier."
+          }
+        ],
+        "about_title": "Play free in your browser",
+        "about_points": [
+          "This edition uses fictional prices, headlines and virtual cash.",
+          "Play the career or try a fresh challenge in Local Daily.",
+          "Use the on-screen controls or press B to buy, S to sell and F to close your position. Progress saves in this browser."
+        ]
+      }
     }
   ]
 }

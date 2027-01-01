@@ -184,6 +184,11 @@
 .pp-release .pp-step-text li::before{display:none}
 .pp-release .game-more{display:inline-block;color:var(--blue-ink);margin-top:16px}
 .pp-release .pp-sec-head>span{font-style:normal;font-size:15px;padding:0}
+.landscape-shots{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:760px){
+  .landscape-shots{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 12px}
+  .landscape-shots figure:is(:first-child,:last-child){grid-column:1/-1}
+}
 .phone-shots{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:clamp(12px,1.25vw,20px)}
 /* The original widescreen captures have a centered portrait screen with empty side margins. */
 .phone-shots .lb{background:#080e20;aspect-ratio:3/5}
