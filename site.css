@@ -65,7 +65,6 @@ a:focus-visible,summary:focus-visible,button:focus-visible{outline:3px solid var
 .hero-card{position:absolute;width:48%;aspect-ratio:16/9;display:block;overflow:hidden;background:var(--navy);border:1px solid #ffffff2e;box-shadow:0 18px 36px -12px #02101f73,0 3px 8px #02101f40}
 .hero-card img{width:100%;height:100%;object-fit:cover;object-position:center}
 .hero-card-left{left:-4%;bottom:0;width:45%;z-index:1;--r:-7deg;transform:rotate(var(--r))}
-.hero-card-left img{position:absolute;right:0;width:116%;max-width:none}
 .hero-card-center{left:19%;top:0;z-index:2;--r:0deg}
 .hero-card-right{right:-1%;top:6%;bottom:auto;z-index:2;--r:5deg;transform:rotate(var(--r))}
 .jet{position:absolute;z-index:3;width:64%;max-width:none;top:21%;left:12%;transform:rotate(-24deg);pointer-events:none;filter:drop-shadow(0 4px 2px #0005)}

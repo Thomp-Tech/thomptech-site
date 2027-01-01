@@ -1,12 +1,12 @@
 {
   "left": {
     "href": "/prototypes/shrunken-pilot/",
-    "src": "/images/prototypes/shrunken-pilot/cockpit-640.webp",
-    "srcset": "/images/prototypes/shrunken-pilot/cockpit-640.webp 640w, /images/prototypes/shrunken-pilot/cockpit-lg.webp 1280w",
+    "src": "/images/prototypes/shrunken-pilot/air-show-640.webp",
+    "srcset": "/images/prototypes/shrunken-pilot/air-show-640.webp 640w, /images/prototypes/shrunken-pilot/air-show-lg.webp 1232w",
     "sizes": "(max-width: 650px) 52vw, 30vw",
-    "width": "1280",
-    "height": "720",
-    "alt": "Shrunken Pilot, a tiny pilot at the controls"
+    "width": "1232",
+    "height": "706",
+    "alt": "Shrunken Pilot, a tiny red plane clearing a pencil on the bedroom floor"
   },
   "right": {
     "href": "/prototypes/slot-survivor/",
