@@ -111,7 +111,14 @@ a:focus-visible,summary:focus-visible,button:focus-visible{outline:3px solid var
 .project{display:block;min-width:0}
 .project figure{margin:0;aspect-ratio:16/9;overflow:hidden;background:#e4e9ed}
 .project figure img{width:100%;height:100%;object-fit:cover}
-.project .desktop-shot,.feature-music .feature-image,.feature-music .feature-views img{aspect-ratio:16/10}
+/* The bakery scene sits between the game's status bar and controls. */
+.bot-cover{position:relative}
+.project .bot-cover img:first-child{position:absolute;width:142%;max-width:none;height:auto;left:-6%;top:-35%}
+.bot-cover::after{content:"";position:absolute;inset:52% 0 0;background:linear-gradient(transparent,#071327ad)}
+.project .bot-cover .bot-mark{position:absolute;z-index:1;left:12%;bottom:1%;width:76%;height:auto;object-fit:contain}
+.bot-title{display:flex;align-items:center;gap:.25em}
+.bot-title img{width:1.08em;height:1.08em;border-radius:23%}
+.feature-music .feature-image,.feature-music .feature-views img{aspect-ratio:16/10}
 .feature-music{margin-top:40px}
 @media(min-width:841px){
  .feature.feature-music{grid-template-columns:44% 56%}
