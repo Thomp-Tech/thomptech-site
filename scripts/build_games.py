@@ -22,7 +22,7 @@ from datetime import date
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data", "games.json")
 SITE = "https://www.thomptech.net"
-CSS_V = "38"
+CSS_V = "39"
 SHELF_MAX = 4
 SHELF_START = "<!-- GAMES_SHELF_START -->"
 SHELF_END = "<!-- GAMES_SHELF_END -->"
@@ -149,7 +149,10 @@ def upcoming_feature(game):
     </picture>
     <span class="upcoming-copy">
       <img src="{art}/logo.webp" width="1280" height="386" alt="">
-      <span class="upcoming-date">Coming <time datetime="{launch}">{label}</time></span>
+      <span>
+        <span class="upcoming-date">Coming <time datetime="{launch}">{label}</time></span>
+        <span class="upcoming-details">{e(game["genre"])} · {e(game["platform"])}</span>
+      </span>
       <span class="upcoming-link">Explore the game <span aria-hidden="true">→</span></span>
     </span>
   </a>
