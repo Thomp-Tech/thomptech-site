@@ -345,13 +345,21 @@ def build_game(g):
       </div>"""
     how = f'<section class="pp-systems wrap" aria-labelledby="sys"><h2 id="sys">How it plays</h2><ul>{plays}</ul></section>\n' if plays else ""
     desc = g["description"]
+    social = ""
+    if g.get("social_image"):
+        social = f"""<meta property="og:title" content="{e(g['title'])}">
+<meta property="og:description" content="{e(desc)}">
+<meta property="og:image" content="{SITE}{e(g['social_image'])}">
+<meta property="og:url" content="{SITE}/games/{slug}/">
+<meta name="twitter:card" content="summary_large_image">
+"""
     play_label = d.get("play_label") or g.get("play_label", "Play")
     browse = """
   <button type="button" class="pp-browse" data-item-label="images" aria-haspopup="dialog" hidden>
     <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9V4h5m8 0h5v5m0 6v5h-5m-8 0H3v-5"/></svg>
   </button>""" if d.get("browse_images") else ""
     return (head(f'{g["title"]} | Thomp Tech', desc, f"{SITE}/games/{slug}/",
-                 '<link rel="stylesheet" href="/proto.css?v=14">\n')
+                 social + '<link rel="stylesheet" href="/proto.css?v=14">\n')
             + HEADER + f"""
 <main id="main" class="pp pp-showcase pp-release">
 <section class="pp-head wrap">

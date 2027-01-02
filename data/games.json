@@ -334,13 +334,13 @@
           "ar": "1.6"
         },
         {
-          "src": "/images/prototypes/day-trader/trading-desk-640.webp",
-          "lg": "/images/prototypes/day-trader/trading-desk-lg.webp",
-          "srcset": "/images/prototypes/day-trader/trading-desk-640.webp 640w, /images/prototypes/day-trader/trading-desk-lg.webp 1280w",
+          "src": "/images/prototypes/day-trader/desk-640.webp",
+          "lg": "/images/prototypes/day-trader/desk-lg.webp",
+          "srcset": "/images/prototypes/day-trader/desk-640.webp 640w, /images/prototypes/day-trader/desk-lg.webp 1280w",
           "width": 1280,
           "height": 800,
-          "alt": "The trading desk on day 20 with a price chart, positions and order controls.",
-          "caption": "Watch the price move",
+          "alt": "A Daily Challenge position in NOVA with two and a half minutes left on the clock.",
+          "caption": "Time your next trade",
           "ar": "1.6"
         },
         {
@@ -364,13 +364,13 @@
           "ar": "1.6"
         },
         {
-          "src": "/images/prototypes/day-trader/lessons-640.webp",
-          "lg": "/images/prototypes/day-trader/lessons-lg.webp",
-          "srcset": "/images/prototypes/day-trader/lessons-640.webp 640w, /images/prototypes/day-trader/lessons-lg.webp 1280w",
+          "src": "/images/prototypes/day-trader/lesson-640.webp",
+          "lg": "/images/prototypes/day-trader/lesson-lg.webp",
+          "srcset": "/images/prototypes/day-trader/lesson-640.webp 640w, /images/prototypes/day-trader/lesson-lg.webp 1280w",
           "width": 1280,
           "height": 800,
-          "alt": "The lesson menu offers a first trade or a series of decisions at a frozen chart.",
-          "caption": "Choose a lesson",
+          "alt": "Mara explains the opening price of a five-minute candle.",
+          "caption": "Read a candle with Mara",
           "ar": "1.6"
         },
         {
@@ -463,7 +463,8 @@
         ],
         "play_label": "Play free on itch.io",
         "browse_images": true
-      }
+      },
+      "social_image": "/images/prototypes/day-trader/social.jpg"
     }
   ]
 }
