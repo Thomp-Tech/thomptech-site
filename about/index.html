@@ -11,7 +11,7 @@
 <link rel="icon" type="image/png" href="/favicon-32.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="stylesheet" href="/site.css?v=30">
-<link rel="stylesheet" href="/about/about.css?v=4">
+<link rel="stylesheet" href="/about/about.css?v=5">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -74,11 +74,12 @@
 </section>
 </main>
 <dialog class="ab-viewer" aria-label="Where my question goes">
-  <div class="ab-canvas fit" tabindex="0" role="region" aria-label="Design review diagram">
+  <div class="ab-canvas fit" id="review-canvas" tabindex="0" role="region" aria-label="Design review diagram">
     <img src="/images/about/where-my-question-goes.png" width="960" height="540" loading="lazy" alt="ChatGPT posts my question to the project and collects replies from Claude, Gemini and Grok. I review the answers in SI-HQ.">
   </div>
   <form method="dialog">
-    <button type="button" class="ab-size">Full size</button>
+    <span class="ab-pan">Swipe to pan</span>
+    <button type="button" class="ab-size" aria-controls="review-canvas">Full size</button>
     <button autofocus>Close <span aria-hidden="true">×</span></button>
   </form>
 </dialog>

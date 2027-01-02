@@ -75,7 +75,18 @@ html:has(.ab-viewer[open]){overflow:hidden}
 .ab-viewer form{display:flex;align-items:center;justify-content:flex-end;gap:10px;height:64px;padding:10px;border-top:1px solid #27394f}
 .ab-viewer button{display:flex;align-items:center;gap:10px;font:600 15px/1 var(--sans);cursor:pointer;height:44px;
   border:0;padding:0 16px;border-radius:8px;background:#173253;color:inherit}
-.ab-viewer button:hover{background:#006cb5}
+.ab-viewer .ab-size{background:#0067ad}
+@media(hover:hover){.ab-viewer button:hover{background:#085993}}
 .ab-viewer button span{font-size:22px}
 .ab-viewer :focus-visible{outline-offset:-3px}
-@media(min-width:1000px) and (min-height:630px){.ab-viewer .ab-size{display:none}}
+.ab-pan{display:none;font-size:13px;color:#c6def2;margin-right:auto;padding-left:4px}
+@media(any-pointer:coarse){
+  .ab-canvas:not(.fit)+form .ab-pan{display:block}
+}
+@media(max-width:380px){
+  .ab-viewer form{gap:6px}
+  .ab-viewer button{font-size:14px;gap:6px;padding-inline:10px}
+}
+@media(min-width:1000px) and (min-height:630px){
+  .ab-viewer .ab-size,.ab-viewer .ab-canvas+form .ab-pan{display:none}
+}
