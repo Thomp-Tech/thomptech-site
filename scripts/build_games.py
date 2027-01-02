@@ -2,11 +2,12 @@
 """Build the Games pages for thomptech.net from data/games.json (stdlib only).
 
 Writes:
-  games/index.html                 catalog of every released game, newest first
-  games/<slug>/index.html          one page per game
-  index.html                       the homepage shelf between
-                                   <!-- GAMES_SHELF_START --> and <!-- GAMES_SHELF_END -->
-                                   (up to 4 newest games)
+  games/index.html                 upcoming feature and released games, newest first
+  games/<slug>/index.html          one page per released game
+  index.html                       UPCOMING and GAMES_SHELF blocks (up to 4 releases)
+
+The optional "upcoming" entry links to an existing game page. Its artwork lives
+under images/games/<slug>/. Remove the entry when the game launches.
 
 To add a game: add an entry to data/games.json, put its images under images/,
 then run:  python3 scripts/build_games.py
@@ -16,11 +17,12 @@ import html
 import json
 import os
 import sys
+from datetime import date
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data", "games.json")
 SITE = "https://www.thomptech.net"
-CSS_V = "37"
+CSS_V = "38"
 SHELF_MAX = 4
 SHELF_START = "<!-- GAMES_SHELF_START -->"
 SHELF_END = "<!-- GAMES_SHELF_END -->"
@@ -30,9 +32,13 @@ e = html.escape
 
 def load_games():
     with open(DATA, encoding="utf-8") as f:
-        games = json.load(f)["games"]
+        catalog = json.load(f)
+    upcoming = catalog.get("upcoming")
+    games = catalog["games"]
+    if upcoming and any(g["slug"] == upcoming["slug"] for g in games):
+        sys.exit("Remove the upcoming entry before publishing this game as released.")
     # newest first; stable, so same-day releases keep their file order
-    return sorted(games, key=lambda g: g.get("date", ""), reverse=True)
+    return sorted(games, key=lambda g: g.get("date", ""), reverse=True), upcoming
 
 
 def write(path, text):
@@ -126,7 +132,28 @@ def img_tag(im, sizes, lazy=True, cls=""):
             f'width="{im["width"]}" height="{im["height"]}" alt="{e(im["alt"])}"{load}>')
 
 
-# ---------- homepage shelf ----------
+# ---------- upcoming feature and homepage shelf ----------
+
+def upcoming_feature(game):
+    if not game:
+        return ""
+    slug = e(game["slug"])
+    art = f"/images/games/{slug}"
+    launch = date.fromisoformat(game["date"])
+    label = f"{launch:%B} {launch.day}, {launch.year}"
+    return f"""<aside class="upcoming wrap" aria-label="Upcoming game">
+  <a class="upcoming-card" href="/games/{slug}/">
+    <picture>
+      <source media="(min-width: 761px)" srcset="{art}/panorama-1440.webp 1440w, {art}/panorama-2880.webp 2880w" sizes="(min-width: 1600px) 1444px, 90vw" width="1440" height="465">
+      <img src="{art}/share.png" width="1232" height="706" alt="{e(game["title"])}" fetchpriority="high">
+    </picture>
+    <span class="upcoming-copy">
+      <img src="{art}/logo.webp" width="1280" height="386" alt="">
+      <span class="upcoming-date">Coming <time datetime="{launch}">{label}</time></span>
+      <span class="upcoming-link">Explore the game <span aria-hidden="true">→</span></span>
+    </span>
+  </a>
+</aside>"""
 
 def shelf_feature(g):
     url = f'/games/{g["slug"]}/'
@@ -183,14 +210,20 @@ def build_shelf(games):
     return "\n".join(out)
 
 
-def update_home(games):
+def update_home(games, upcoming):
     path = os.path.join(ROOT, "index.html")
     with open(path, encoding="utf-8") as f:
         home = f.read()
-    a, b = home.find(SHELF_START), home.find(SHELF_END)
-    if a < 0 or b < 0:
-        sys.exit("index.html is missing the GAMES_SHELF markers")
-    new = home[:a] + build_shelf(games) + home[b + len(SHELF_END):]
+    start, end = "<!-- UPCOMING_START -->", "<!-- UPCOMING_END -->"
+    new = home
+    for left, right, block in [
+        (start, end, "\n".join([start, upcoming_feature(upcoming), end])),
+        (SHELF_START, SHELF_END, build_shelf(games)),
+    ]:
+        a, b = new.find(left), new.find(right)
+        if a < 0 or b < a:
+            sys.exit(f"Missing or misplaced markers in index.html: {left} {right}")
+        new = new[:a] + block + new[b + len(right):]
     if new == home:
         return "unchanged"
     with open(path, "w", encoding="utf-8") as f:
@@ -206,7 +239,7 @@ def catalog_card(g, i):
       <a class="game-card-art" href="{url}" tabindex="-1" aria-hidden="true">{img_tag(g["card_image"], "(max-width: 650px) 100vw, 46vw", lazy=i > 2)}</a>
       <div class="game-card-body">
         <span class="game-pill">{pill(g)} <span class="game-date">· {e(month_year(g.get("date", "")))}</span></span>
-        <h2><a href="{url}">{e(g["title"])}</a></h2>
+        <h3><a href="{url}">{e(g["title"])}</a></h3>
         <p>{e(g.get("hook") or g["tagline"])}</p>
         <div class="game-actions">
           <a class="primary" href="{g["play_url"]}" target="_blank" rel="noopener">{e(g.get("play_label", "Play"))} <span aria-hidden="true">↗</span></a>
@@ -216,10 +249,12 @@ def catalog_card(g, i):
     </article>"""
 
 
-def build_catalog(games):
+def build_catalog(games, upcoming):
     n = len(games)
-    label = "1 game" if n == 1 else f"{n} games"
-    intro = "Play for free in your browser." if free_in_browser(games) else "Explore our released games."
+    heading = "Free browser games" if free_in_browser(games) else "Released games"
+    description = "Explore games by Thomp Tech and play free games in your browser."
+    if upcoming:
+        description = f'Discover {upcoming["title"]}, coming soon from Thomp Tech, and play free games in your browser.'
     cards = "\n".join(catalog_card(g, i) for i, g in enumerate(games))
     if n == 1:
         body = f"""  <article class="game-feature">
@@ -237,14 +272,15 @@ def build_catalog(games):
   </article>"""
     else:
         body = f'  <div class="game-grid catalog-grid" data-count="{n}">\n{cards}\n  </div>'
-    return (head("Games | Thomp Tech", "Games by Thomp Tech you can play now, in the browser.", f"{SITE}/games/")
+    return (head("Games | Thomp Tech", description, f"{SITE}/games/")
             + HEADER + f"""
 <main id="main">
 <section class="page-head wrap">
   <h1>Games</h1>
-  <p class="intro">{intro}</p>
 </section>
-<section class="games-catalog wrap" aria-label="{label}">
+{upcoming_feature(upcoming)}
+<section class="games-catalog wrap" aria-labelledby="released">
+  <div class="section-head"><h2 id="released">{heading}</h2></div>
 {body}
 </section>
 </main>
@@ -344,12 +380,12 @@ def build_game(g):
 
 
 def main():
-    games = load_games()
-    results = [("games/index.html", write("games/index.html", build_catalog(games)))]
+    games, upcoming = load_games()
+    results = [("games/index.html", write("games/index.html", build_catalog(games, upcoming)))]
     for g in games:
         p = f'games/{g["slug"]}/index.html'
         results.append((p, write(p, build_game(g))))
-    results.append(("index.html (shelf)", update_home(games)))
+    results.append(("index.html (features)", update_home(games, upcoming)))
     for p, r in results:
         print(f"{r:9} {p}")
     print(f"{len(games)} game(s) from data/games.json")

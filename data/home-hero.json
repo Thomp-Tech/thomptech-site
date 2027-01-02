@@ -9,13 +9,13 @@
     "alt": "Shrunken Pilot, a tiny red plane clearing a pencil on the bedroom floor"
   },
   "right": {
-    "href": "/prototypes/slot-survivor/",
-    "src": "/images/prototypes/slot-survivor/slot-survivor-key-art-640.webp?v=3",
-    "srcset": "/images/prototypes/slot-survivor/slot-survivor-key-art-640.webp?v=3 640w, /images/prototypes/slot-survivor/slot-survivor-key-art-lg.webp?v=3 1280w",
+    "href": "/prototypes/time-shift-arena/",
+    "src": "/images/prototypes/time-shift-arena/card-jeff-640.webp",
+    "srcset": "/images/prototypes/time-shift-arena/card-jeff-640.webp 640w, /images/prototypes/time-shift-arena/card-jeff-lg.webp 720w",
     "sizes": "(max-width: 650px) 52vw, 30vw",
-    "width": "1280",
-    "height": "720",
-    "alt": "Slot Survivor, a blue chip on the run across the casino floor"
+    "width": "720",
+    "height": "405",
+    "alt": "Time Shift Arena, an explorer overlooking a glowing relic in the ruins"
   },
   "bottom": {
     "href": "/games/knightmare-omaha/",

@@ -1,4 +1,9 @@
 {
+  "upcoming": {
+    "slug": "slot-survivor",
+    "title": "Slot Survivor",
+    "date": "2027-02-01"
+  },
   "games": [
     {
       "slug": "knightmare-omaha",
