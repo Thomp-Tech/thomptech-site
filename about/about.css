@@ -46,3 +46,36 @@
 
 .ab-idea{aspect-ratio:16/10;display:flex;flex-direction:column;justify-content:center;gap:12px;padding:20px;background:var(--navy);color:white;border:1px solid var(--line)}
 .ab-idea span{font-size:16px;color:#c1d9ef}
+
+/* Design review */
+.ab-review{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:clamp(32px,5vw,80px);align-items:center;
+  margin-top:clamp(48px,5vw,80px);border-top:1px solid var(--line);padding-top:clamp(48px,5vw,80px)}
+.ab-review p{max-width:42ch;margin:16px 0 0;font-size:clamp(17px,1.3vw,20px);line-height:1.55;color:var(--text);text-wrap:pretty}
+.ab-review .ab-question{color:var(--blue-ink);font:700 clamp(21px,1.8vw,28px)/1.2 var(--display);letter-spacing:-.025em;text-wrap:balance;margin-top:24px}
+.ab-diagram{display:block;position:relative;border-radius:var(--art-radius);box-shadow:var(--art-shadow);
+  overflow:hidden;background:#050f1e;color:white;cursor:zoom-in}
+.ab-diagram img{width:100%;height:auto}
+.ab-diagram svg{position:absolute;right:12px;bottom:12px;padding:9px;background:#13335a;border:1px solid #649acf88;border-radius:50%}
+.ab-diagram:is(:hover,:focus-visible) svg{background:#006cb5}
+@media(max-width:1000px){
+  .ab-review{grid-template-columns:minmax(0,1fr);gap:24px;padding-top:36px;margin-top:40px}
+  .ab-review p{max-width:62ch}
+  .ab-review .ab-question{margin-top:18px}
+  .ab-review+.ab-facts{margin-top:40px}
+}
+@media(max-width:520px){.ab-diagram svg{width:32px;height:32px;padding:6px;right:6px;bottom:6px}}
+
+/* Preserve the original lettering at full size and let narrow screens pan. */
+html:has(.ab-viewer[open]){overflow:hidden}
+.ab-viewer{width:min(960px,96vw);max-width:none;max-height:96vh;max-height:96dvh;border:0;padding:0;background:#050f1e;color:white;border-radius:12px}
+.ab-viewer::backdrop{background:rgba(4,8,16,.94)}
+.ab-canvas{overflow:auto;max-height:calc(96vh - 64px);max-height:calc(96dvh - 64px);overscroll-behavior:contain}
+.ab-canvas img{max-width:none;margin:auto}
+.ab-canvas.fit img{max-width:100%;max-height:calc(96vh - 64px);max-height:calc(96dvh - 64px);object-fit:contain;width:auto}
+.ab-viewer form{display:flex;align-items:center;justify-content:flex-end;gap:10px;height:64px;padding:10px;border-top:1px solid #27394f}
+.ab-viewer button{display:flex;align-items:center;gap:10px;font:600 15px/1 var(--sans);cursor:pointer;height:44px;
+  border:0;padding:0 16px;border-radius:8px;background:#173253;color:inherit}
+.ab-viewer button:hover{background:#006cb5}
+.ab-viewer button span{font-size:22px}
+.ab-viewer :focus-visible{outline-offset:-3px}
+@media(min-width:1000px) and (min-height:630px){.ab-viewer .ab-size{display:none}}
